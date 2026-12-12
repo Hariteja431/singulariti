@@ -1,4 +1,4 @@
-## Why You Need a FD Calculator
+## Why You Need an FD Calculator
 
 Determining FD yields across multiple tenures manually requires complex formulas.
 
@@ -12,16 +12,16 @@ Use the **FD Calculator** when you need to calculate Fixed Deposit (FD) maturity
 
 ## Step-by-Step Usage
 
-1. **Enter deposit principal.**: Enter deposit principal.
-2. **Type expected annual interest rate.**: Type expected annual interest rate.
-3. **Specify tenure (days, months, or years).**: Specify tenure (days, months, or years).
-4. **Check maturity amount and total interest earned.**: Check maturity amount and total interest earned.
+1. **Step 1:** Enter deposit principal.
+2. **Step 2:** Type expected annual interest rate.
+3. **Step 3:** Specify tenure (days, months, or years).
+4. **Step 4:** Check maturity amount and total interest earned.
 
 ## Advantages
 
-- **Uses**: Uses standardized quarterly compounding used by banks
-- **Calculates**: Calculates yields for flexible tenures
-- **Runs**: Runs client-side securely
+- **Uses** standardized quarterly compounding used by banks
+- **Calculates** yields for flexible tenures
+- **Runs** client-side securely
 
 ## Privacy and Safe Usage
 

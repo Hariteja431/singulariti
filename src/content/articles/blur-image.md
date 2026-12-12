@@ -12,19 +12,19 @@ Use the **Blur Image** when you need to apply Gaussian blur to images during blu
 
 ## Step-by-Step Usage
 
-1. **Select your image file.**: Select your image file.
-2. **Use the slider to adjust the blur radius.**: Use the slider to adjust the blur radius.
-3. **Save the blurred image.**: Save the blurred image.
+1. **Step 1:** Select your image file.
+2. **Step 2:** Use the slider to adjust the blur radius.
+3. **Step 3:** Save the blurred image.
 
 ## Advantages
 
-- **Applies**: Applies smooth adjustable Gaussian blur
-- **Processed**: Processed in memory securely
-- **No**: No watermarks
+- **Applies** smooth adjustable Gaussian blur
+- **Processed** in memory securely
+- **No** watermarks
 
 ## Privacy and Safe Usage
 
-Check the final file before downloading or sharing it. For sensitive files, make sure you understand whether the tool works in the browser or requires server-side processing.
+This utility runs locally inside your browser using client-side APIs, so your files stay on your device without server uploads. Review the generated output before sharing, and keep backups of critical original documents.
 
 ## Related Tools
 

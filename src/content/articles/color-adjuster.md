@@ -12,19 +12,19 @@ Use the **Color Adjuster** when you need to fine-tune saturation, hue, and color
 
 ## Step-by-Step Usage
 
-1. **Upload your photo file.**: Upload your photo file.
-2. **Use sliders to adjust saturation, hue, and temperature.**: Use sliders to adjust saturation, hue, and temperature.
-3. **Save the color-corrected image.**: Save the color-corrected image.
+1. **Step 1:** Upload your photo file.
+2. **Step 2:** Use sliders to adjust saturation, hue, and temperature.
+3. **Step 3:** Save the color-corrected image.
 
 ## Advantages
 
-- **Complete**: Complete color correction sliders in-browser
-- **No**: No loss of resolution
-- **Processed**: Processed in memory for safety
+- **Complete** color correction sliders in-browser
+- **No** loss of resolution
+- **Processed** in memory for safety
 
 ## Privacy and Safe Usage
 
-Check the final file before downloading or sharing it. For sensitive files, make sure you understand whether the tool works in the browser or requires server-side processing.
+This utility runs locally inside your browser using client-side APIs, so your files stay on your device without server uploads. Review the generated output before sharing, and keep backups of critical original documents.
 
 ## Related Tools
 

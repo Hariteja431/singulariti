@@ -12,19 +12,19 @@ Use the **Image Color Palette Extractor** when you need to generate dominant col
 
 ## Step-by-Step Usage
 
-1. **Select and upload the image file.**: Select and upload the image file.
-2. **Choose the target palette size (e.g. 5 or 8 colors).**: Choose the target palette size (e.g. 5 or 8 colors).
-3. **Copy the generated HEX palettes with one click.**: Copy the generated HEX palettes with one click.
+1. **Step 1:** Select and upload the image file.
+2. **Step 2:** Choose the target palette size (e.g. 5 or 8 colors).
+3. **Step 3:** Copy the generated HEX palettes with one click.
 
 ## Advantages
 
-- **Extracts**: Extracts dominant color palettes automatically
-- **Provides**: Provides complementary color coordinates
-- **Runs**: Runs 100% locally
+- **Extracts** dominant color palettes automatically
+- **Provides** complementary color coordinates
+- **Runs** 100% locally
 
 ## Privacy and Safe Usage
 
-Check the final file before downloading or sharing it. For sensitive files, make sure you understand whether the tool works in the browser or requires server-side processing.
+This utility runs locally inside your browser using client-side APIs, so your files stay on your device without server uploads. Review the generated output before sharing, and keep backups of critical original documents.
 
 ## Related Tools
 

@@ -1,4 +1,4 @@
-## Why You Need a UUID Generator
+## Why You Need an UUID Generator
 
 Developers need unique database keys or transaction IDs on the fly.
 
@@ -8,9 +8,9 @@ The engine generates RFC4122 compliant UUIDs using browser crypto APIs for high-
 
 ## Step-by-Step Usage
 
-1. **Select the number of UUIDs to generate.**: Select the number of UUIDs to generate.
-2. **Toggle uppercase or lowercase preferences.**: Toggle uppercase or lowercase preferences.
-3. **Copy the generated UUID list.**: Copy the generated UUID list.
+1. **Step 1:** Select the number of UUIDs to generate.
+2. **Step 2:** Toggle uppercase or lowercase preferences.
+3. **Step 3:** Copy the generated UUID list.
 
 ## Privacy and Safe Usage
 

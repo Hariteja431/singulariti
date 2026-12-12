@@ -12,19 +12,19 @@ Use the **Text Diff Checker** when you need to detect line edits and revisions i
 
 ## Step-by-Step Usage
 
-1. **Paste the base draft in the first editor.**: Paste the base draft in the first editor.
-2. **Paste the revised draft in the second editor.**: Paste the revised draft in the second editor.
-3. **Inspect highlighted changes.**: Inspect highlighted changes.
+1. **Step 1:** Paste the base draft in the first editor.
+2. **Step 2:** Paste the revised draft in the second editor.
+3. **Step 3:** Inspect highlighted changes.
 
 ## Advantages
 
-- **Detects**: Detects insertions, deletions, and inline edits
-- **Processes**: Processes text instantly
-- **Zero**: Zero server risks
+- **Detects** insertions, deletions, and inline edits
+- **Processes** text instantly
+- **Zero** server risks
 
 ## Privacy and Safe Usage
 
-Review sensitive text before pasting it into any online tool. If the tool runs in the browser, processing can happen locally, but users should still avoid sharing private passwords, tokens, personal IDs, or confidential content.
+All text processing happens locally inside your active browser tab with zero server transmission or logging. Even so, avoid working with sensitive credentials on shared or public devices, and clear your browser tab when finished.
 
 ## Related Tools
 

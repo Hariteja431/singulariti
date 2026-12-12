@@ -8,9 +8,9 @@ The engine parses hex color strings and maps them to base-10 RGB coordinates for
 
 ## Step-by-Step Usage
 
-1. **Type or paste your HEX color code.**: Type or paste your HEX color code.
-2. **Review the parsed RGB values and alpha levels.**: Review the parsed RGB values and alpha levels.
-3. **Copy the converted RGB color triplet.**: Copy the converted RGB color triplet.
+1. **Step 1:** Type or paste your HEX color code.
+2. **Step 2:** Review the parsed RGB values and alpha levels.
+3. **Step 3:** Copy the converted RGB color triplet.
 
 ## Privacy and Safe Usage
 

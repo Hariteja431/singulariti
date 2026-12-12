@@ -12,15 +12,15 @@ Use the **Length Converter** when you need to convert length and distance measur
 
 ## Step-by-Step Usage
 
-1. **Enter the length value.**: Enter the length value.
-2. **Select source unit (meters, feet, inches, miles).**: Select source unit (meters, feet, inches, miles).
-3. **Select target unit and check converted value.**: Select target unit and check converted value.
+1. **Step 1:** Enter the length value.
+2. **Step 2:** Select source unit (meters, feet, inches, miles).
+3. **Step 3:** Select target unit and check converted value.
 
 ## Advantages
 
-- **Translates**: Translates distances across multiple metric and imperial units
-- **Handles**: Handles decimals and fractions accurately
-- **Runs**: Runs offline in browser cache
+- **Translates** distances across multiple metric and imperial units
+- **Handles** decimals and fractions accurately
+- **Runs** offline in browser cache
 
 ## Privacy and Safe Usage
 

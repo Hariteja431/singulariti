@@ -1,4 +1,4 @@
-## Why You Need a SVG Optimizer
+## Why You Need an SVG Optimizer
 
 Design tools export SVG vector files with redundant metadata, comments, and bloated structures that increase web loading weight.
 
@@ -12,15 +12,15 @@ Use this to optimize website vector logos, clean exported Figma icons, and minif
 
 ## Step-by-Step Usage
 
-1. **Select your SVG vector file or paste raw SVG XML markup.**: Select your SVG vector file or paste raw SVG XML markup.
-2. **Select optimization parameters like stripping comments.**: Select optimization parameters like stripping comments.
-3. **Download the minified SVG file or copy the clean code.**: Download the minified SVG file or copy the clean code.
+1. **Step 1:** Select your SVG vector file or paste raw SVG XML markup.
+2. **Step 2:** Select optimization parameters like stripping comments.
+3. **Step 3:** Download the minified SVG file or copy the clean code.
 
 ## Advantages
 
-- **Strips**: Strips Figma, Sketch, and Adobe metadata tags cleanly
-- **Optimizes**: Optimizes coordinate decimals to shrink SVG size
-- **Runs**: Runs entirely on your machine CPU for secure vector assets
+- **Strips** Figma, Sketch, and Adobe metadata tags cleanly
+- **Optimizes** coordinate decimals to shrink SVG size
+- **Runs** entirely on your machine CPU for secure vector assets
 
 ## Privacy and Safe Usage
 

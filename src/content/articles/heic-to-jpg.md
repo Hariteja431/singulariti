@@ -12,19 +12,19 @@ Use this to convert iPhone HEIC photographs into universally compatible JPG imag
 
 ## Step-by-Step Usage
 
-1. **Select and upload your Apple HEIC photo.**: Select and upload your Apple HEIC photo.
-2. **Click convert to initiate client-side rendering.**: Click convert to initiate client-side rendering.
-3. **Download the resulting JPG image file.**: Download the resulting JPG image file.
+1. **Step 1:** Select and upload your Apple HEIC photo.
+2. **Step 2:** Click convert to initiate client-side rendering.
+3. **Step 3:** Download the resulting JPG image file.
 
 ## Advantages
 
-- **Restores**: Restores universal file compatibility across all operating systems
-- **Preserves**: Preserves original photograph resolution and metadata
-- **Processes**: Processes files locally in browser RAM securely
+- **Restores** universal file compatibility across all operating systems
+- **Preserves** original photograph resolution and metadata
+- **Processes** files locally in browser RAM securely
 
 ## Privacy and Safe Usage
 
-Check the final file before downloading or sharing it. For sensitive files, make sure you understand whether the tool works in the browser or requires server-side processing.
+This utility runs locally inside your browser using client-side APIs, so your files stay on your device without server uploads. Review the generated output before sharing, and keep backups of critical original documents.
 
 ## Related Tools
 

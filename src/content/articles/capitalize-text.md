@@ -12,19 +12,19 @@ Use the **Capitalize Text** when you need to capitalize the first letter of each
 
 ## Step-by-Step Usage
 
-1. **Paste your text block.**: Paste your text block.
-2. **Click capitalize sentences.**: Click capitalize sentences.
-3. **Copy the formatted text.**: Copy the formatted text.
+1. **Step 1:** Paste your text block.
+2. **Step 2:** Click capitalize sentences.
+3. **Step 3:** Copy the formatted text.
 
 ## Advantages
 
-- **Capitalizes**: Capitalizes first letters of sentences automatically
-- **Handles**: Handles punctuation gaps correctly
-- **Runs**: Runs offline securely
+- **Capitalizes** first letters of sentences automatically
+- **Handles** punctuation gaps correctly
+- **Runs** offline securely
 
 ## Privacy and Safe Usage
 
-Review sensitive text before pasting it into any online tool. If the tool runs in the browser, processing can happen locally, but users should still avoid sharing private passwords, tokens, personal IDs, or confidential content.
+All text processing happens locally inside your active browser tab with zero server transmission or logging. Even so, avoid working with sensitive credentials on shared or public devices, and clear your browser tab when finished.
 
 ## Related Tools
 

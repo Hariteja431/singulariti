@@ -12,16 +12,16 @@ Use the **Mortgage Calculator** when you need to estimate monthly mortgage insta
 
 ## Step-by-Step Usage
 
-1. **Enter the home value and down payment.**: Enter the home value and down payment.
-2. **Type the annual interest rate.**: Type the annual interest rate.
-3. **Select the loan term (usually 15 or 30 years).**: Select the loan term (usually 15 or 30 years).
-4. **Review monthly payments and total interest costs.**: Review monthly payments and total interest costs.
+1. **Step 1:** Enter the home value and down payment.
+2. **Step 2:** Type the annual interest rate.
+3. **Step 3:** Select the loan term (usually 15 or 30 years).
+4. **Step 4:** Review monthly payments and total interest costs.
 
 ## Advantages
 
-- **Calculates**: Calculates property tax and home insurance splits
-- **Shows**: Shows complete loan amortization logs
-- **Runs**: Runs client-side securely
+- **Calculates** property tax and home insurance splits
+- **Shows** complete loan amortization logs
+- **Runs** client-side securely
 
 ## Privacy and Safe Usage
 

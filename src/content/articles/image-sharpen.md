@@ -12,19 +12,19 @@ Use the **Sharpen Image** when you need to sharpen blurry photos to improve edge
 
 ## Step-by-Step Usage
 
-1. **Upload your photo.**: Upload your photo.
-2. **Adjust the sharpen radius and threshold sliders.**: Adjust the sharpen radius and threshold sliders.
-3. **Download the sharpened photo.**: Download the sharpened photo.
+1. **Step 1:** Upload your photo.
+2. **Step 2:** Adjust the sharpen radius and threshold sliders.
+3. **Step 3:** Download the sharpened photo.
 
 ## Advantages
 
-- **High-pass**: High-pass convolution filters enhance edge details
-- **Adjustable**: Adjustable sliders prevent over-sharpening
-- **Runs**: Runs locally in RAM
+- **High-pass** convolution filters enhance edge details
+- **Adjustable** sliders prevent over-sharpening
+- **Runs** locally in RAM
 
 ## Privacy and Safe Usage
 
-Check the final file before downloading or sharing it. For sensitive files, make sure you understand whether the tool works in the browser or requires server-side processing.
+This utility runs locally inside your browser using client-side APIs, so your files stay on your device without server uploads. Review the generated output before sharing, and keep backups of critical original documents.
 
 ## Related Tools
 

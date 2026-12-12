@@ -12,16 +12,16 @@ Use this when setting up automatic server backups, database cleaning scripts, or
 
 ## Step-by-Step Usage
 
-1. **Select timing intervals (minutes, hours, days, months).**: Select timing intervals (minutes, hours, days, months).
+1. **Step 1:** Select timing intervals (minutes, hours, days, months).
 2. **Review the generated CRON syntax (e.g. `*/15 * * * *`).**: Review the generated CRON syntax (e.g. `*/15 * * * *`).
-3. **Check the plain English explanation of the schedule.**: Check the plain English explanation of the schedule.
-4. **Copy the CRON expression to your server configuration.**: Copy the CRON expression to your server configuration.
+3. **Step 3:** Check the plain English explanation of the schedule.
+4. **Step 4:** Copy the CRON expression to your server configuration.
 
 ## Advantages
 
-- **Generates**: Generates standard 5-field CRON expressions automatically
-- **Decodes**: Decodes CRON strings into human-readable descriptions
-- **Runs**: Runs locally offline with zero latency
+- **Generates** standard 5-field CRON expressions automatically
+- **Decodes** CRON strings into human-readable descriptions
+- **Runs** locally offline with zero latency
 
 ## Privacy and Safe Usage
 

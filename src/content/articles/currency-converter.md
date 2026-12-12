@@ -12,16 +12,16 @@ Use the **Currency Converter** when you need to convert currency values across g
 
 ## Step-by-Step Usage
 
-1. **Enter the base currency amount.**: Enter the base currency amount.
-2. **Select your source currency code (e.g. USD).**: Select your source currency code (e.g. USD).
-3. **Select your target currency code (e.g. EUR).**: Select your target currency code (e.g. EUR).
-4. **Review the converted currency value.**: Review the converted currency value.
+1. **Step 1:** Enter the base currency amount.
+2. **Step 2:** Select your source currency code (e.g. USD).
+3. **Step 3:** Select your target currency code (e.g. EUR).
+4. **Step 4:** Review the converted currency value.
 
 ## Advantages
 
-- **Supports**: Supports principal global currency pairs
-- **Calculates**: Calculates instant conversions
-- **Operates**: Operates client-side securely
+- **Supports** principal global currency pairs
+- **Calculates** instant conversions
+- **Operates** client-side securely
 
 ## Privacy and Safe Usage
 

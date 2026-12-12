@@ -12,9 +12,9 @@ Use the **Split PDF** when you need to divide a PDF into separate files by page 
 
 ## Step-by-Step Usage
 
-1. **Upload your PDF document.**: Upload your PDF document.
-2. **Enter target page ranges (e.g. '1-3, 5-8').**: Enter target page ranges (e.g. '1-3, 5-8').
-3. **Click split and download the resulting files.**: Click split and download the resulting files.
+1. **Step 1:** Upload your PDF document.
+2. **Step 2:** Enter target page ranges (e.g. '1-3, 5-8').
+3. **Step 3:** Click split and download the resulting files.
 
 ## Practical Example
 
@@ -22,9 +22,9 @@ For example, using the Split PDF to process file canvas / canvas drawings to gen
 
 ## Advantages
 
-- **Splits**: Splits files by exact page ranges
-- **Maintains**: Maintains original document styling and vectors
-- **Processed**: Processed client-side safely
+- **Splits** files by exact page ranges
+- **Maintains** original document styling and vectors
+- **Processed** client-side safely
 
 ## Common Mistakes to Avoid
 
@@ -32,7 +32,7 @@ For example, using the Split PDF to process file canvas / canvas drawings to gen
 
 ## Privacy and Safe Usage
 
-Check the final file before downloading or sharing it. For sensitive files, make sure you understand whether the tool works in the browser or requires server-side processing.
+This utility runs locally inside your browser using client-side APIs, so your files stay on your device without server uploads. Review the generated output before sharing, and keep backups of critical original documents.
 
 ## Related Tools
 

@@ -12,15 +12,15 @@ Use the **Slug Generator** when you need to generate clean SEO URLs from page ti
 
 ## Step-by-Step Usage
 
-1. **Paste your post or page title.**: Paste your post or page title.
-2. **Customize separator character options.**: Customize separator character options.
-3. **Copy the clean URL slug.**: Copy the clean URL slug.
+1. **Step 1:** Paste your post or page title.
+2. **Step 2:** Customize separator character options.
+3. **Step 3:** Copy the clean URL slug.
 
 ## Advantages
 
-- **Converts**: Converts title text to clean, URL-safe slug formats
-- **Strips**: Strips special characters and accents automatically
-- **Runs**: Runs offline in browser cache
+- **Converts** title text to clean, URL-safe slug formats
+- **Strips** special characters and accents automatically
+- **Runs** offline in browser cache
 
 ## Privacy and Safe Usage
 

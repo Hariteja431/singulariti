@@ -8,12 +8,12 @@ The engine splits text blocks on newline characters and counts the array size fo
 
 ## Step-by-Step Usage
 
-1. **Paste your document text.**: Paste your document text.
-2. **Check total lines, filled lines, and blank lines.**: Check total lines, filled lines, and blank lines.
+1. **Step 1:** Paste your document text.
+2. **Step 2:** Check total lines, filled lines, and blank lines.
 
 ## Privacy and Safe Usage
 
-Review sensitive text before pasting it into any online tool. If the tool runs in the browser, processing can happen locally, but users should still avoid sharing private passwords, tokens, personal IDs, or confidential content.
+All text processing happens locally inside your active browser tab with zero server transmission or logging. Even so, avoid working with sensitive credentials on shared or public devices, and clear your browser tab when finished.
 
 ## Related Tools
 

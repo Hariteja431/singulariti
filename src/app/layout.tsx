@@ -109,6 +109,15 @@ export default function RootLayout({
                   consent = localStorage.getItem('cookie-consent');
                 } catch (e) {}
                 var isDenied = consent === 'declined';
+                var isAccepted = consent === 'accepted';
+                gtag('consent', 'default', {
+                  'ad_storage': isAccepted ? 'granted' : 'denied',
+                  'ad_user_data': isAccepted ? 'granted' : 'denied',
+                  'ad_personalization': isAccepted ? 'granted' : 'denied',
+                  'analytics_storage': isAccepted ? 'granted' : 'denied',
+                  'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH'],
+                  'wait_for_update': 500
+                });
                 gtag('consent', 'default', {
                   'ad_storage': isDenied ? 'denied' : 'granted',
                   'ad_user_data': isDenied ? 'denied' : 'granted',

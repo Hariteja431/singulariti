@@ -12,15 +12,15 @@ Use the **Web Compiler** when you need to compile and execute HTML, CSS, and JS 
 
 ## Step-by-Step Usage
 
-1. **Write your code in the HTML, CSS, and JS editors.**: Write your code in the HTML, CSS, and JS editors.
-2. **Click run or enable auto-run options.**: Click run or enable auto-run options.
-3. **Review outputs in the sandbox frame.**: Review outputs in the sandbox frame.
+1. **Step 1:** Write your code in the HTML, CSS, and JS editors.
+2. **Step 2:** Click run or enable auto-run options.
+3. **Step 3:** Review outputs in the sandbox frame.
 
 ## Advantages
 
-- **Separate**: Separate editors for HTML, CSS, and JS code blocks
-- **Interactive**: Interactive preview container with console logs
-- **Runs**: Runs 100% locally in browser RAM
+- **Separate** editors for HTML, CSS, and JS code blocks
+- **Interactive** preview container with console logs
+- **Runs** 100% locally in browser RAM
 
 ## Privacy and Safe Usage
 

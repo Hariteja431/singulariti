@@ -12,19 +12,19 @@ Use the **Remove Extra Spaces** when you need to clean up redundant spacing, tab
 
 ## Step-by-Step Usage
 
-1. **Paste your text.**: Paste your text.
-2. **Select cleanup options (strip extra spaces, strip tab indents, collapse empty lines).**: Select cleanup options (strip extra spaces, strip tab indents, collapse empty lines).
-3. **Copy the cleaned text.**: Copy the cleaned text.
+1. **Step 1:** Paste your text.
+2. **Step 2:** Select cleanup options (strip extra spaces, strip tab indents, collapse empty lines).
+3. **Step 3:** Copy the cleaned text.
 
 ## Advantages
 
-- **Collapses**: Collapses double spacing into single spaces
-- **Trims**: Trims leading and trailing paragraph spacing
-- **Runs**: Runs offline securely
+- **Collapses** double spacing into single spaces
+- **Trims** leading and trailing paragraph spacing
+- **Runs** offline securely
 
 ## Privacy and Safe Usage
 
-Review sensitive text before pasting it into any online tool. If the tool runs in the browser, processing can happen locally, but users should still avoid sharing private passwords, tokens, personal IDs, or confidential content.
+All text processing happens locally inside your active browser tab with zero server transmission or logging. Even so, avoid working with sensitive credentials on shared or public devices, and clear your browser tab when finished.
 
 ## Related Tools
 

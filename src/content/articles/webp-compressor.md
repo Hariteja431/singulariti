@@ -12,20 +12,20 @@ Use the **WebP Compressor** when you need to optimize and compress modern next-g
 
 ## Step-by-Step Usage
 
-1. **Select a WebP file from your computer.**: Select a WebP file from your computer.
-2. **Set your desired compression ratio.**: Set your desired compression ratio.
-3. **Run the browser-based WebP compression script.**: Run the browser-based WebP compression script.
-4. **Save the compressed WebP photo.**: Save the compressed WebP photo.
+1. **Step 1:** Select a WebP file from your computer.
+2. **Step 2:** Set your desired compression ratio.
+3. **Step 3:** Run the browser-based WebP compression script.
+4. **Step 4:** Save the compressed WebP photo.
 
 ## Advantages
 
-- **Optimizes**: Optimizes both lossy and lossless WebP structures
-- **Maintains**: Maintains high visual fidelity with small byte sizes
-- **Works**: Works locally on your CPU for secure rendering
+- **Optimizes** both lossy and lossless WebP structures
+- **Maintains** high visual fidelity with small byte sizes
+- **Works** locally on your CPU for secure rendering
 
 ## Privacy and Safe Usage
 
-Check the final file before downloading or sharing it. For sensitive files, make sure you understand whether the tool works in the browser or requires server-side processing.
+This utility runs locally inside your browser using client-side APIs, so your files stay on your device without server uploads. Review the generated output before sharing, and keep backups of critical original documents.
 
 ## Related Tools
 

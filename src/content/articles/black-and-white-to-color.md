@@ -12,19 +12,19 @@ Use the **Black & White to Color** when you need to tint black and white images 
 
 ## Step-by-Step Usage
 
-1. **Upload your monochrome image.**: Upload your monochrome image.
-2. **Select color tint presets (sepia, warm gold, cool blue).**: Select color tint presets (sepia, warm gold, cool blue).
-3. **Save the tinted image.**: Save the tinted image.
+1. **Step 1:** Upload your monochrome image.
+2. **Step 2:** Select color tint presets (sepia, warm gold, cool blue).
+3. **Step 3:** Save the tinted image.
 
 ## Advantages
 
-- **Applies**: Applies vintage sepia and duotone tints
-- **Runs**: Runs in browser memory with zero uploads
-- **No**: No signup required
+- **Applies** vintage sepia and duotone tints
+- **Runs** in browser memory with zero uploads
+- **No** signup required
 
 ## Privacy and Safe Usage
 
-Check the final file before downloading or sharing it. For sensitive files, make sure you understand whether the tool works in the browser or requires server-side processing.
+This utility runs locally inside your browser using client-side APIs, so your files stay on your device without server uploads. Review the generated output before sharing, and keep backups of critical original documents.
 
 ## Related Tools
 

@@ -12,15 +12,15 @@ Use the **Volume Converter** when you need to convert liquid and dry volume meas
 
 ## Step-by-Step Usage
 
-1. **Enter volume value.**: Enter volume value.
-2. **Select source unit (liters, gallons, cups, milliliters).**: Select source unit (liters, gallons, cups, milliliters).
-3. **Review converted volume value.**: Review converted volume value.
+1. **Step 1:** Enter volume value.
+2. **Step 2:** Select source unit (liters, gallons, cups, milliliters).
+3. **Step 3:** Review converted volume value.
 
 ## Advantages
 
-- **Converts**: Converts volume across metric and imperial systems
-- **Handles**: Handles liquid and dry unit conversions
-- **Runs**: Runs locally securely
+- **Converts** volume across metric and imperial systems
+- **Handles** liquid and dry unit conversions
+- **Runs** locally securely
 
 ## Privacy and Safe Usage
 

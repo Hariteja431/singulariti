@@ -12,19 +12,19 @@ Use the **Image Upscaler** when you need to enlarge small images using canvas sm
 
 ## Step-by-Step Usage
 
-1. **Upload your graphic file.**: Upload your graphic file.
-2. **Select your magnification factor (e.g. 2x, 4x).**: Select your magnification factor (e.g. 2x, 4x).
-3. **Save the upscaled image.**: Save the upscaled image.
+1. **Step 1:** Upload your graphic file.
+2. **Step 2:** Select your magnification factor (e.g. 2x, 4x).
+3. **Step 3:** Save the upscaled image.
 
 ## Advantages
 
-- **Smooths**: Smooths jagged edges using advanced browser filters
-- **Runs**: Runs in client web tab browser cache
-- **No**: No watermarks
+- **Smooths** jagged edges using advanced browser filters
+- **Runs** in client web tab browser cache
+- **No** watermarks
 
 ## Privacy and Safe Usage
 
-Check the final file before downloading or sharing it. For sensitive files, make sure you understand whether the tool works in the browser or requires server-side processing.
+This utility runs locally inside your browser using client-side APIs, so your files stay on your device without server uploads. Review the generated output before sharing, and keep backups of critical original documents.
 
 ## Related Tools
 

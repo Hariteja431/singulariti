@@ -12,15 +12,15 @@ Use the **BMI Calculator** when you need to estimate Body Mass Index (BMI) and h
 
 ## Step-by-Step Usage
 
-1. **Select your system (metric or imperial).**: Select your system (metric or imperial).
-2. **Enter height and weight.**: Enter height and weight.
-3. **Check your BMI score and weight category (underweight, normal, overweight).**: Check your BMI score and weight category (underweight, normal, overweight).
+1. **Step 1:** Select your system (metric or imperial).
+2. **Step 2:** Enter height and weight.
+3. **Step 3:** Check your BMI score and weight category (underweight, normal, overweight).
 
 ## Advantages
 
-- **Displays**: Displays standard BMI categories and ideal weight ranges
-- **Supports**: Supports both metric and imperial units
-- **Runs**: Runs client-side privately
+- **Displays** standard BMI categories and ideal weight ranges
+- **Supports** both metric and imperial units
+- **Runs** client-side privately
 
 ## Privacy and Safe Usage
 

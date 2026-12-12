@@ -12,19 +12,19 @@ Use the **Remove Duplicate Lines** when you need to remove duplicate lines and r
 
 ## Step-by-Step Usage
 
-1. **Paste your list or text into the input box.**: Paste your list or text into the input box.
-2. **Click remove duplicates.**: Click remove duplicates.
-3. **Copy the cleaned unique list.**: Copy the cleaned unique list.
+1. **Step 1:** Paste your list or text into the input box.
+2. **Step 2:** Click remove duplicates.
+3. **Step 3:** Copy the cleaned unique list.
 
 ## Advantages
 
-- **Purges**: Purges identical list entries in one click
-- **Supports**: Supports case-sensitive and case-insensitive matching
-- **Runs**: Runs locally in RAM securely
+- **Purges** identical list entries in one click
+- **Supports** case-sensitive and case-insensitive matching
+- **Runs** locally in RAM securely
 
 ## Privacy and Safe Usage
 
-Review sensitive text before pasting it into any online tool. If the tool runs in the browser, processing can happen locally, but users should still avoid sharing private passwords, tokens, personal IDs, or confidential content.
+All text processing happens locally inside your active browser tab with zero server transmission or logging. Even so, avoid working with sensitive credentials on shared or public devices, and clear your browser tab when finished.
 
 ## Related Tools
 

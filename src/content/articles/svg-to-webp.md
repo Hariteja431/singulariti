@@ -1,4 +1,4 @@
-## Why You Need a SVG to WebP
+## Why You Need an SVG to WebP
 
 Sharing vector assets on websites is sometimes risky due to security vulnerabilities in raw SVG XML; WebP is a secure, optimized alternative.
 
@@ -12,19 +12,19 @@ Use the **SVG to WebP** when you need to convert vector SVG files into optimized
 
 ## Step-by-Step Usage
 
-1. **Select the SVG file.**: Select the SVG file.
-2. **Set the desired width and height.**: Set the desired width and height.
-3. **Convert and download the WebP file.**: Convert and download the WebP file.
+1. **Step 1:** Select the SVG file.
+2. **Step 2:** Set the desired width and height.
+3. **Step 3:** Convert and download the WebP file.
 
 ## Advantages
 
-- **Generates**: Generates highly optimized modern web graphics
-- **Retains**: Retains alpha transparency vectors
-- **Zero**: Zero network data leakage risks
+- **Generates** highly optimized modern web graphics
+- **Retains** alpha transparency vectors
+- **Zero** network data leakage risks
 
 ## Privacy and Safe Usage
 
-Check the final file before downloading or sharing it. For sensitive files, make sure you understand whether the tool works in the browser or requires server-side processing.
+This utility runs locally inside your browser using client-side APIs, so your files stay on your device without server uploads. Review the generated output before sharing, and keep backups of critical original documents.
 
 ## Related Tools
 

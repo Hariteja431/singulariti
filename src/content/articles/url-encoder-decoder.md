@@ -1,4 +1,4 @@
-## Why You Need a URL Encoder/Decoder
+## Why You Need an URL Encoder/Decoder
 
 URLs containing special characters or spaces break browser routing if not percent-encoded.
 
@@ -12,15 +12,15 @@ Use the **URL Encoder/Decoder** when you need to percent-encode URL parameters o
 
 ## Step-by-Step Usage
 
-1. **Paste your URL address or parameter string.**: Paste your URL address or parameter string.
-2. **Click Encode or Decode.**: Click Encode or Decode.
-3. **Copy the formatted web string.**: Copy the formatted web string.
+1. **Step 1:** Paste your URL address or parameter string.
+2. **Step 2:** Click Encode or Decode.
+3. **Step 3:** Copy the formatted web string.
 
 ## Advantages
 
-- **Encodes**: Encodes special characters and spaces to URL-safe formats
-- **Decodes**: Decodes query parameters cleanly
-- **Runs**: Runs locally in browser RAM
+- **Encodes** special characters and spaces to URL-safe formats
+- **Decodes** query parameters cleanly
+- **Runs** locally in browser RAM
 
 ## Privacy and Safe Usage
 

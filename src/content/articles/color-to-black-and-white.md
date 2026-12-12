@@ -12,19 +12,19 @@ Use the **Color to Black & White** when you need to convert color photos to high
 
 ## Step-by-Step Usage
 
-1. **Upload your image.**: Upload your image.
-2. **Adjust the threshold slider to set the black/white balance.**: Adjust the threshold slider to set the black/white balance.
-3. **Save the high-contrast graphic.**: Save the high-contrast graphic.
+1. **Step 1:** Upload your image.
+2. **Step 2:** Adjust the threshold slider to set the black/white balance.
+3. **Step 3:** Save the high-contrast graphic.
 
 ## Advantages
 
-- **Creates**: Creates pure threshold-based black and white stencils
-- **Adjustable**: Adjustable threshold slider for detailed control
-- **Processed**: Processed on-device
+- **Creates** pure threshold-based black and white stencils
+- **Adjustable** threshold slider for detailed control
+- **Processed** on-device
 
 ## Privacy and Safe Usage
 
-Check the final file before downloading or sharing it. For sensitive files, make sure you understand whether the tool works in the browser or requires server-side processing.
+This utility runs locally inside your browser using client-side APIs, so your files stay on your device without server uploads. Review the generated output before sharing, and keep backups of critical original documents.
 
 ## Related Tools
 

@@ -12,19 +12,19 @@ Use the **Title Case Converter** when you need to format headings to Title Case 
 
 ## Step-by-Step Usage
 
-1. **Paste your title list.**: Paste your title list.
-2. **Select style standard (AP, Chicago, etc.).**: Select style standard (AP, Chicago, etc.).
-3. **Copy the title-cased headings.**: Copy the title-cased headings.
+1. **Step 1:** Paste your title list.
+2. **Step 2:** Select style standard (AP, Chicago, etc.).
+3. **Step 3:** Copy the title-cased headings.
 
 ## Advantages
 
-- **Applies**: Applies standard Title Case capitalization styles automatically
-- **Leaves**: Leaves articles and prepositions in lowercase correctly
-- **Processed**: Processed client-side safely
+- **Applies** standard Title Case capitalization styles automatically
+- **Leaves** articles and prepositions in lowercase correctly
+- **Processed** client-side safely
 
 ## Privacy and Safe Usage
 
-Review sensitive text before pasting it into any online tool. If the tool runs in the browser, processing can happen locally, but users should still avoid sharing private passwords, tokens, personal IDs, or confidential content.
+All text processing happens locally inside your active browser tab with zero server transmission or logging. Even so, avoid working with sensitive credentials on shared or public devices, and clear your browser tab when finished.
 
 ## Related Tools
 

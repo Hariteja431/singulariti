@@ -12,15 +12,15 @@ Use the **Loan Calculator** when you need to calculate general loan amortization
 
 ## Step-by-Step Usage
 
-1. **Enter principal loan amount.**: Enter principal loan amount.
-2. **Type interest rate and tenure.**: Type interest rate and tenure.
-3. **Review monthly installments, total interest, and grand payouts.**: Review monthly installments, total interest, and grand payouts.
+1. **Step 1:** Enter principal loan amount.
+2. **Step 2:** Type interest rate and tenure.
+3. **Step 3:** Review monthly installments, total interest, and grand payouts.
 
 ## Advantages
 
-- **Calculates**: Calculates reducing-balance interest values
-- **Generates**: Generates detailed payment tables
-- **Operates**: Operates offline securely
+- **Calculates** reducing-balance interest values
+- **Generates** detailed payment tables
+- **Operates** offline securely
 
 ## Privacy and Safe Usage
 

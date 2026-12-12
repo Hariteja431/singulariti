@@ -12,19 +12,19 @@ Use the **JPG to PNG** when you need to convert JPG photographic images into tra
 
 ## Step-by-Step Usage
 
-1. **Upload your JPG image file.**: Upload your JPG image file.
-2. **Click the convert button to run the pixel converter.**: Click the convert button to run the pixel converter.
-3. **Download the exported PNG graphic file.**: Download the exported PNG graphic file.
+1. **Step 1:** Upload your JPG image file.
+2. **Step 2:** Click the convert button to run the pixel converter.
+3. **Step 3:** Download the exported PNG graphic file.
 
 ## Advantages
 
-- **Converts**: Converts files offline inside browser volatile memory
-- **Adds**: Adds support for transparent pixel layouts
-- **Maintains**: Maintains original color parameters
+- **Converts** files offline inside browser volatile memory
+- **Adds** support for transparent pixel layouts
+- **Maintains** original color parameters
 
 ## Privacy and Safe Usage
 
-Check the final file before downloading or sharing it. For sensitive files, make sure you understand whether the tool works in the browser or requires server-side processing.
+This utility runs locally inside your browser using client-side APIs, so your files stay on your device without server uploads. Review the generated output before sharing, and keep backups of critical original documents.
 
 ## Related Tools
 

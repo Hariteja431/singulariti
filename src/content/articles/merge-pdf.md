@@ -12,19 +12,19 @@ Use the **Merge PDF** when you need to combine multiple PDF documents into a sin
 
 ## Step-by-Step Usage
 
-1. **Select and upload multiple PDF files.**: Select and upload multiple PDF files.
-2. **Drag and drop files to set the page order.**: Drag and drop files to set the page order.
-3. **Click merge and download the unified PDF.**: Click merge and download the unified PDF.
+1. **Step 1:** Select and upload multiple PDF files.
+2. **Step 2:** Drag and drop files to set the page order.
+3. **Step 3:** Click merge and download the unified PDF.
 
 ## Practical Example
 
-For example, using the Merge PDF to process file canvas / canvas drawings to generate modified document file client-side.
+For example, load your source documents into Merge PDF, arrange or verify your parameters, and export the finalized output directly in browser memory.
 
 ## Advantages
 
-- **Maintains**: Maintains document hyperlink and outline catalogs
-- **Supports**: Supports merging dozens of files at once
-- **Runs**: Runs locally on your CPU for secure files
+- **Maintains** document hyperlink and outline catalogs
+- **Supports** merging dozens of files at once
+- **Runs** locally on your CPU for secure files
 
 ## Common Mistakes to Avoid
 
@@ -32,7 +32,7 @@ For example, using the Merge PDF to process file canvas / canvas drawings to gen
 
 ## Privacy and Safe Usage
 
-Check the final file before downloading or sharing it. For sensitive files, make sure you understand whether the tool works in the browser or requires server-side processing.
+This utility runs locally inside your browser using client-side APIs, so your files stay on your device without server uploads. Review the generated output before sharing, and keep backups of critical original documents.
 
 ## Related Tools
 

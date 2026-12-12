@@ -12,15 +12,15 @@ Use this to add depth, elevation, and 3D shadows to cards, buttons, and panels i
 
 ## Step-by-Step Usage
 
-1. **Adjust sliders for horizontal offset, vertical offset, blur, and spread.**: Adjust sliders for horizontal offset, vertical offset, blur, and spread.
-2. **Configure shadow colors and toggle inset styles.**: Configure shadow colors and toggle inset styles.
-3. **Copy the completed CSS box-shadow declaration.**: Copy the completed CSS box-shadow declaration.
+1. **Step 1:** Adjust sliders for horizontal offset, vertical offset, blur, and spread.
+2. **Step 2:** Configure shadow colors and toggle inset styles.
+3. **Step 3:** Copy the completed CSS box-shadow declaration.
 
 ## Advantages
 
-- **Real-time**: Real-time visual preview of shadow depth and styling
-- **Outputs**: Outputs clean, standardized CSS box-shadow code blocks
-- **Processed**: Processed locally with zero network delays
+- **Real-time** visual preview of shadow depth and styling
+- **Outputs** clean, standardized CSS box-shadow code blocks
+- **Processed** locally with zero network delays
 
 ## Privacy and Safe Usage
 

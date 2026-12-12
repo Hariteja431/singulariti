@@ -12,19 +12,19 @@ Use the **Denoise Image** when you need to remove digital grain and noise from p
 
 ## Step-by-Step Usage
 
-1. **Select the grainy photo.**: Select the grainy photo.
-2. **Adjust the noise reduction slider.**: Adjust the noise reduction slider.
-3. **Download the smoothed output image.**: Download the smoothed output image.
+1. **Step 1:** Select the grainy photo.
+2. **Step 2:** Adjust the noise reduction slider.
+3. **Step 3:** Download the smoothed output image.
 
 ## Advantages
 
-- **Median**: Median and bilateral filters smooth noise while preserving edges
-- **Reduces**: Reduces speckle artifacts
-- **Runs**: Runs locally in browser cache
+- **Median** and bilateral filters smooth noise while preserving edges
+- **Reduces** speckle artifacts
+- **Runs** locally in browser cache
 
 ## Privacy and Safe Usage
 
-Check the final file before downloading or sharing it. For sensitive files, make sure you understand whether the tool works in the browser or requires server-side processing.
+This utility runs locally inside your browser using client-side APIs, so your files stay on your device without server uploads. Review the generated output before sharing, and keep backups of critical original documents.
 
 ## Related Tools
 

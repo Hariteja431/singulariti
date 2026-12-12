@@ -12,15 +12,15 @@ Use the **Hash Generator** when you need to generate MD5, SHA-1, SHA-256, and SH
 
 ## Step-by-Step Usage
 
-1. **Paste your text string or select a file.**: Paste your text string or select a file.
-2. **Review generated MD5, SHA-1, SHA-256, and SHA-512 hashes.**: Review generated MD5, SHA-1, SHA-256, and SHA-512 hashes.
-3. **Copy the checksum code.**: Copy the checksum code.
+1. **Step 1:** Paste your text string or select a file.
+2. **Step 2:** Review generated MD5, SHA-1, SHA-256, and SHA-512 hashes.
+3. **Step 3:** Copy the checksum code.
 
 ## Advantages
 
-- **Generates**: Generates MD5, SHA-1, SHA-256, and SHA-512 hashes simultaneously
-- **Supports**: Supports text and file checksum inputs
-- **Processed**: Processed locally for security
+- **Generates** MD5, SHA-1, SHA-256, and SHA-512 hashes simultaneously
+- **Supports** text and file checksum inputs
+- **Processed** locally for security
 
 ## Privacy and Safe Usage
 

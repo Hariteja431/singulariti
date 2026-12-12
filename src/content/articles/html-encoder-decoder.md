@@ -1,4 +1,4 @@
-## Why You Need a HTML Encoder/Decoder
+## Why You Need an HTML Encoder/Decoder
 
 Displaying raw code tags like `<` and `>` on web pages causes browsers to render them as HTML tags instead of text.
 
@@ -12,15 +12,15 @@ Use the **HTML Encoder/Decoder** when you need to convert characters to HTML ent
 
 ## Step-by-Step Usage
 
-1. **Paste code or HTML entities.**: Paste code or HTML entities.
-2. **Click Encode (Escape) or Decode (Unescape).**: Click Encode (Escape) or Decode (Unescape).
-3. **Copy the escaped HTML string.**: Copy the escaped HTML string.
+1. **Step 1:** Paste code or HTML entities.
+2. **Step 2:** Click Encode (Escape) or Decode (Unescape).
+3. **Step 3:** Copy the escaped HTML string.
 
 ## Advantages
 
-- **Escapes**: Escapes special characters to standard HTML entities
-- **Decodes**: Decodes parsed entity codes back to text
-- **Processed**: Processed offline securely
+- **Escapes** special characters to standard HTML entities
+- **Decodes** parsed entity codes back to text
+- **Processed** offline securely
 
 ## Privacy and Safe Usage
 

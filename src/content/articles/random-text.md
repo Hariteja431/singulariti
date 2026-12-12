@@ -12,18 +12,18 @@ Use the **Random Text Generator** when you need to generate random text strings 
 
 ## Step-by-Step Usage
 
-1. **Set length and character options (numbers, letters, symbols).**: Set length and character options (numbers, letters, symbols).
-2. **Generate and copy the random text string.**: Generate and copy the random text string.
+1. **Step 1:** Set length and character options (numbers, letters, symbols).
+2. **Step 2:** Generate and copy the random text string.
 
 ## Advantages
 
-- **Generates**: Generates cryptographically secure random strings
-- **Customizable**: Customizable character pools
-- **Runs**: Runs offline securely
+- **Generates** cryptographically secure random strings
+- **Customizable** character pools
+- **Runs** offline securely
 
 ## Privacy and Safe Usage
 
-Review sensitive text before pasting it into any online tool. If the tool runs in the browser, processing can happen locally, but users should still avoid sharing private passwords, tokens, personal IDs, or confidential content.
+All text processing happens locally inside your active browser tab with zero server transmission or logging. Even so, avoid working with sensitive credentials on shared or public devices, and clear your browser tab when finished.
 
 ## Related Tools
 

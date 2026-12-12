@@ -12,20 +12,20 @@ Use this to create animated banner advertisements, reaction memes, or step-by-st
 
 ## Step-by-Step Usage
 
-1. **Upload your separate image frames in the correct sequence.**: Upload your separate image frames in the correct sequence.
-2. **Adjust the frame delay (in milliseconds) and loop count parameters.**: Adjust the frame delay (in milliseconds) and loop count parameters.
-3. **Click generate to assemble the animated GIF in your browser.**: Click generate to assemble the animated GIF in your browser.
-4. **Download the completed GIF file to your device.**: Download the completed GIF file to your device.
+1. **Step 1:** Upload your separate image frames in the correct sequence.
+2. **Step 2:** Adjust the frame delay (in milliseconds) and loop count parameters.
+3. **Step 3:** Click generate to assemble the animated GIF in your browser.
+4. **Step 4:** Download the completed GIF file to your device.
 
 ## Advantages
 
-- **Converts**: Converts separate images into standard animated GIF files
-- **Customizable**: Customizable frame rate timing and looping options
-- **Executes**: Executes 100% locally on your computer CPU
+- **Converts** separate images into standard animated GIF files
+- **Customizable** frame rate timing and looping options
+- **Executes** 100% locally on your computer CPU
 
 ## Privacy and Safe Usage
 
-Check the final file before downloading or sharing it. For sensitive files, make sure you understand whether the tool works in the browser or requires server-side processing.
+This utility runs locally inside your browser using client-side APIs, so your files stay on your device without server uploads. Review the generated output before sharing, and keep backups of critical original documents.
 
 ## Related Tools
 

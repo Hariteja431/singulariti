@@ -2,6 +2,7 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   compress: true,
+  serverExternalPackages: ['jsdom', 'isomorphic-dompurify'],
   images: {
     formats: ['image/avif', 'image/webp'],
   },

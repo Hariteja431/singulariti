@@ -12,15 +12,15 @@ Use the **GST Calculator** when you need to calculate Goods and Services Tax (GS
 
 ## Step-by-Step Usage
 
-1. **Enter the base product amount.**: Enter the base product amount.
-2. **Select the GST rate percentage (e.g. 5%, 12%, 18%, 28%).**: Select the GST rate percentage (e.g. 5%, 12%, 18%, 28%).
-3. **Click Add GST or Remove GST to see calculations.**: Click Add GST or Remove GST to see calculations.
+1. **Step 1:** Enter the base product amount.
+2. **Step 2:** Select the GST rate percentage (e.g. 5%, 12%, 18%, 28%).
+3. **Step 3:** Click Add GST or Remove GST to see calculations.
 
 ## Advantages
 
-- **Calculates**: Calculates both inclusive and exclusive GST values
-- **Splits**: Splits outputs into CGST and SGST logs
-- **Runs**: Runs client-side instantly
+- **Calculates** both inclusive and exclusive GST values
+- **Splits** outputs into CGST and SGST logs
+- **Runs** client-side instantly
 
 ## Privacy and Safe Usage
 

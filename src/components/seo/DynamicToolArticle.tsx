@@ -5,9 +5,10 @@ import { CheckCircle2, AlertTriangle, ShieldCheck, HelpCircle, ListOrdered } fro
 
 interface DynamicToolArticleProps {
   tool: ToolRegistryItem;
+  omitFaqSchema?: boolean;
 }
 
-export function DynamicToolArticle({ tool }: DynamicToolArticleProps) {
+export function DynamicToolArticle({ tool, omitFaqSchema = false }: DynamicToolArticleProps) {
   const details = getToolDetails(tool.id, tool.name, tool.description);
 
   const faqSchema = {
@@ -38,10 +39,12 @@ export function DynamicToolArticle({ tool }: DynamicToolArticleProps) {
   return (
     <article className="w-full max-w-4xl mx-auto mt-16 mb-12 px-4 space-y-12">
       {/* Schema.org Structured Data */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
-      />
+      {!omitFaqSchema && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+        />
+      )}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema) }}

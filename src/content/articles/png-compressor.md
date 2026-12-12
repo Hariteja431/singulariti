@@ -12,20 +12,20 @@ Use the **PNG Compressor** when you need to compress PNG graphic files while pre
 
 ## Step-by-Step Usage
 
-1. **Select and load your PNG graphic file.**: Select and load your PNG graphic file.
-2. **Adjust the optimization depth settings if available.**: Adjust the optimization depth settings if available.
-3. **Wait for the pixel filter analysis to complete locally.**: Wait for the pixel filter analysis to complete locally.
-4. **Save the optimized transparent PNG to your device.**: Save the optimized transparent PNG to your device.
+1. **Step 1:** Select and load your PNG graphic file.
+2. **Step 2:** Adjust the optimization depth settings if available.
+3. **Step 3:** Wait for the pixel filter analysis to complete locally.
+4. **Step 4:** Save the optimized transparent PNG to your device.
 
 ## Advantages
 
-- **Preserves**: Preserves transparent alpha channels perfectly
-- **Applies**: Applies lossless color indexing to reduce file size
-- **Zero**: Zero uploads to remote networks, protecting design assets
+- **Preserves** transparent alpha channels perfectly
+- **Applies** lossless color indexing to reduce file size
+- **Zero** uploads to remote networks, protecting design assets
 
 ## Privacy and Safe Usage
 
-Check the final file before downloading or sharing it. For sensitive files, make sure you understand whether the tool works in the browser or requires server-side processing.
+This utility runs locally inside your browser using client-side APIs, so your files stay on your device without server uploads. Review the generated output before sharing, and keep backups of critical original documents.
 
 ## Related Tools
 

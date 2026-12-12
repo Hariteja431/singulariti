@@ -12,19 +12,19 @@ Use the **JPG to PDF** when you need to convert JPG images into a single PDF doc
 
 ## Step-by-Step Usage
 
-1. **Upload one or more JPG images.**: Upload one or more JPG images.
-2. **Set page layout preferences (margins, orientation).**: Set page layout preferences (margins, orientation).
-3. **Convert and download the unified PDF document.**: Convert and download the unified PDF document.
+1. **Step 1:** Upload one or more JPG images.
+2. **Step 2:** Set page layout preferences (margins, orientation).
+3. **Step 3:** Convert and download the unified PDF document.
 
 ## Advantages
 
-- **Packs**: Packs multiple photos into a single structured PDF
-- **Maintains**: Maintains original image resolution
-- **Processed**: Processed locally for secure documents
+- **Packs** multiple photos into a single structured PDF
+- **Maintains** original image resolution
+- **Processed** locally for secure documents
 
 ## Privacy and Safe Usage
 
-Check the final file before downloading or sharing it. For sensitive files, make sure you understand whether the tool works in the browser or requires server-side processing.
+This utility runs locally inside your browser using client-side APIs, so your files stay on your device without server uploads. Review the generated output before sharing, and keep backups of critical original documents.
 
 ## Related Tools
 

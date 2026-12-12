@@ -12,19 +12,19 @@ Use the **Image Metadata Viewer** when you need to extract and display hidden EX
 
 ## Step-by-Step Usage
 
-1. **Upload a JPEG, PNG, or WebP photo.**: Upload a JPEG, PNG, or WebP photo.
-2. **Review the parsed metadata tables shown on the screen.**: Review the parsed metadata tables shown on the screen.
-3. **Toggle between EXIF, GPS, and camera hardware tags.**: Toggle between EXIF, GPS, and camera hardware tags.
+1. **Step 1:** Upload a JPEG, PNG, or WebP photo.
+2. **Step 2:** Review the parsed metadata tables shown on the screen.
+3. **Step 3:** Toggle between EXIF, GPS, and camera hardware tags.
 
 ## Advantages
 
-- **Displays**: Displays camera shutter, ISO, date, and lens metrics
-- **Shows**: Shows geolocation tags with map coordinates
-- **Runs**: Runs entirely client-side to ensure privacy
+- **Displays** camera shutter, ISO, date, and lens metrics
+- **Shows** geolocation tags with map coordinates
+- **Runs** entirely client-side to ensure privacy
 
 ## Privacy and Safe Usage
 
-Check the final file before downloading or sharing it. For sensitive files, make sure you understand whether the tool works in the browser or requires server-side processing.
+This utility runs locally inside your browser using client-side APIs, so your files stay on your device without server uploads. Review the generated output before sharing, and keep backups of critical original documents.
 
 ## Related Tools
 

@@ -12,15 +12,15 @@ Use the **Age Calculator** when you need to calculate exact chronological age du
 
 ## Step-by-Step Usage
 
-1. **Select your date of birth.**: Select your date of birth.
-2. **Select target calculation date (defaults to current date).**: Select target calculation date (defaults to current date).
-3. **Review age in years, months, weeks, days, and seconds.**: Review age in years, months, weeks, days, and seconds.
+1. **Step 1:** Select your date of birth.
+2. **Step 2:** Select target calculation date (defaults to current date).
+3. **Step 3:** Review age in years, months, weeks, days, and seconds.
 
 ## Advantages
 
-- **Calculates**: Calculates age down to the exact day and second
-- **Displays**: Displays next birthday countdown timer
-- **Runs**: Runs locally in browser RAM
+- **Calculates** age down to the exact day and second
+- **Displays** next birthday countdown timer
+- **Runs** locally in browser RAM
 
 ## Privacy and Safe Usage
 

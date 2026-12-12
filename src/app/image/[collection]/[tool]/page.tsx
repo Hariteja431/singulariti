@@ -14,6 +14,8 @@ import { getToolByPath, getCategoryById } from '@/registry';
 import { SeoSchema } from '@/components/tools/shared/SeoSchema';
 import { getUtilitySEO } from '@/lib/seo/utilityMetadata';
 import { ToolContentBlock } from '@/components/seo/ToolContentBlock';
+import fs from 'fs';
+import path from 'path';
 
 const EngineMap: Record<string, React.ElementType> = {
   compression: ToolEngine,
@@ -38,7 +40,15 @@ export default async function ToolPage(props: { params: Promise<{ collection: st
 
   const seo = getUtilitySEO(tool.id);
 
-
+  let article = '';
+  try {
+    const articlePath = path.join(process.cwd(), 'src', 'content', 'articles', `${tool.id}.md`);
+    if (fs.existsSync(articlePath)) {
+      article = fs.readFileSync(articlePath, 'utf8');
+    }
+  } catch (e) {
+    // Ignore if not found
+  }
 
   return (
     <>
@@ -73,7 +83,7 @@ export default async function ToolPage(props: { params: Promise<{ collection: st
         </section>
 
         {/* SEO / Content Section */}
-        <ToolContentBlock utilityId={tool.id} tool={tool} />
+        <ToolContentBlock utilityId={tool.id} tool={tool} article={article || undefined} />
 
 
         {/* Schema Markup */}

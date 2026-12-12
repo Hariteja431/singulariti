@@ -12,19 +12,19 @@ Use the **Pixelate Image** when you need to pixelate images with customizable bl
 
 ## Step-by-Step Usage
 
-1. **Upload your image file.**: Upload your image file.
-2. **Adjust the pixel size slider.**: Adjust the pixel size slider.
-3. **Download the pixelated image.**: Download the pixelated image.
+1. **Step 1:** Upload your image file.
+2. **Step 2:** Adjust the pixel size slider.
+3. **Step 3:** Download the pixelated image.
 
 ## Advantages
 
-- **Adjustable**: Adjustable censor block size
-- **Runs**: Runs offline on your CPU
-- **Ensures**: Ensures privacy by altering pixel data permanently
+- **Adjustable** censor block size
+- **Runs** offline on your CPU
+- **Ensures** privacy by altering pixel data permanently
 
 ## Privacy and Safe Usage
 
-Check the final file before downloading or sharing it. For sensitive files, make sure you understand whether the tool works in the browser or requires server-side processing.
+This utility runs locally inside your browser using client-side APIs, so your files stay on your device without server uploads. Review the generated output before sharing, and keep backups of critical original documents.
 
 ## Related Tools
 

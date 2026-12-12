@@ -12,15 +12,15 @@ Use the **Income Tax Calculator** when you need to estimate tax liabilities unde
 
 ## Step-by-Step Usage
 
-1. **Enter your annual gross income.**: Enter your annual gross income.
-2. **Input tax deductions (like 80C, HRA, health premiums).**: Input tax deductions (like 80C, HRA, health premiums).
-3. **Compare estimated tax liabilities under the Old and New tax regimes.**: Compare estimated tax liabilities under the Old and New tax regimes.
+1. **Step 1:** Enter your annual gross income.
+2. **Step 2:** Input tax deductions (like 80C, HRA, health premiums).
+3. **Step 3:** Compare estimated tax liabilities under the Old and New tax regimes.
 
 ## Advantages
 
-- **Compares**: Compares Old vs New tax slabs side-by-side
-- **Supports**: Supports multiple deduction fields
-- **Runs**: Runs 100% locally to protect private income data
+- **Compares** Old vs New tax slabs side-by-side
+- **Supports** multiple deduction fields
+- **Runs** 100% locally to protect private income data
 
 ## Privacy and Safe Usage
 

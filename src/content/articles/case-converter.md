@@ -12,19 +12,19 @@ Use the **Case Converter** when you need to convert text between uppercase, lowe
 
 ## Step-by-Step Usage
 
-1. **Paste your text block.**: Paste your text block.
-2. **Select casing style (UPPERCASE, lowercase, Title Case, Sentence case).**: Select casing style (UPPERCASE, lowercase, Title Case, Sentence case).
-3. **Copy the converted text output.**: Copy the converted text output.
+1. **Step 1:** Paste your text block.
+2. **Step 2:** Select casing style (UPPERCASE, lowercase, Title Case, Sentence case).
+3. **Step 3:** Copy the converted text output.
 
 ## Advantages
 
-- **Converts**: Converts text casing instantly
-- **Preserves**: Preserves paragraph and spacing structures
-- **Processed**: Processed client-side safely
+- **Converts** text casing instantly
+- **Preserves** paragraph and spacing structures
+- **Processed** client-side safely
 
 ## Privacy and Safe Usage
 
-Review sensitive text before pasting it into any online tool. If the tool runs in the browser, processing can happen locally, but users should still avoid sharing private passwords, tokens, personal IDs, or confidential content.
+All text processing happens locally inside your active browser tab with zero server transmission or logging. Even so, avoid working with sensitive credentials on shared or public devices, and clear your browser tab when finished.
 
 ## Related Tools
 

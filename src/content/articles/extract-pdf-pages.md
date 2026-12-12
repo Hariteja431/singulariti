@@ -12,19 +12,19 @@ Use the **Extract PDF Pages** when you need to extract specific pages from a PDF
 
 ## Step-by-Step Usage
 
-1. **Upload your PDF file.**: Upload your PDF file.
-2. **Select target page numbers visually or enter ranges.**: Select target page numbers visually or enter ranges.
-3. **Extract and download the new document.**: Extract and download the new document.
+1. **Step 1:** Upload your PDF file.
+2. **Step 2:** Select target page numbers visually or enter ranges.
+3. **Step 3:** Extract and download the new document.
 
 ## Advantages
 
-- **Extracts**: Extracts pages cleanly into a new lightweight PDF
-- **Preserves**: Preserves interactive forms and select text
-- **Runs**: Runs client-side for safety
+- **Extracts** pages cleanly into a new lightweight PDF
+- **Preserves** interactive forms and select text
+- **Runs** client-side for safety
 
 ## Privacy and Safe Usage
 
-Check the final file before downloading or sharing it. For sensitive files, make sure you understand whether the tool works in the browser or requires server-side processing.
+This utility runs locally inside your browser using client-side APIs, so your files stay on your device without server uploads. Review the generated output before sharing, and keep backups of critical original documents.
 
 ## Related Tools
 

@@ -12,15 +12,15 @@ Use the **Time Duration Calculator** when you need to calculate duration between
 
 ## Step-by-Step Usage
 
-1. **Select start time.**: Select start time.
-2. **Select end time.**: Select end time.
-3. **Review elapsed time in hours, minutes, and seconds.**: Review elapsed time in hours, minutes, and seconds.
+1. **Step 1:** Select start time.
+2. **Step 2:** Select end time.
+3. **Step 3:** Review elapsed time in hours, minutes, and seconds.
 
 ## Advantages
 
-- **Calculates**: Calculates time differences in base-60 format accurately
-- **Supports**: Supports both 12-hour and 24-hour time formats
-- **Runs**: Runs locally in browser RAM
+- **Calculates** time differences in base-60 format accurately
+- **Supports** both 12-hour and 24-hour time formats
+- **Runs** locally in browser RAM
 
 ## Privacy and Safe Usage
 

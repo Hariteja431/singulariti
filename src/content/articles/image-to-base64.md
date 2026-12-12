@@ -12,19 +12,19 @@ Use the **Image to Base64** when you need to convert image files to Base64 encod
 
 ## Step-by-Step Usage
 
-1. **Upload your image file.**: Upload your image file.
-2. **Copy the generated Base64 data URL string.**: Copy the generated Base64 data URL string.
-3. **Paste the code directly in your HTML `<img>` tag or CSS file.**: Paste the code directly in your HTML `<img>` tag or CSS file.
+1. **Step 1:** Upload your image file.
+2. **Step 2:** Copy the generated Base64 data URL string.
+3. **Step 3:** Paste the code directly in your HTML `<img>` tag or CSS file.
 
 ## Advantages
 
-- **Generates**: Generates copy-paste ready HTML, CSS, and raw Base64 outputs
-- **Runs**: Runs offline in browser cache
-- **Protects**: Protects sensitive graphic files
+- **Generates** copy-paste ready HTML, CSS, and raw Base64 outputs
+- **Runs** offline in browser cache
+- **Protects** sensitive graphic files
 
 ## Privacy and Safe Usage
 
-Check the final file before downloading or sharing it. For sensitive files, make sure you understand whether the tool works in the browser or requires server-side processing.
+This utility runs locally inside your browser using client-side APIs, so your files stay on your device without server uploads. Review the generated output before sharing, and keep backups of critical original documents.
 
 ## Related Tools
 

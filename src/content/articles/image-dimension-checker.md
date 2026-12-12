@@ -12,19 +12,19 @@ Use the **Image Dimension Checker** when you need to inspect the exact pixel res
 
 ## Step-by-Step Usage
 
-1. **Select and drop your image file.**: Select and drop your image file.
-2. **Check the instant resolution indicator (Width x Height in pixels).**: Check the instant resolution indicator (Width x Height in pixels).
+1. **Step 1:** Select and drop your image file.
+2. **Step 2:** Check the instant resolution indicator (Width x Height in pixels).
 3. **Inspect the calculated aspect ratio (e.g. 16**: 9).
 
 ## Advantages
 
-- **Calculates**: Calculates exact aspect ratios instantly
-- **Supports**: Supports multi-file dropping
-- **Operates**: Operates offline in your browser
+- **Calculates** exact aspect ratios instantly
+- **Supports** multi-file dropping
+- **Operates** offline in your browser
 
 ## Privacy and Safe Usage
 
-Check the final file before downloading or sharing it. For sensitive files, make sure you understand whether the tool works in the browser or requires server-side processing.
+This utility runs locally inside your browser using client-side APIs, so your files stay on your device without server uploads. Review the generated output before sharing, and keep backups of critical original documents.
 
 ## Related Tools
 

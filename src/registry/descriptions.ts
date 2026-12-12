@@ -154,6 +154,56 @@ const toolActions: Record<string, string> = {
   'svg-optimizer': 'Clean and optimize SVG vector markups by stripping metadata, tags, and coordinates',
   'pdf-image-extractor': 'Extract and download all image files embedded inside a PDF document',
 
+  // Image Editing, Media, Random, Converters & Calculators
+  'crop-image': 'Crop images interactively using custom aspect ratios or freeform pixel selection in your browser',
+  'image-resizer': 'Resize image dimensions by exact pixels or percentage while preserving aspect ratio',
+  'rotate-image': 'Rotate images clockwise or counter-clockwise by 90 degrees or custom angles',
+  'flip-image': 'Flip and mirror images horizontally or vertically with instant canvas preview',
+  'image-upscaler': 'Increase image resolution smoothly with anti-aliased scaling directly in your browser',
+  'image-enhancer': 'Enhance photo clarity, color vibrancy, and exposure balance locally',
+  'image-sharpen': 'Sharpen blurry edges and micro-details on photographs without server uploads',
+  'image-denoiser': 'Reduce visual grain and digital noise in low-light photographs locally',
+  'brightness-and-contrast-adjuster': 'Fine-tune photo brightness, contrast, highlights, and shadows interactively',
+  'color-adjuster': 'Adjust image saturation, hue, warmth, exposure, and color balance in real time',
+  'grayscale': 'Convert color photos into balanced black-and-white grayscale images locally',
+  'color-to-black-and-white': 'Convert color photographs into classic monochrome black-and-white tones',
+  'black-and-white-to-color': 'Apply warm, sepia, vintage, or custom color tints to monochrome images',
+  'blur-image': 'Apply smooth Gaussian blur effects to backgrounds or sensitive details in photos',
+  'pixelate-image': 'Pixelate or mosaic-censor faces, license plates, and private areas locally',
+  'add-watermark-to-image': 'Add customizable text or tiled copyright watermarks onto images locally',
+  'add-text-on-image': 'Overlay styled typography, captions, and banners directly onto photos',
+  'add-logo-overlay': 'Place transparent brand logos or badges onto photos with drag-and-drop scaling',
+  'gif-maker': 'Combine sequential frames or photos into animated GIF files directly in your browser',
+  'heic-to-jpg': 'Convert Apple iPhone HEIC and HEIF photographs to universal JPG format locally',
+  'emi-calculator': 'Calculate Equated Monthly Installments (EMI), total interest payable, and repayment totals',
+  'sip-calculator': 'Project Systematic Investment Plan (SIP) maturity wealth and compounded returns',
+  'compound-interest-calculator': 'Model compound interest growth across daily, monthly, quarterly, or annual compounding',
+  'online-voice-recorder': 'Record crystal-clear voice memos and audio clips locally using your microphone',
+  'audio-trimmer': 'Cut and trim MP3 or WAV audio tracks visually inside your web browser',
+  'text-to-speech': 'Convert written text into spoken audio using native browser speech synthesis voices',
+  'speech-to-text': 'Transcribe spoken microphone audio into real-time editable text locally',
+  'screen-recorder': 'Capture screen recordings and browser tabs with optional system or mic audio locally',
+  'webcam-recorder': 'Record webcam video clips directly in your browser without installing software',
+  'wheel-spinner': 'Create and spin a customizable random prize or decision wheel directly in your browser',
+  'random-number': 'Generate unbiased random numbers within any minimum and maximum range locally',
+  'dice-roller': 'Roll virtual multi-sided tabletop dice instantly with zero setup',
+  'coin-flipper': 'Flip a fair virtual coin using browser cryptographic randomness',
+  'length-converter': 'Convert metric and imperial length units including meters, kilometers, feet, and miles',
+  'weight-converter': 'Convert mass and weight measurements across kilograms, grams, pounds, and ounces',
+  'temperature-converter': 'Convert temperatures accurately between Celsius, Fahrenheit, and Kelvin scales',
+  'area-converter': 'Convert surface area units including square meters, acres, hectares, and square feet',
+  'volume-converter': 'Convert liquid and dry volume measurements across liters, gallons, milliliters, and cups',
+  'speed-converter': 'Convert velocity units between km/h, mph, meters per second, and knots',
+  'time-converter': 'Convert time intervals across seconds, minutes, hours, days, weeks, and years',
+  'data-storage-converter': 'Convert digital storage units across bytes, KB, MB, GB, and TB',
+  'fuel-efficiency-converter': 'Convert fuel economy metrics between km/L, MPG, and L/100km',
+  'angle-converter': 'Convert geometric angle measurements between degrees, radians, and gradians',
+  'pressure-converter': 'Convert pressure units across Pascals, bar, PSI, and standard atmospheres',
+  'energy-converter': 'Convert energy units between Joules, calories, kilowatt-hours, and BTUs',
+  'power-converter': 'Convert mechanical and electrical power between watts, kilowatts, and horsepower',
+  'frequency-converter': 'Convert wave and clock frequency units across Hz, kHz, MHz, and GHz',
+  'number-base-converter': 'Convert numbers seamlessly between Binary, Octal, Decimal, and Hexadecimal',
+
   // PDF Tools - Management
   'merge-pdf': 'Combine multiple PDF documents into a single unified file in your chosen order',
   'split-pdf': 'Split a PDF document into multiple files by specifying custom page ranges',
@@ -229,7 +279,7 @@ export function getDynamicToolDescription(
       } else if (categoryId === 'convert') {
         actionText = `Convert measurements and calculate units with the ${toolName.toLowerCase()} module.`;
       } else {
-        actionText = `Free online ${toolName.toLowerCase()} utility to help format and inspect parameters.`;
+        actionText = `Use the browser-based ${toolName.toLowerCase()} locally with fast client-side execution and zero uploads.`;
       }
     }
   }

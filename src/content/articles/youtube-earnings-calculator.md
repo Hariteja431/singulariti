@@ -12,15 +12,15 @@ Use the **YouTube Earnings Calculator** when you need to estimate YouTube moneti
 
 ## Step-by-Step Usage
 
-1. **Enter expected daily or monthly video views.**: Enter expected daily or monthly video views.
-2. **Set estimated RPM/CPM dollar range using the slider.**: Set estimated RPM/CPM dollar range using the slider.
-3. **Review estimated daily, monthly, and yearly creator earnings.**: Review estimated daily, monthly, and yearly creator earnings.
+1. **Step 1:** Enter expected daily or monthly video views.
+2. **Step 2:** Set estimated RPM/CPM dollar range using the slider.
+3. **Step 3:** Review estimated daily, monthly, and yearly creator earnings.
 
 ## Advantages
 
-- **Simulates**: Simulates varying CPM thresholds
-- **Calculates**: Calculates daily, monthly, and yearly estimates
-- **Runs**: Runs client-side securely
+- **Simulates** varying CPM thresholds
+- **Calculates** daily, monthly, and yearly estimates
+- **Runs** client-side securely
 
 ## Privacy and Safe Usage
 

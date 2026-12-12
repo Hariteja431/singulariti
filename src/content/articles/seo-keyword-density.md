@@ -12,15 +12,15 @@ Use the **Keyword Density Checker** when you need to analyze keyword frequency d
 
 ## Step-by-Step Usage
 
-1. **Paste your article copy.**: Paste your article copy.
-2. **Review keyword tables sorted by frequency and density percentage.**: Review keyword tables sorted by frequency and density percentage.
-3. **Verify that key terms stay within target thresholds.**: Verify that key terms stay within target thresholds.
+1. **Step 1:** Paste your article copy.
+2. **Step 2:** Review keyword tables sorted by frequency and density percentage.
+3. **Step 3:** Verify that key terms stay within target thresholds.
 
 ## Advantages
 
-- **Analyzes**: Analyzes keyword percentages to prevent stuffing
-- **Filters**: Filters out standard filler stop-words automatically
-- **Processed**: Processed client-side safely
+- **Analyzes** keyword percentages to prevent stuffing
+- **Filters** out standard filler stop-words automatically
+- **Processed** client-side safely
 
 ## Privacy and Safe Usage
 

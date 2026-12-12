@@ -12,9 +12,9 @@ Use the **QR Code Generator** when you need to generate custom, styled QR codes 
 
 ## Step-by-Step Usage
 
-1. **Type or paste your link/text into the generator.**: Type or paste your link/text into the generator.
-2. **Adjust styling settings (colors, block sizes).**: Adjust styling settings (colors, block sizes).
-3. **Download the vector SVG or PNG QR code.**: Download the vector SVG or PNG QR code.
+1. **Step 1:** Type or paste your link/text into the generator.
+2. **Step 2:** Adjust styling settings (colors, block sizes).
+3. **Step 3:** Download the vector SVG or PNG QR code.
 
 ## Practical Example
 
@@ -22,9 +22,9 @@ For example, using the QR Code Generator to process configuration settings to ge
 
 ## Advantages
 
-- **Exports**: Exports vector SVG graphics for sharp printing
-- **Includes**: Includes adjustable error correction levels
-- **Generates**: Generates permanent static codes
+- **Exports** vector SVG graphics for sharp printing
+- **Includes** adjustable error correction levels
+- **Generates** permanent static codes
 
 ## Common Mistakes to Avoid
 

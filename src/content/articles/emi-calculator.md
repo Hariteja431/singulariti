@@ -1,4 +1,4 @@
-## Why You Need a EMI Calculator
+## Why You Need an EMI Calculator
 
 Estimating monthly loan payments with varying interest rates manually is complex.
 
@@ -12,10 +12,10 @@ Use the **EMI Calculator** when you need to calculate Equated Monthly Installmen
 
 ## Step-by-Step Usage
 
-1. **Enter the loan principal sum.**: Enter the loan principal sum.
-2. **Enter the annual interest rate.**: Enter the annual interest rate.
-3. **Select the loan tenure in years or months.**: Select the loan tenure in years or months.
-4. **Review the monthly EMI amount and amortization schedule.**: Review the monthly EMI amount and amortization schedule.
+1. **Step 1:** Enter the loan principal sum.
+2. **Step 2:** Enter the annual interest rate.
+3. **Step 3:** Select the loan tenure in years or months.
+4. **Step 4:** Review the monthly EMI amount and amortization schedule.
 
 ## Practical Example
 
@@ -23,9 +23,9 @@ For example, using the EMI Calculator to process principal loan amount to genera
 
 ## Advantages
 
-- **Generates**: Generates detailed monthly amortization schedules
-- **Displays**: Displays total interest and principal splits
-- **Runs**: Runs client-side in RAM safely
+- **Generates** detailed monthly amortization schedules
+- **Displays** total interest and principal splits
+- **Runs** client-side in RAM safely
 
 ## Common Mistakes to Avoid
 

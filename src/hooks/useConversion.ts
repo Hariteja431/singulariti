@@ -25,6 +25,38 @@ export function useConversion() {
       setIsProcessing(true);
       setError(null);
 
+      // HEIC / HEIF photos cannot be decoded natively via OffscreenCanvas in Chrome/Firefox;
+      // use client-side heic2any decoder when needed.
+      const isHeicInput = file.type === 'image/heic' || file.type === 'image/heif' ||
+        /\.heic$|\.heif$/i.test(file.name || '');
+
+      if (isHeicInput) {
+        import('heic2any').then(async (mod) => {
+          try {
+            const heic2any = mod.default;
+            const outType = toFormat === 'image/png' ? 'image/png' : 'image/jpeg';
+            const converted = await heic2any({ blob: file, toType: outType, quality: 0.9 });
+            const blob = Array.isArray(converted) ? converted[0] : converted;
+            setIsProcessing(false);
+            resolve({
+              blob,
+              originalSize: file.size,
+              newSize: blob.size,
+              url: URL.createObjectURL(blob)
+            });
+          } catch (err) {
+            setIsProcessing(false);
+            const msg = err instanceof Error ? err.message : 'Failed to decode HEIC image.';
+            setError(msg);
+            reject(new Error(msg));
+          }
+        }).catch((err) => {
+          setIsProcessing(false);
+          reject(err);
+        });
+        return;
+      }
+
       // SVG to Raster conversion CANNOT happen in a web worker due to lack of DOM for parsing XML.
       // We must handle it here on the main thread.
       const isSvgInput = file.type.includes('svg') || (file.name && file.name.toLowerCase().includes('.svg'));

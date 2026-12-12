@@ -100,9 +100,6 @@ export default async function BlogPostPage({ params }: PageProps) {
                 <Shield className="w-4 h-4 text-primary" />
                 <span className="font-medium text-[12px] text-primary">Local Browser-Side Processing (Privacy Guaranteed)</span>
               </div>
-              <span className="text-xs text-slate-400 bg-surface/50 border border-border px-3 py-1 rounded-lg">
-                Focus target: {post.wordCountTarget} ({post.lineCountTarget})
-              </span>
             </div>
           </header>
 

@@ -12,15 +12,15 @@ Use this to generate secure user password hashes for databases or verify login c
 
 ## Step-by-Step Usage
 
-1. **Type the password string to hash.**: Type the password string to hash.
-2. **Adjust the cost factor salt rounds (default 10).**: Adjust the cost factor salt rounds (default 10).
-3. **Click generate to calculate the secure hash or verify existing hashes.**: Click generate to calculate the secure hash or verify existing hashes.
+1. **Step 1:** Type the password string to hash.
+2. **Step 2:** Adjust the cost factor salt rounds (default 10).
+3. **Step 3:** Click generate to calculate the secure hash or verify existing hashes.
 
 ## Advantages
 
-- **Generates**: Generates standard Blowfish Bcrypt hashes securely
-- **Includes**: Includes a direct verification tool to test passwords against hashes
-- **Operates**: Operates 100% offline in browser memory
+- **Generates** standard Blowfish Bcrypt hashes securely
+- **Includes** a direct verification tool to test passwords against hashes
+- **Operates** 100% offline in browser memory
 
 ## Privacy and Safe Usage
 

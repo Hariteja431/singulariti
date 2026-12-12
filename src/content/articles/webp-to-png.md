@@ -12,19 +12,19 @@ Use the **WebP to PNG** when you need to convert WebP images into transparent PN
 
 ## Step-by-Step Usage
 
-1. **Upload your WebP graphic file.**: Upload your WebP graphic file.
-2. **Click the convert button.**: Click the convert button.
-3. **Save the lossless PNG graphic.**: Save the lossless PNG graphic.
+1. **Step 1:** Upload your WebP graphic file.
+2. **Step 2:** Click the convert button.
+3. **Step 3:** Save the lossless PNG graphic.
 
 ## Advantages
 
-- **Preserves**: Preserves transparent alpha pixels during conversion
-- **Outputs**: Outputs standard lossless PNG structures
-- **Zero**: Zero server risk
+- **Preserves** transparent alpha pixels during conversion
+- **Outputs** standard lossless PNG structures
+- **Zero** server risk
 
 ## Privacy and Safe Usage
 
-Check the final file before downloading or sharing it. For sensitive files, make sure you understand whether the tool works in the browser or requires server-side processing.
+This utility runs locally inside your browser using client-side APIs, so your files stay on your device without server uploads. Review the generated output before sharing, and keep backups of critical original documents.
 
 ## Related Tools
 

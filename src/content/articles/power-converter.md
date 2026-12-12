@@ -12,15 +12,15 @@ Use the **Power Converter** when you need to convert power and rate of work meas
 
 ## Step-by-Step Usage
 
-1. **Enter power value.**: Enter power value.
-2. **Select source unit (Watts, kilowatts, horsepower).**: Select source unit (Watts, kilowatts, horsepower).
-3. **Review converted power values.**: Review converted power values.
+1. **Step 1:** Enter power value.
+2. **Step 2:** Select source unit (Watts, kilowatts, horsepower).
+3. **Step 3:** Review converted power values.
 
 ## Advantages
 
-- **Converts**: Converts power across mechanical and electrical units
-- **Standardizes**: Standardizes horsepower measurements
-- **Runs**: Runs offline securely
+- **Converts** power across mechanical and electrical units
+- **Standardizes** horsepower measurements
+- **Runs** offline securely
 
 ## Privacy and Safe Usage
 

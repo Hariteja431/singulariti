@@ -2,6 +2,7 @@ import React from 'react';
 import Link from 'next/link';
 
 import { Logo } from '../ui/Logo';
+import { CookieSettingsButton } from './CookieConsent';
 
 export function Footer() {
   return (
@@ -102,6 +103,7 @@ export function Footer() {
               <Link href="/cookie-policy" className="text-[13px] text-slate hover:text-primary-text transition-colors">Cookie Policy</Link>
               <Link href="/editorial-policy" className="text-[13px] text-slate hover:text-primary-text transition-colors">Editorial Policy</Link>
               <Link href="/disclaimer" className="text-[13px] text-slate hover:text-primary-text transition-colors">Disclaimer</Link>
+              <CookieSettingsButton />
             </nav>
           </div>
         </div>

@@ -12,15 +12,15 @@ Use this to design buttons, background headers, and custom borders for modern we
 
 ## Step-by-Step Usage
 
-1. **Add and drag color stop nodes on the visual gradient bar.**: Add and drag color stop nodes on the visual gradient bar.
-2. **Select gradient type (linear, radial, conic) and customize the angle.**: Select gradient type (linear, radial, conic) and customize the angle.
-3. **Copy the generated CSS background-image code.**: Copy the generated CSS background-image code.
+1. **Step 1:** Add and drag color stop nodes on the visual gradient bar.
+2. **Step 2:** Select gradient type (linear, radial, conic) and customize the angle.
+3. **Step 3:** Copy the generated CSS background-image code.
 
 ## Advantages
 
-- **Interactive**: Interactive visual color stop controls
-- **Generates**: Generates cross-browser compatible CSS code declarations
-- **Runs**: Runs locally in browser RAM instantly
+- **Interactive** visual color stop controls
+- **Generates** cross-browser compatible CSS code declarations
+- **Runs** locally in browser RAM instantly
 
 ## Privacy and Safe Usage
 

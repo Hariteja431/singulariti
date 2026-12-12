@@ -12,19 +12,19 @@ Use the **PNG to WebP** when you need to convert PNG graphics to modern WebP fil
 
 ## Step-by-Step Usage
 
-1. **Select the transparent PNG file.**: Select the transparent PNG file.
-2. **Click convert to translate pixel maps.**: Click convert to translate pixel maps.
-3. **Download the lightweight transparent WebP file.**: Download the lightweight transparent WebP file.
+1. **Step 1:** Select the transparent PNG file.
+2. **Step 2:** Click convert to translate pixel maps.
+3. **Step 3:** Download the lightweight transparent WebP file.
 
 ## Advantages
 
-- **Retains**: Retains transparency channels with WebP compression
-- **Reduces**: Reduces file size by up to 50% compared to PNG
-- **Secure**: Secure client-side processing
+- **Retains** transparency channels with WebP compression
+- **Reduces** file size by up to 50% compared to PNG
+- **Secure** client-side processing
 
 ## Privacy and Safe Usage
 
-Check the final file before downloading or sharing it. For sensitive files, make sure you understand whether the tool works in the browser or requires server-side processing.
+This utility runs locally inside your browser using client-side APIs, so your files stay on your device without server uploads. Review the generated output before sharing, and keep backups of critical original documents.
 
 ## Related Tools
 

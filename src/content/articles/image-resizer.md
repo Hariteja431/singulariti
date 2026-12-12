@@ -12,20 +12,20 @@ Use the **Image Resizer** when you need to resize image dimensions while maintai
 
 ## Step-by-Step Usage
 
-1. **Upload your photo file.**: Upload your photo file.
-2. **Enter custom width and height dimensions, or select percentage scales.**: Enter custom width and height dimensions, or select percentage scales.
-3. **Toggle the aspect ratio lock setting.**: Toggle the aspect ratio lock setting.
-4. **Download the resized image file.**: Download the resized image file.
+1. **Step 1:** Upload your photo file.
+2. **Step 2:** Enter custom width and height dimensions, or select percentage scales.
+3. **Step 3:** Toggle the aspect ratio lock setting.
+4. **Step 4:** Download the resized image file.
 
 ## Advantages
 
-- **Locks**: Locks aspect ratio to prevent image stretching
-- **Reduces**: Reduces file size along with pixel width/height
-- **Runs**: Runs locally on your device CPU
+- **Locks** aspect ratio to prevent image stretching
+- **Reduces** file size along with pixel width/height
+- **Runs** locally on your device CPU
 
 ## Privacy and Safe Usage
 
-Check the final file before downloading or sharing it. For sensitive files, make sure you understand whether the tool works in the browser or requires server-side processing.
+This utility runs locally inside your browser using client-side APIs, so your files stay on your device without server uploads. Review the generated output before sharing, and keep backups of critical original documents.
 
 ## Related Tools
 

@@ -12,15 +12,15 @@ Use the **Meta Tag Generator** when you need to generate search engine compliant
 
 ## Step-by-Step Usage
 
-1. **Fill in website title, description, and keywords.**: Fill in website title, description, and keywords.
-2. **Set indexing directives (allow follow, allow index).**: Set indexing directives (allow follow, allow index).
-3. **Copy the generated HTML meta tags and paste them in your `<head>` section.**: Copy the generated HTML meta tags and paste them in your `<head>` section.
+1. **Step 1:** Fill in website title, description, and keywords.
+2. **Step 2:** Set indexing directives (allow follow, allow index).
+3. **Step 3:** Copy the generated HTML meta tags and paste them in your `<head>` section.
 
 ## Advantages
 
-- **Generates**: Generates search engine compliant HTML meta tags
-- **Includes**: Includes social media OpenGraph tags
-- **No**: No registration required
+- **Generates** search engine compliant HTML meta tags
+- **Includes** social media OpenGraph tags
+- **No** registration required
 
 ## Privacy and Safe Usage
 

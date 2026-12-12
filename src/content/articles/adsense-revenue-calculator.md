@@ -12,15 +12,15 @@ Use the **AdSense Revenue Calculator** when you need to estimate website Google 
 
 ## Step-by-Step Usage
 
-1. **Enter page impressions.**: Enter page impressions.
-2. **Input CTR percentage and CPC click value.**: Input CTR percentage and CPC click value.
-3. **Check daily, monthly, and yearly projected revenues.**: Check daily, monthly, and yearly projected revenues.
+1. **Step 1:** Enter page impressions.
+2. **Step 2:** Input CTR percentage and CPC click value.
+3. **Step 3:** Check daily, monthly, and yearly projected revenues.
 
 ## Advantages
 
-- **Calculates**: Calculates CPC and CTR revenue splits
-- **Helps**: Helps plan traffic targets for blogs
-- **Runs**: Runs locally in browser RAM
+- **Calculates** CPC and CTR revenue splits
+- **Helps** plan traffic targets for blogs
+- **Runs** locally in browser RAM
 
 ## Privacy and Safe Usage
 

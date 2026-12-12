@@ -1,4 +1,4 @@
-## Why You Need a HTML Minifier
+## Why You Need an HTML Minifier
 
 Bloated HTML files increase page load weights and slow down web indexing.
 
@@ -12,15 +12,15 @@ Use the **HTML Minifier** when you need to minify HTML source code files during 
 
 ## Step-by-Step Usage
 
-1. **Paste raw HTML code.**: Paste raw HTML code.
-2. **Select minification options.**: Select minification options.
-3. **Copy the compressed HTML code.**: Copy the compressed HTML code.
+1. **Step 1:** Paste raw HTML code.
+2. **Step 2:** Select minification options.
+3. **Step 3:** Copy the compressed HTML code.
 
 ## Advantages
 
-- **Strips**: Strips HTML comments and whitespace bloat
-- **Reduces**: Reduces file sizes for faster page loading
-- **Runs**: Runs offline in browser cache
+- **Strips** HTML comments and whitespace bloat
+- **Reduces** file sizes for faster page loading
+- **Runs** offline in browser cache
 
 ## Privacy and Safe Usage
 

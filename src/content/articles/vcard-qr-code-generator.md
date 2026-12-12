@@ -12,15 +12,15 @@ Use the **vCard QR Code Generator** when you need to generate contact-sharing vC
 
 ## Step-by-Step Usage
 
-1. **Fill in name, phone, email, and company details.**: Fill in name, phone, email, and company details.
-2. **Click generate to encode the vCard structure.**: Click generate to encode the vCard structure.
-3. **Save and print the QR code.**: Save and print the QR code.
+1. **Step 1:** Fill in name, phone, email, and company details.
+2. **Step 2:** Click generate to encode the vCard structure.
+3. **Step 3:** Save and print the QR code.
 
 ## Advantages
 
-- **Formats**: Formats standard vCard structure for instant contact import
-- **Works**: Works on business cards
-- **100%**: 100% secure client-side execution
+- **Formats** standard vCard structure for instant contact import
+- **Works** on business cards
+- **100%** secure client-side execution
 
 ## Privacy and Safe Usage
 

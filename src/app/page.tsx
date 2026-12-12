@@ -269,6 +269,57 @@ export default function Home() {
             </div>
           </div>
         </section>
+
+        {/* Featured Editorial & Technical Guides */}
+        <section className="container mx-auto px-4 max-w-6xl mt-20">
+          <div className="bg-surface border border-border rounded-3xl p-8 md:p-10 space-y-8">
+            <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-border pb-6">
+              <div>
+                <h2 className="font-display font-bold text-2xl md:text-3xl text-ink mb-2">
+                  Technical Guides &amp; Reference Library
+                </h2>
+                <p className="text-sm text-slate font-sans max-w-2xl">
+                  In-depth documentation explaining file formats, PDF stream engineering, accessible web contrast standards, and financial amortization math behind our tools.
+                </p>
+              </div>
+              <Link href="/blog" className="text-xs font-bold text-primary-text hover:underline shrink-0">
+                Explore All Guides →
+              </Link>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-left">
+              <Link href="/blog/articles/how-client-side-pdf-compression-works" className="p-5 bg-background border border-border rounded-2xl hover:border-primary/50 transition-colors space-y-2">
+                <span className="text-[11px] font-bold uppercase tracking-wider text-primary-text">PDF Engineering</span>
+                <h3 className="font-display font-bold text-base text-ink leading-snug">
+                  How PDF Compression Works: Object Streams &amp; Image Downsampling
+                </h3>
+                <p className="text-xs text-slate font-sans leading-relaxed">
+                  Understand XObjects, font subsetting, FlateDecode optimization, and how to shrink heavy scans without blurring text.
+                </p>
+              </Link>
+
+              <Link href="/blog/articles/web-image-formats-comparison-guide" className="p-5 bg-background border border-border rounded-2xl hover:border-primary/50 transition-colors space-y-2">
+                <span className="text-[11px] font-bold uppercase tracking-wider text-primary-text">Web Performance</span>
+                <h3 className="font-display font-bold text-base text-ink leading-snug">
+                  JPEG vs PNG vs WebP vs SVG: Choosing the Right Image Format
+                </h3>
+                <p className="text-xs text-slate font-sans leading-relaxed">
+                  Compare lossy DCT, lossless alpha transparency, Core Web Vitals LCP savings, and vector scalability.
+                </p>
+              </Link>
+
+              <Link href="/blog/articles/understanding-loan-emi-and-compound-interest-math" className="p-5 bg-background border border-border rounded-2xl hover:border-primary/50 transition-colors space-y-2">
+                <span className="text-[11px] font-bold uppercase tracking-wider text-primary-text">Financial Math</span>
+                <h3 className="font-display font-bold text-base text-ink leading-snug">
+                  Understanding Loan EMI Amortization, Compound Interest &amp; CAGR
+                </h3>
+                <p className="text-xs text-slate font-sans leading-relaxed">
+                  Transparent breakdown of reducing-balance annuity schedules, compounding intervals, and geometric growth rates.
+                </p>
+              </Link>
+            </div>
+          </div>
+        </section>
       </main>
       <Footer />
     </>

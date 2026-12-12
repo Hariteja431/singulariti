@@ -12,15 +12,15 @@ Use the **Markdown Previewer** when you need to compose and render Markdown file
 
 ## Step-by-Step Usage
 
-1. **Type or paste your Markdown text on the left editor.**: Type or paste your Markdown text on the left editor.
-2. **Review the rendered HTML view on the right.**: Review the rendered HTML view on the right.
-3. **Copy the HTML code or download the file.**: Copy the HTML code or download the file.
+1. **Step 1:** Type or paste your Markdown text on the left editor.
+2. **Step 2:** Review the rendered HTML view on the right.
+3. **Step 3:** Copy the HTML code or download the file.
 
 ## Advantages
 
-- **Real-time**: Real-time side-by-side Markdown rendering
-- **Supports**: Supports standard GitHub Flavored Markdown (GFM)
-- **Runs**: Runs entirely client-side privately
+- **Real-time** side-by-side Markdown rendering
+- **Supports** standard GitHub Flavored Markdown (GFM)
+- **Runs** entirely client-side privately
 
 ## Privacy and Safe Usage
 

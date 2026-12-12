@@ -12,15 +12,15 @@ Use the **Temperature Converter** when you need to convert temperature scales du
 
 ## Step-by-Step Usage
 
-1. **Enter the temperature value.**: Enter the temperature value.
-2. **Select source scale (Celsius, Fahrenheit, Kelvin).**: Select source scale (Celsius, Fahrenheit, Kelvin).
-3. **Check the converted temperature value instantly.**: Check the converted temperature value instantly.
+1. **Step 1:** Enter the temperature value.
+2. **Step 2:** Select source scale (Celsius, Fahrenheit, Kelvin).
+3. **Step 3:** Check the converted temperature value instantly.
 
 ## Advantages
 
-- **Supports**: Supports Celsius, Fahrenheit, and Kelvin scales
-- **Applies**: Applies exact offsets and multipliers
-- **Runs**: Runs offline in browser cache
+- **Supports** Celsius, Fahrenheit, and Kelvin scales
+- **Applies** exact offsets and multipliers
+- **Runs** offline in browser cache
 
 ## Privacy and Safe Usage
 

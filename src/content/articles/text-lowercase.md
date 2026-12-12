@@ -8,12 +8,12 @@ The engine applies native JavaScript toLowerCase transformations client-side for
 
 ## Step-by-Step Usage
 
-1. **Paste your text.**: Paste your text.
-2. **Convert and copy the lowercase text block.**: Convert and copy the lowercase text block.
+1. **Step 1:** Paste your text.
+2. **Step 2:** Convert and copy the lowercase text block.
 
 ## Privacy and Safe Usage
 
-Review sensitive text before pasting it into any online tool. If the tool runs in the browser, processing can happen locally, but users should still avoid sharing private passwords, tokens, personal IDs, or confidential content.
+All text processing happens locally inside your active browser tab with zero server transmission or logging. Even so, avoid working with sensitive credentials on shared or public devices, and clear your browser tab when finished.
 
 ## Related Tools
 

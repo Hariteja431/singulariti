@@ -12,15 +12,15 @@ Use this to audit website colors, check accessibility compliance, and design rea
 
 ## Step-by-Step Usage
 
-1. **Input or pick your text (foreground) color.**: Input or pick your text (foreground) color.
-2. **Input or pick your background color.**: Input or pick your background color.
-3. **Check pass/fail status for AA and AAA accessibility standards.**: Check pass/fail status for AA and AAA accessibility standards.
+1. **Step 1:** Input or pick your text (foreground) color.
+2. **Step 2:** Input or pick your background color.
+3. **Step 3:** Check pass/fail status for AA and AAA accessibility standards.
 
 ## Advantages
 
-- **Verifies**: Verifies compliance with WCAG AA and AAA standards
-- **Calculates**: Calculates exact contrast ratio scores (e.g., 4.5:1)
-- **Runs**: Runs locally in browser memory securely
+- **Verifies** compliance with WCAG AA and AAA standards
+- **Calculates** exact contrast ratio scores (e.g., 4.5:1)
+- **Runs** locally in browser memory securely
 
 ## Privacy and Safe Usage
 

@@ -12,16 +12,16 @@ Use the **Salary Calculator** when you need to convert wages across hourly, dail
 
 ## Step-by-Step Usage
 
-1. **Enter wage amount.**: Enter wage amount.
-2. **Select source interval (hourly, weekly, monthly, annually).**: Select source interval (hourly, weekly, monthly, annually).
-3. **Input work hours per week.**: Input work hours per week.
-4. **Review the wage conversion table across all intervals.**: Review the wage conversion table across all intervals.
+1. **Step 1:** Enter wage amount.
+2. **Step 2:** Select source interval (hourly, weekly, monthly, annually).
+3. **Step 3:** Input work hours per week.
+4. **Step 4:** Review the wage conversion table across all intervals.
 
 ## Advantages
 
-- **Converts**: Converts salaries across 5 common intervals simultaneously
-- **Adjustable**: Adjustable work hours and vacation assumptions
-- **Runs**: Runs client-side securely
+- **Converts** salaries across 5 common intervals simultaneously
+- **Adjustable** work hours and vacation assumptions
+- **Runs** client-side securely
 
 ## Privacy and Safe Usage
 

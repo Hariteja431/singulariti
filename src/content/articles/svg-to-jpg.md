@@ -1,4 +1,4 @@
-## Why You Need a SVG to JPG
+## Why You Need an SVG to JPG
 
 Social media and standard image sharing platforms require flat JPG formats and reject SVG files.
 
@@ -12,19 +12,19 @@ Use the **SVG to JPG** when you need to convert scalable vector SVG graphics to 
 
 ## Step-by-Step Usage
 
-1. **Upload your SVG vector file.**: Upload your SVG vector file.
-2. **Specify output width and height dimensions.**: Specify output width and height dimensions.
-3. **Convert and download the flat JPG file.**: Convert and download the flat JPG file.
+1. **Step 1:** Upload your SVG vector file.
+2. **Step 2:** Specify output width and height dimensions.
+3. **Step 3:** Convert and download the flat JPG file.
 
 ## Advantages
 
-- **Rasterizes**: Rasterizes vectors at custom dimensions cleanly
-- **Applies**: Applies solid backgrounds to transparency regions
-- **Runs**: Runs locally in browser memory
+- **Rasterizes** vectors at custom dimensions cleanly
+- **Applies** solid backgrounds to transparency regions
+- **Runs** locally in browser memory
 
 ## Privacy and Safe Usage
 
-Check the final file before downloading or sharing it. For sensitive files, make sure you understand whether the tool works in the browser or requires server-side processing.
+This utility runs locally inside your browser using client-side APIs, so your files stay on your device without server uploads. Review the generated output before sharing, and keep backups of critical original documents.
 
 ## Related Tools
 

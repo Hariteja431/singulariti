@@ -12,19 +12,19 @@ Use the **Compress PDF** when you need to optimize and reduce PDF file sizes dur
 
 ## Step-by-Step Usage
 
-1. **Upload your heavy PDF file.**: Upload your heavy PDF file.
-2. **Select compression density settings.**: Select compression density settings.
-3. **Save the optimized, lightweight PDF.**: Save the optimized, lightweight PDF.
+1. **Step 1:** Upload your heavy PDF file.
+2. **Step 2:** Select compression density settings.
+3. **Step 3:** Save the optimized, lightweight PDF.
 
 ## Practical Example
 
-For example, using the Compress PDF to process large file / document to generate compressed file / document client-side.
+For example, using the Compress PDF to optimize an oversized multi-page document directly in browser memory.
 
 ## Advantages
 
-- **Reduces**: Reduces PDF weight while preserving readable text layouts
-- **Strips**: Strips unneeded metadata and structures
-- **100%**: 100% secure client-side execution
+- **Reduces** PDF weight while preserving readable text layouts
+- **Strips** unneeded metadata and structures
+- **100%** secure client-side execution
 
 ## Common Mistakes to Avoid
 
@@ -32,7 +32,7 @@ For example, using the Compress PDF to process large file / document to generate
 
 ## Privacy and Safe Usage
 
-Check the final file before downloading or sharing it. For sensitive files, make sure you understand whether the tool works in the browser or requires server-side processing.
+This utility runs locally inside your browser using client-side APIs, so your files stay on your device without server uploads. Review the generated output before sharing, and keep backups of critical original documents.
 
 ## Related Tools
 

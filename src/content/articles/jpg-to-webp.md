@@ -12,19 +12,19 @@ Use the **JPG to WebP** when you need to convert standard JPG files to optimized
 
 ## Step-by-Step Usage
 
-1. **Upload your JPG files.**: Upload your JPG files.
-2. **Click convert to process the files client-side.**: Click convert to process the files client-side.
-3. **Save the modern WebP image file.**: Save the modern WebP image file.
+1. **Step 1:** Upload your JPG files.
+2. **Step 2:** Click convert to process the files client-side.
+3. **Step 3:** Save the modern WebP image file.
 
 ## Advantages
 
-- **Shrinks**: Shrinks image weight by ~30% compared to JPG at similar quality
-- **Runs**: Runs completely inside your active browser session
-- **Zero**: Zero external server dependencies
+- **Shrinks** image weight by ~30% compared to JPG at similar quality
+- **Runs** completely inside your active browser session
+- **Zero** external server dependencies
 
 ## Privacy and Safe Usage
 
-Check the final file before downloading or sharing it. For sensitive files, make sure you understand whether the tool works in the browser or requires server-side processing.
+This utility runs locally inside your browser using client-side APIs, so your files stay on your device without server uploads. Review the generated output before sharing, and keep backups of critical original documents.
 
 ## Related Tools
 

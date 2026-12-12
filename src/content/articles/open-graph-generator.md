@@ -12,15 +12,15 @@ Use the **Open Graph Tag Generator** when you need to generate OpenGraph HTML me
 
 ## Step-by-Step Usage
 
-1. **Enter page title, description, and preview image URL.**: Enter page title, description, and preview image URL.
-2. **Select open graph card types (website, article).**: Select open graph card types (website, article).
+1. **Step 1:** Enter page title, description, and preview image URL.
+2. **Step 2:** Select open graph card types (website, article).
 3. **Copy the generated HTML og**: property tags and paste in header.
 
 ## Advantages
 
-- **Generates**: Generates standard Facebook and LinkedIn compliant OpenGraph tags
-- **Includes**: Includes instant preview display simulations
-- **Runs**: Runs locally in browser memory
+- **Generates** standard Facebook and LinkedIn compliant OpenGraph tags
+- **Includes** instant preview display simulations
+- **Runs** locally in browser memory
 
 ## Privacy and Safe Usage
 

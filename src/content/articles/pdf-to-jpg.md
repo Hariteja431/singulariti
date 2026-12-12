@@ -12,19 +12,19 @@ Use the **PDF to JPG** when you need to convert PDF document pages into high-res
 
 ## Step-by-Step Usage
 
-1. **Upload the PDF document.**: Upload the PDF document.
-2. **Select resolution scaling quality.**: Select resolution scaling quality.
-3. **Convert and download pages as a ZIP folder of JPG images.**: Convert and download pages as a ZIP folder of JPG images.
+1. **Step 1:** Upload the PDF document.
+2. **Step 2:** Select resolution scaling quality.
+3. **Step 3:** Convert and download pages as a ZIP folder of JPG images.
 
 ## Advantages
 
-- **Rasterizes**: Rasterizes PDF vectors to sharp, high-res JPGs
-- **Downloads**: Downloads all pages grouped in a ZIP package
-- **Executes**: Executes locally in browser memory
+- **Rasterizes** PDF vectors to sharp, high-res JPGs
+- **Downloads** all pages grouped in a ZIP package
+- **Executes** locally in browser memory
 
 ## Privacy and Safe Usage
 
-Check the final file before downloading or sharing it. For sensitive files, make sure you understand whether the tool works in the browser or requires server-side processing.
+This utility runs locally inside your browser using client-side APIs, so your files stay on your device without server uploads. Review the generated output before sharing, and keep backups of critical original documents.
 
 ## Related Tools
 

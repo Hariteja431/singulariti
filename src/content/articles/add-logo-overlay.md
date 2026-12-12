@@ -12,19 +12,19 @@ Use the **Add Logo Overlay** when you need to overlay a secondary logo image on 
 
 ## Step-by-Step Usage
 
-1. **Upload the base photo.**: Upload the base photo.
-2. **Upload your logo graphic (transparent PNG is recommended).**: Upload your logo graphic (transparent PNG is recommended).
-3. **Position and scale the logo overlay, then save.**: Position and scale the logo overlay, then save.
+1. **Step 1:** Upload the base photo.
+2. **Step 2:** Upload your logo graphic (transparent PNG is recommended).
+3. **Step 3:** Position and scale the logo overlay, then save.
 
 ## Advantages
 
-- **Supports**: Supports logo resizing and transparency adjustment
-- **Ensures**: Ensures logos remain sharp during merge
-- **Processed**: Processed client-side safely
+- **Supports** logo resizing and transparency adjustment
+- **Ensures** logos remain sharp during merge
+- **Processed** client-side safely
 
 ## Privacy and Safe Usage
 
-Check the final file before downloading or sharing it. For sensitive files, make sure you understand whether the tool works in the browser or requires server-side processing.
+This utility runs locally inside your browser using client-side APIs, so your files stay on your device without server uploads. Review the generated output before sharing, and keep backups of critical original documents.
 
 ## Related Tools
 

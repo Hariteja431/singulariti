@@ -12,19 +12,19 @@ Use the **Lorem Ipsum Generator** when you need to generate placeholder Lorem Ip
 
 ## Step-by-Step Usage
 
-1. **Select the number of paragraphs, sentences, or words to generate.**: Select the number of paragraphs, sentences, or words to generate.
-2. **Click generate.**: Click generate.
-3. **Copy the placeholder text.**: Copy the placeholder text.
+1. **Step 1:** Select the number of paragraphs, sentences, or words to generate.
+2. **Step 2:** Click generate.
+3. **Step 3:** Copy the placeholder text.
 
 ## Advantages
 
-- **Generates**: Generates standard Latin dummy text lists
-- **Flexible**: Flexible options for words, sentences, or paragraphs
-- **Runs**: Runs in client web tab browser cache
+- **Generates** standard Latin dummy text lists
+- **Flexible** options for words, sentences, or paragraphs
+- **Runs** in client web tab browser cache
 
 ## Privacy and Safe Usage
 
-Review sensitive text before pasting it into any online tool. If the tool runs in the browser, processing can happen locally, but users should still avoid sharing private passwords, tokens, personal IDs, or confidential content.
+All text processing happens locally inside your active browser tab with zero server transmission or logging. Even so, avoid working with sensitive credentials on shared or public devices, and clear your browser tab when finished.
 
 ## Related Tools
 

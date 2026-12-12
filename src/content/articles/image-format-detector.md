@@ -12,19 +12,19 @@ Use the **Image Format Detector** when you need to detect the true MIME type and
 
 ## Step-by-Step Usage
 
-1. **Upload the image file.**: Upload the image file.
-2. **Review the true detected file type and MIME standard.**: Review the true detected file type and MIME standard.
-3. **Verify if it matches the active filename extension.**: Verify if it matches the active filename extension.
+1. **Step 1:** Upload the image file.
+2. **Step 2:** Review the true detected file type and MIME standard.
+3. **Step 3:** Verify if it matches the active filename extension.
 
 ## Advantages
 
-- **Reads**: Reads file binary headers rather than trusting name extensions
-- **Identifies**: Identifies hidden file formats safely
-- **Runs**: Runs client-side in secure sandbox
+- **Reads** file binary headers rather than trusting name extensions
+- **Identifies** hidden file formats safely
+- **Runs** client-side in secure sandbox
 
 ## Privacy and Safe Usage
 
-Check the final file before downloading or sharing it. For sensitive files, make sure you understand whether the tool works in the browser or requires server-side processing.
+This utility runs locally inside your browser using client-side APIs, so your files stay on your device without server uploads. Review the generated output before sharing, and keep backups of critical original documents.
 
 ## Related Tools
 

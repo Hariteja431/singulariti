@@ -12,15 +12,15 @@ Use the **Energy Converter** when you need to convert energy, work, and heat uni
 
 ## Step-by-Step Usage
 
-1. **Enter energy value.**: Enter energy value.
-2. **Select source unit (Joules, calories, kilowatt-hours, BTUs).**: Select source unit (Joules, calories, kilowatt-hours, BTUs).
-3. **Review converted energy values.**: Review converted energy values.
+1. **Step 1:** Enter energy value.
+2. **Step 2:** Select source unit (Joules, calories, kilowatt-hours, BTUs).
+3. **Step 3:** Review converted energy values.
 
 ## Advantages
 
-- **Converts**: Converts energy across mechanical, electrical, and thermal units
-- **Supports**: Supports food calories to Joules conversions
-- **Runs**: Runs locally securely
+- **Converts** energy across mechanical, electrical, and thermal units
+- **Supports** food calories to Joules conversions
+- **Runs** locally securely
 
 ## Privacy and Safe Usage
 

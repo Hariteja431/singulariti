@@ -12,15 +12,15 @@ Use the **Date Difference Calculator** when you need to calculate duration betwe
 
 ## Step-by-Step Usage
 
-1. **Select starting date.**: Select starting date.
-2. **Select end date.**: Select end date.
-3. **Review elapsed time in years, months, and days.**: Review elapsed time in years, months, and days.
+1. **Step 1:** Select starting date.
+2. **Step 2:** Select end date.
+3. **Step 3:** Review elapsed time in years, months, and days.
 
 ## Advantages
 
-- **Calculates**: Calculates difference in multiple units (days, weeks, months)
-- **Supports**: Supports flexible calendar navigation
-- **Runs**: Runs offline securely
+- **Calculates** difference in multiple units (days, weeks, months)
+- **Supports** flexible calendar navigation
+- **Runs** offline securely
 
 ## Privacy and Safe Usage
 

@@ -12,7 +12,8 @@ import { getUtilitySEO } from '@/lib/seo/utilityMetadata';
 import { RelatedTools } from '../layout/RelatedTools';
 import { getToolById } from '@/registry';
 import { DynamicToolArticle } from '../seo/DynamicToolArticle';
-import { getToolGuideUrl } from '@/lib/blog';
+import { ToolContentBlock } from '../seo/ToolContentBlock';
+import { seoContentRegistry } from '@/lib/seo/contentRegistry';
 
 interface ToolLayoutProps {
   utilityId?: string;
@@ -56,7 +57,6 @@ export function ToolLayout({
   
 
   const seo = utilityId ? getUtilitySEO(utilityId) : undefined;
-  const guideUrl = utilityId ? getToolGuideUrl(utilityId) : undefined;
   const activeTool: any = (utilityId ? getToolById(utilityId) : undefined) || {
     id: utilityId || title.toLowerCase().replace(/[^a-z0-9]+/g, '-'),
     name: title,
@@ -138,17 +138,6 @@ export function ToolLayout({
           <p className="font-sans text-base md:text-lg text-slate max-w-2xl mx-auto leading-relaxed">
             {description}
           </p>
-          {guideUrl && (
-            <div className="mt-4">
-              <Link 
-                href={guideUrl}
-                className="inline-flex items-center gap-1.5 text-xs font-sans font-bold text-primary hover:text-primary/80 transition-colors bg-primary/5 hover:bg-primary/10 px-3.5 py-2 rounded-xl"
-              >
-                <span>Read the Complete {title} Guide</span>
-                <span className="text-[10px]">→</span>
-              </Link>
-            </div>
-          )}
         </section>
 
         {/* Privacy Lock Banner */}
@@ -215,11 +204,16 @@ export function ToolLayout({
         <section className="container mx-auto px-4 md:px-6 max-w-4xl mt-12 space-y-12">
           {/* Article / Comprehensive Content */}
           {article ? (
-            <div className="bg-surface/50 border border-border/60 rounded-2xl p-6 md:p-8 prose prose-slate dark:prose-invert max-w-none text-slate prose-headings:font-display prose-headings:font-bold prose-headings:text-ink prose-strong:text-ink prose-p:font-sans prose-p:leading-relaxed prose-a:text-primary-text hover:prose-a:text-primary-text/80">
-              <ReactMarkdown remarkPlugins={[remarkGfm]}>
-                {article}
-              </ReactMarkdown>
-            </div>
+            <>
+              <div className="bg-surface/50 border border-border/60 rounded-2xl p-6 md:p-8 prose prose-slate dark:prose-invert max-w-none text-slate prose-headings:font-display prose-headings:font-bold prose-headings:text-ink prose-strong:text-ink prose-p:font-sans prose-p:leading-relaxed prose-a:text-primary-text hover:prose-a:text-primary-text/80">
+                <ReactMarkdown remarkPlugins={[remarkGfm]}>
+                  {article}
+                </ReactMarkdown>
+              </div>
+              <DynamicToolArticle tool={activeTool} omitFaqSchema />
+            </>
+          ) : utilityId && seoContentRegistry[utilityId] ? (
+            <ToolContentBlock utilityId={utilityId} tool={activeTool} />
           ) : (
             <DynamicToolArticle tool={activeTool} />
           )}

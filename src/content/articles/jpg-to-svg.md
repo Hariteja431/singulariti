@@ -12,19 +12,19 @@ Use the **JPG to SVG** when you need to convert JPG photographic images to scala
 
 ## Step-by-Step Usage
 
-1. **Upload your JPG photo.**: Upload your JPG photo.
-2. **Select color contrast parameters.**: Select color contrast parameters.
-3. **Convert to SVG and save.**: Convert to SVG and save.
+1. **Step 1:** Upload your JPG photo.
+2. **Step 2:** Select color contrast parameters.
+3. **Step 3:** Convert to SVG and save.
 
 ## Advantages
 
-- **Traces**: Traces high-contrast JPGs to SVG paths
-- **Creates**: Creates editable vector lines from flat images
-- **Zero**: Zero remote data transfers
+- **Traces** high-contrast JPGs to SVG paths
+- **Creates** editable vector lines from flat images
+- **Zero** remote data transfers
 
 ## Privacy and Safe Usage
 
-Check the final file before downloading or sharing it. For sensitive files, make sure you understand whether the tool works in the browser or requires server-side processing.
+This utility runs locally inside your browser using client-side APIs, so your files stay on your device without server uploads. Review the generated output before sharing, and keep backups of critical original documents.
 
 ## Related Tools
 

@@ -12,15 +12,15 @@ Use the **Heading Structure Checker** when you need to analyze heading hierarchi
 
 ## Step-by-Step Usage
 
-1. **Paste your page HTML code snippet.**: Paste your page HTML code snippet.
-2. **Review the visual nested hierarchy of H1-H6 heading tags.**: Review the visual nested hierarchy of H1-H6 heading tags.
-3. **Identify skipped heading levels flagged in red.**: Identify skipped heading levels flagged in red.
+1. **Step 1:** Paste your page HTML code snippet.
+2. **Step 2:** Review the visual nested hierarchy of H1-H6 heading tags.
+3. **Step 3:** Identify skipped heading levels flagged in red.
 
 ## Advantages
 
-- **Visualizes**: Visualizes the heading tag nesting hierarchy
-- **Flags**: Flags skipped levels (e.g. H2 to H4) immediately
-- **Runs**: Runs client-side privately
+- **Visualizes** the heading tag nesting hierarchy
+- **Flags** skipped levels (e.g. H2 to H4) immediately
+- **Runs** client-side privately
 
 ## Privacy and Safe Usage
 

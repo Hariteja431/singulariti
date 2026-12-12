@@ -12,15 +12,15 @@ Use the **Word Count for SEO** when you need to measure keyword presence and wor
 
 ## Step-by-Step Usage
 
-1. **Paste your competitor or draft article text.**: Paste your competitor or draft article text.
-2. **Check total word counts, average paragraph lengths, and keywords density.**: Check total word counts, average paragraph lengths, and keywords density.
-3. **Optimize text structure.**: Optimize text structure.
+1. **Step 1:** Paste your competitor or draft article text.
+2. **Step 2:** Check total word counts, average paragraph lengths, and keywords density.
+3. **Step 3:** Optimize text structure.
 
 ## Advantages
 
-- **Specifically**: Specifically tailored for SEO content audits
-- **Measures**: Measures word counts and paragraph structures together
-- **Runs**: Runs locally securely
+- **Specifically** tailored for SEO content audits
+- **Measures** word counts and paragraph structures together
+- **Runs** locally securely
 
 ## Privacy and Safe Usage
 

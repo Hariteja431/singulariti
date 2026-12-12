@@ -12,15 +12,15 @@ Use the **Time Converter** when you need to convert time durations across differ
 
 ## Step-by-Step Usage
 
-1. **Enter time value.**: Enter time value.
-2. **Select source unit (years, days, hours, minutes, seconds).**: Select source unit (years, days, hours, minutes, seconds).
-3. **Review converted time values.**: Review converted time values.
+1. **Step 1:** Enter time value.
+2. **Step 2:** Select source unit (years, days, hours, minutes, seconds).
+3. **Step 3:** Review converted time values.
 
 ## Advantages
 
-- **Converts**: Converts durations across all time units simultaneously
-- **Handles**: Handles leap year assumptions correctly
-- **Runs**: Runs client-side privately
+- **Converts** durations across all time units simultaneously
+- **Handles** leap year assumptions correctly
+- **Runs** client-side privately
 
 ## Privacy and Safe Usage
 

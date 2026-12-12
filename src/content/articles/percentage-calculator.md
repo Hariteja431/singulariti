@@ -12,15 +12,15 @@ Use the **Percentage Calculator** when you need to evaluate percentage differenc
 
 ## Step-by-Step Usage
 
-1. **Select the percentage equation type (e.g. What is X% of Y?).**: Select the percentage equation type (e.g. What is X% of Y?).
-2. **Input numeric values.**: Input numeric values.
-3. **Review the calculated percentage output.**: Review the calculated percentage output.
+1. **Step 1:** Select the percentage equation type (e.g. What is X% of Y?).
+2. **Step 2:** Input numeric values.
+3. **Step 3:** Review the calculated percentage output.
 
 ## Advantages
 
-- **Supports**: Supports multiple percentage equations
-- **Handles**: Handles decimal percentages accurately
-- **Runs**: Runs offline instantly
+- **Supports** multiple percentage equations
+- **Handles** decimal percentages accurately
+- **Runs** offline instantly
 
 ## Privacy and Safe Usage
 

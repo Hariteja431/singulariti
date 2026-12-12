@@ -12,15 +12,15 @@ Use the **Meta Title Length Checker** when you need to verify meta title tags fi
 
 ## Step-by-Step Usage
 
-1. **Paste your page title.**: Paste your page title.
-2. **Check character counts and visual pixel progress bars.**: Check character counts and visual pixel progress bars.
-3. **Adjust text to fit within the green indicator boundary.**: Adjust text to fit within the green indicator boundary.
+1. **Step 1:** Paste your page title.
+2. **Step 2:** Check character counts and visual pixel progress bars.
+3. **Step 3:** Adjust text to fit within the green indicator boundary.
 
 ## Advantages
 
-- **Measures**: Measures title lengths in characters and Google search pixels
-- **Shows**: Shows live preview of search snippets
-- **Runs**: Runs locally in browser memory
+- **Measures** title lengths in characters and Google search pixels
+- **Shows** live preview of search snippets
+- **Runs** locally in browser memory
 
 ## Privacy and Safe Usage
 

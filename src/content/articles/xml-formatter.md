@@ -1,4 +1,4 @@
-## Why You Need a XML Formatter
+## Why You Need an XML Formatter
 
 Bloated, unindented XML files from database exports are difficult to read.
 
@@ -12,15 +12,15 @@ Use the **XML Formatter** when you need to format and indent XML markup files du
 
 ## Step-by-Step Usage
 
-1. **Paste raw XML into the editor.**: Paste raw XML into the editor.
-2. **Select indent scales and format.**: Select indent scales and format.
-3. **Copy the clean XML code.**: Copy the clean XML code.
+1. **Step 1:** Paste raw XML into the editor.
+2. **Step 2:** Select indent scales and format.
+3. **Step 3:** Copy the clean XML code.
 
 ## Advantages
 
-- **Prettifies**: Prettifies XML tags and attributes cleanly
-- **Handles**: Handles CDATA blocks correctly
-- **Runs**: Runs offline in browser cache
+- **Prettifies** XML tags and attributes cleanly
+- **Handles** CDATA blocks correctly
+- **Runs** offline in browser cache
 
 ## Privacy and Safe Usage
 

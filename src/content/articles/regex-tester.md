@@ -12,15 +12,15 @@ Use the **Regex Tester** when you need to test regular expression (Regex) patter
 
 ## Step-by-Step Usage
 
-1. **Enter your Regex pattern in the pattern box.**: Enter your Regex pattern in the pattern box.
-2. **Select Regex flags (Global, Case-insensitive, Multiline).**: Select Regex flags (Global, Case-insensitive, Multiline).
-3. **Type test text to see live highlighted matches.**: Type test text to see live highlighted matches.
+1. **Step 1:** Enter your Regex pattern in the pattern box.
+2. **Step 2:** Select Regex flags (Global, Case-insensitive, Multiline).
+3. **Step 3:** Type test text to see live highlighted matches.
 
 ## Advantages
 
-- **Displays**: Displays real-time highlighted match groups
-- **Flags**: Flags invalid Regex syntax dynamically
-- **Runs**: Runs locally in browser memory securely
+- **Displays** real-time highlighted match groups
+- **Flags** invalid Regex syntax dynamically
+- **Runs** locally in browser memory securely
 
 ## Privacy and Safe Usage
 

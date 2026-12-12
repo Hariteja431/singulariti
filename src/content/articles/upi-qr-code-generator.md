@@ -12,15 +12,15 @@ Use the **UPI QR Code Generator** when you need to generate secure UPI payment Q
 
 ## Step-by-Step Usage
 
-1. **Enter your merchant UPI VPA ID (e.g. name@upi).**: Enter your merchant UPI VPA ID (e.g. name@upi).
-2. **Specify merchant name and optional payment amount.**: Specify merchant name and optional payment amount.
-3. **Save the payment QR code.**: Save the payment QR code.
+1. **Step 1:** Enter your merchant UPI VPA ID (e.g. name@upi).
+2. **Step 2:** Specify merchant name and optional payment amount.
+3. **Step 3:** Save the payment QR code.
 
 ## Advantages
 
-- **Formats**: Formats standardized UPI payment links
-- **Allows**: Allows locking custom billing amounts
-- **Runs**: Runs locally on your CPU for secure parameters
+- **Formats** standardized UPI payment links
+- **Allows** locking custom billing amounts
+- **Runs** locally on your CPU for secure parameters
 
 ## Privacy and Safe Usage
 

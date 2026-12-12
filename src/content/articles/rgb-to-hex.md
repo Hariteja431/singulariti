@@ -8,9 +8,9 @@ The engine converts base-10 RGB coordinates into base-16 HEX codes for high-spee
 
 ## Step-by-Step Usage
 
-1. **Input red, green, and blue values (0-255).**: Input red, green, and blue values (0-255).
-2. **Adjust the alpha level if transparency is needed.**: Adjust the alpha level if transparency is needed.
-3. **Copy the generated HEX or AHEX string.**: Copy the generated HEX or AHEX string.
+1. **Step 1:** Input red, green, and blue values (0-255).
+2. **Step 2:** Adjust the alpha level if transparency is needed.
+3. **Step 3:** Copy the generated HEX or AHEX string.
 
 ## Privacy and Safe Usage
 

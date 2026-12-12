@@ -12,19 +12,19 @@ Use the **Add Watermark to PDF** when you need to add text or image watermarks t
 
 ## Step-by-Step Usage
 
-1. **Upload your PDF file.**: Upload your PDF file.
-2. **Type your watermark text or select a watermark logo image.**: Type your watermark text or select a watermark logo image.
-3. **Set opacity, rotation, and save the watermarked PDF.**: Set opacity, rotation, and save the watermarked PDF.
+1. **Step 1:** Upload your PDF file.
+2. **Step 2:** Type your watermark text or select a watermark logo image.
+3. **Step 3:** Set opacity, rotation, and save the watermarked PDF.
 
 ## Advantages
 
-- **Supports**: Supports both custom text and logo graphic watermarks
-- **Adjustable**: Adjustable opacity and rotation parameters
-- **Zero**: Zero server uploads
+- **Supports** both custom text and logo graphic watermarks
+- **Adjustable** opacity and rotation parameters
+- **Zero** server uploads
 
 ## Privacy and Safe Usage
 
-Check the final file before downloading or sharing it. For sensitive files, make sure you understand whether the tool works in the browser or requires server-side processing.
+This utility runs locally inside your browser using client-side APIs, so your files stay on your device without server uploads. Review the generated output before sharing, and keep backups of critical original documents.
 
 ## Related Tools
 

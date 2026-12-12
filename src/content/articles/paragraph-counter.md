@@ -12,18 +12,18 @@ Use the **Paragraph Counter** when you need to count paragraph blocks in text du
 
 ## Step-by-Step Usage
 
-1. **Paste your text blocks.**: Paste your text blocks.
-2. **Review paragraph counts and average paragraph lengths.**: Review paragraph counts and average paragraph lengths.
+1. **Step 1:** Paste your text blocks.
+2. **Step 2:** Review paragraph counts and average paragraph lengths.
 
 ## Advantages
 
-- **Counts**: Counts block paragraphs separated by empty lines
-- **Ignores**: Ignores empty padding lines
-- **Runs**: Runs locally on your CPU privately
+- **Counts** block paragraphs separated by empty lines
+- **Ignores** empty padding lines
+- **Runs** locally on your CPU privately
 
 ## Privacy and Safe Usage
 
-Review sensitive text before pasting it into any online tool. If the tool runs in the browser, processing can happen locally, but users should still avoid sharing private passwords, tokens, personal IDs, or confidential content.
+All text processing happens locally inside your active browser tab with zero server transmission or logging. Even so, avoid working with sensitive credentials on shared or public devices, and clear your browser tab when finished.
 
 ## Related Tools
 

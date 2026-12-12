@@ -11,6 +11,9 @@ export function CookieConsent() {
     if (!consent) {
       setShow(true);
     }
+    const handleOpen = () => setShow(true);
+    window.addEventListener('open-cookie-settings', handleOpen);
+    return () => window.removeEventListener('open-cookie-settings', handleOpen);
   }, []);
 
   const handleAccept = () => {
@@ -52,8 +55,7 @@ export function CookieConsent() {
           <div className="flex-1 font-sans">
             <h3 className="font-display font-bold text-[17px] text-ink mb-2">We value your privacy</h3>
             <p className="text-[14px] text-slate leading-relaxed">
-              We use cookies to enhance your browsing experience, serve personalized ads or content, and analyze our traffic. 
-              By clicking "Accept All", you consent to our use of cookies. Read our <Link href="/cookie-policy" className="text-primary-text hover:underline font-medium">Cookie Policy</Link> for more details.
+              We use essential local storage for interface preferences alongside analytics and Google advertising cookies to measure performance and support free tools. Your tool files always remain in your browser. Read our <Link href="/cookie-policy" className="text-primary-text hover:underline font-medium">Cookie Policy</Link> or <Link href="/privacy" className="text-primary-text hover:underline font-medium">Privacy Policy</Link>.
             </p>
           </div>
           <div className="flex items-center gap-3 w-full md:w-auto shrink-0">
@@ -73,5 +75,21 @@ export function CookieConsent() {
         </div>
       </div>
     </div>
+  );
+}
+
+export function CookieSettingsButton() {
+  return (
+    <button
+      type="button"
+      onClick={() => {
+        if (typeof window !== 'undefined') {
+          window.dispatchEvent(new Event('open-cookie-settings'));
+        }
+      }}
+      className="text-[13px] text-slate hover:text-primary-text transition-colors text-left cursor-pointer"
+    >
+      Cookie Preferences
+    </button>
   );
 }

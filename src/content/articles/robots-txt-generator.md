@@ -12,9 +12,9 @@ Use the **Robots.txt Generator** when you need to generate robots.txt crawler di
 
 ## Step-by-Step Usage
 
-1. **Select crawler rules (Allow/Disallow).**: Select crawler rules (Allow/Disallow).
-2. **Enter paths you wish to block from indexing.**: Enter paths you wish to block from indexing.
-3. **Add your XML sitemap URL and download the robots.txt file.**: Add your XML sitemap URL and download the robots.txt file.
+1. **Step 1:** Select crawler rules (Allow/Disallow).
+2. **Step 2:** Enter paths you wish to block from indexing.
+3. **Step 3:** Add your XML sitemap URL and download the robots.txt file.
 
 ## Practical Example
 
@@ -22,9 +22,9 @@ For example, using the Robots.txt Generator to process configuration settings to
 
 ## Advantages
 
-- **Generates**: Generates search-engine compliant robots.txt files
-- **Allows**: Allows custom disallow directives
-- **Runs**: Runs locally in browser RAM
+- **Generates** search-engine compliant robots.txt files
+- **Allows** custom disallow directives
+- **Runs** locally in browser RAM
 
 ## Common Mistakes to Avoid
 

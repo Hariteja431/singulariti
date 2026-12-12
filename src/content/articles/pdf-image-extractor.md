@@ -12,15 +12,15 @@ Use this to extract illustrations from digital ebooks, grab product photos from 
 
 ## Step-by-Step Usage
 
-1. **Upload your PDF document.**: Upload your PDF document.
-2. **Wait for the local extraction script to parse the file.**: Wait for the local extraction script to parse the file.
-3. **Download extracted images individually or as a unified ZIP package.**: Download extracted images individually or as a unified ZIP package.
+1. **Step 1:** Upload your PDF document.
+2. **Step 2:** Wait for the local extraction script to parse the file.
+3. **Step 3:** Download extracted images individually or as a unified ZIP package.
 
 ## Advantages
 
-- **Extracts**: Extracts original embedded images from PDF sheets directly
-- **Downloads**: Downloads images grouped in a single ZIP archive
-- **Runs**: Runs 100% client-side privately
+- **Extracts** original embedded images from PDF sheets directly
+- **Downloads** images grouped in a single ZIP archive
+- **Runs** 100% client-side privately
 
 ## Privacy and Safe Usage
 

@@ -12,15 +12,15 @@ Use the **JWT Decoder** when you need to decode JSON Web Tokens (JWT) payload da
 
 ## Step-by-Step Usage
 
-1. **Paste your encoded JWT token string.**: Paste your encoded JWT token string.
-2. **Review parsed header details, payload data, and signature info.**: Review parsed header details, payload data, and signature info.
-3. **Check expiration (exp) indicators.**: Check expiration (exp) indicators.
+1. **Step 1:** Paste your encoded JWT token string.
+2. **Step 2:** Review parsed header details, payload data, and signature info.
+3. **Step 3:** Check expiration (exp) indicators.
 
 ## Advantages
 
-- **Decodes**: Decodes token headers and payloads into color-coded JSON
-- **Calculates**: Calculates token expiration times in local timezone
-- **Runs**: Runs 100% client-side to protect sensitive token keys
+- **Decodes** token headers and payloads into color-coded JSON
+- **Calculates** token expiration times in local timezone
+- **Runs** 100% client-side to protect sensitive token keys
 
 ## Privacy and Safe Usage
 

@@ -12,15 +12,15 @@ Use the **CGPA Calculator** when you need to compute Cumulative Grade Point Aver
 
 ## Step-by-Step Usage
 
-1. **Add your course semesters or subjects.**: Add your course semesters or subjects.
-2. **Enter grades and credits for each course.**: Enter grades and credits for each course.
-3. **Check your cumulative CGPA and percentage conversion.**: Check your cumulative CGPA and percentage conversion.
+1. **Step 1:** Add your course semesters or subjects.
+2. **Step 2:** Enter grades and credits for each course.
+3. **Step 3:** Check your cumulative CGPA and percentage conversion.
 
 ## Advantages
 
-- **Allows**: Allows adding multiple courses with credits
-- **Converts**: Converts CGPA to percentage standards
-- **Runs**: Runs client-side securely
+- **Allows** adding multiple courses with credits
+- **Converts** CGPA to percentage standards
+- **Runs** client-side securely
 
 ## Privacy and Safe Usage
 

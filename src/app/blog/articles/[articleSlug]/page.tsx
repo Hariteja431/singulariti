@@ -39,7 +39,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     description: post.metaDescription,
     path: `/blog/articles/${post.slug}`,
     type: 'article',
-    image: post.featuredImage || undefined,
+    image: (post.featuredImage && !post.featuredImage.startsWith('placeholder:')) ? post.featuredImage : undefined,
     publishedTime: post.publishedAt,
     updatedAt: post.updatedAt,
   });
@@ -84,7 +84,7 @@ export default async function BlogPostPage({ params }: PageProps) {
     "@type": "BlogPosting",
     "headline": post.title,
     "description": post.metaDescription,
-    "image": post.featuredImage ? `https://www.singulariti.in${post.featuredImage}` : undefined,
+    "image": (post.featuredImage && !post.featuredImage.startsWith('placeholder:')) ? `https://www.singulariti.in${post.featuredImage}` : "https://www.singulariti.in/og-fallback.png",
     "datePublished": post.publishedAt,
     "dateModified": post.updatedAt,
     "author": {

@@ -12,19 +12,19 @@ Use the **Grayscale Converter** when you need to convert color images to graysca
 
 ## Step-by-Step Usage
 
-1. **Upload your color image.**: Upload your color image.
-2. **Click convert to apply grayscale weighting.**: Click convert to apply grayscale weighting.
-3. **Download the monochrome image file.**: Download the monochrome image file.
+1. **Step 1:** Upload your color image.
+2. **Step 2:** Click convert to apply grayscale weighting.
+3. **Step 3:** Download the monochrome image file.
 
 ## Advantages
 
-- **Applies**: Applies standard weighted grayscale conversion
-- **Runs**: Runs offline in browser cache
-- **No**: No limits or watermarks
+- **Applies** standard weighted grayscale conversion
+- **Runs** offline in browser cache
+- **No** limits or watermarks
 
 ## Privacy and Safe Usage
 
-Check the final file before downloading or sharing it. For sensitive files, make sure you understand whether the tool works in the browser or requires server-side processing.
+This utility runs locally inside your browser using client-side APIs, so your files stay on your device without server uploads. Review the generated output before sharing, and keep backups of critical original documents.
 
 ## Related Tools
 

@@ -12,15 +12,15 @@ Use the **JS Minifier** when you need to minify and compress JavaScript scripts 
 
 ## Step-by-Step Usage
 
-1. **Paste your raw JS code.**: Paste your raw JS code.
-2. **Run the minification parser.**: Run the minification parser.
-3. **Copy the compressed JS script.**: Copy the compressed JS script.
+1. **Step 1:** Paste your raw JS code.
+2. **Step 2:** Run the minification parser.
+3. **Step 3:** Copy the compressed JS script.
 
 ## Advantages
 
-- **Strips**: Strips whitespace, logs, and comments from scripts
-- **Shrinks**: Shrinks file size significantly
-- **Processed**: Processed client-side safely
+- **Strips** whitespace, logs, and comments from scripts
+- **Shrinks** file size significantly
+- **Processed** client-side safely
 
 ## Privacy and Safe Usage
 

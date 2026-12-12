@@ -8,9 +8,9 @@ The engine normalizes area inputs to square meters and applies target multiplier
 
 ## Step-by-Step Usage
 
-1. **Enter the area value.**: Enter the area value.
-2. **Select source unit (sq ft, acres, hectares, sq meters).**: Select source unit (sq ft, acres, hectares, sq meters).
-3. **Save the converted area value.**: Save the converted area value.
+1. **Step 1:** Enter the area value.
+2. **Step 2:** Select source unit (sq ft, acres, hectares, sq meters).
+3. **Step 3:** Save the converted area value.
 
 ## Privacy and Safe Usage
 

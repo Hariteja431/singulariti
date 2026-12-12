@@ -20,7 +20,7 @@ const LAST_UPDATE_DISPLAY = "Jun 19, 2026";
 export function ToolContentBlock({ utilityId, article, tool }: ToolContentBlockProps) {
   const content = seoContentRegistry[utilityId];
 
-  // If no static content is defined in seoContentRegistry, fallback to dynamic comprehensive article
+  // If no static content is defined in seoContentRegistry, render article (if any) + dynamic comprehensive guide
   if (!content) {
     const activeTool = tool || getToolById(utilityId) || {
       id: utilityId,
@@ -29,7 +29,20 @@ export function ToolContentBlock({ utilityId, article, tool }: ToolContentBlockP
       engine: 'utility',
       path: `/tools/${utilityId}`
     };
-    return <DynamicToolArticle tool={activeTool} />;
+    return (
+      <>
+        {article && (
+          <div className="w-full max-w-4xl mx-auto mt-16 px-4">
+            <div className="bg-surface/50 border border-border/60 rounded-2xl p-6 md:p-8 prose prose-slate dark:prose-invert max-w-none text-slate prose-headings:font-display prose-headings:font-bold prose-headings:text-ink prose-strong:text-ink prose-p:font-sans prose-p:leading-relaxed prose-a:text-primary hover:prose-a:text-primary/80">
+              <ReactMarkdown remarkPlugins={[remarkGfm]}>
+                {article}
+              </ReactMarkdown>
+            </div>
+          </div>
+        )}
+        <DynamicToolArticle tool={activeTool} />
+      </>
+    );
   }
 
   return (

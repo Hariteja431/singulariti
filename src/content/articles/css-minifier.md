@@ -12,15 +12,15 @@ Use the **CSS Minifier** when you need to compress and minify CSS stylesheets du
 
 ## Step-by-Step Usage
 
-1. **Paste raw CSS code blocks.**: Paste raw CSS code blocks.
-2. **Click minify CSS.**: Click minify CSS.
-3. **Copy the compressed stylesheet code.**: Copy the compressed stylesheet code.
+1. **Step 1:** Paste raw CSS code blocks.
+2. **Step 2:** Click minify CSS.
+3. **Step 3:** Copy the compressed stylesheet code.
 
 ## Advantages
 
-- **Stripped**: Stripped comments, spaces, and line breaks
-- **Collapses**: Collapses selectors and shorthand parameters
-- **Runs**: Runs locally in browser RAM
+- **Stripped** comments, spaces, and line breaks
+- **Collapses** selectors and shorthand parameters
+- **Runs** locally in browser RAM
 
 ## Privacy and Safe Usage
 

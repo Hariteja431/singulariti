@@ -12,19 +12,19 @@ Use the **Add Watermark** when you need to add repeating text watermarks to prot
 
 ## Step-by-Step Usage
 
-1. **Select your image file.**: Select your image file.
-2. **Type your watermark text and adjust opacity and spacing.**: Type your watermark text and adjust opacity and spacing.
-3. **Save the protected image.**: Save the protected image.
+1. **Step 1:** Select your image file.
+2. **Step 2:** Type your watermark text and adjust opacity and spacing.
+3. **Step 3:** Save the protected image.
 
 ## Advantages
 
-- **Supports**: Supports repeating grid watermarks
-- **Adjustable**: Adjustable opacity and rotation
-- **100%**: 100% secure on-device processing
+- **Supports** repeating grid watermarks
+- **Adjustable** opacity and rotation
+- **100%** secure on-device processing
 
 ## Privacy and Safe Usage
 
-Check the final file before downloading or sharing it. For sensitive files, make sure you understand whether the tool works in the browser or requires server-side processing.
+This utility runs locally inside your browser using client-side APIs, so your files stay on your device without server uploads. Review the generated output before sharing, and keep backups of critical original documents.
 
 ## Related Tools
 

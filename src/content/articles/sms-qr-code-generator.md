@@ -12,15 +12,15 @@ Use the **SMS QR Code Generator** when you need to generate SMS-initiating QR co
 
 ## Step-by-Step Usage
 
-1. **Enter recipient mobile number.**: Enter recipient mobile number.
-2. **Type the pre-loaded SMS message body.**: Type the pre-loaded SMS message body.
-3. **Generate and save the code.**: Generate and save the code.
+1. **Step 1:** Enter recipient mobile number.
+2. **Step 2:** Type the pre-loaded SMS message body.
+3. **Step 3:** Generate and save the code.
 
 ## Advantages
 
-- **Launches**: Launches SMS messenger with pre-filled values
-- **Runs**: Runs offline in browser cache
-- **No**: No limits or logs
+- **Launches** SMS messenger with pre-filled values
+- **Runs** offline in browser cache
+- **No** limits or logs
 
 ## Privacy and Safe Usage
 

@@ -12,15 +12,15 @@ Use the **Email QR Code Generator** when you need to generate email-initiating Q
 
 ## Step-by-Step Usage
 
-1. **Enter recipient email address.**: Enter recipient email address.
-2. **Type the pre-filled subject line and message body.**: Type the pre-filled subject line and message body.
-3. **Download the scannable email QR code.**: Download the scannable email QR code.
+1. **Step 1:** Enter recipient email address.
+2. **Step 2:** Type the pre-filled subject line and message body.
+3. **Step 3:** Download the scannable email QR code.
 
 ## Advantages
 
-- **Pre-fills**: Pre-fills support subject and message parameters
-- **Launches**: Launches mail client instantly on scan
-- **Processes**: Processes locally securely
+- **Pre-fills** support subject and message parameters
+- **Launches** mail client instantly on scan
+- **Processes** locally securely
 
 ## Privacy and Safe Usage
 

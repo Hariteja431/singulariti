@@ -8,9 +8,9 @@ The engine parses date inputs using JavaScript Date parameters client-side for h
 
 ## Step-by-Step Usage
 
-1. **Enter a unix timestamp or select a calendar date and time.**: Enter a unix timestamp or select a calendar date and time.
-2. **Convert to see outputs in UTC, local time, and epoch formats.**: Convert to see outputs in UTC, local time, and epoch formats.
-3. **Copy the converted timestamp.**: Copy the converted timestamp.
+1. **Step 1:** Enter a unix timestamp or select a calendar date and time.
+2. **Step 2:** Convert to see outputs in UTC, local time, and epoch formats.
+3. **Step 3:** Copy the converted timestamp.
 
 ## Privacy and Safe Usage
 

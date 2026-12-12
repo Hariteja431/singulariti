@@ -12,15 +12,15 @@ Use the **Twitter Card Generator** when you need to generate Twitter Card HTML m
 
 ## Step-by-Step Usage
 
-1. **Enter title, description, and Twitter account username.**: Enter title, description, and Twitter account username.
-2. **Select card format (Summary or Summary Large Image).**: Select card format (Summary or Summary Large Image).
-3. **Download and copy the HTML tags.**: Download and copy the HTML tags.
+1. **Step 1:** Enter title, description, and Twitter account username.
+2. **Step 2:** Select card format (Summary or Summary Large Image).
+3. **Step 3:** Download and copy the HTML tags.
 
 ## Advantages
 
-- **Generates**: Generates Twitter/X compliant twitter:card tags
-- **Supports**: Supports Summary Large Image layout selections
-- **Runs**: Runs offline securely
+- **Generates** Twitter/X compliant twitter:card tags
+- **Supports** Summary Large Image layout selections
+- **Runs** offline securely
 
 ## Privacy and Safe Usage
 

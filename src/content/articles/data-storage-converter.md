@@ -12,15 +12,15 @@ Use the **Data Storage Converter** when you need to convert digital data storage
 
 ## Step-by-Step Usage
 
-1. **Enter data value.**: Enter data value.
-2. **Select source unit (Bytes, KB, MB, GB, TB).**: Select source unit (Bytes, KB, MB, GB, TB).
-3. **Review the converted data storage list.**: Review the converted data storage list.
+1. **Step 1:** Enter data value.
+2. **Step 2:** Select source unit (Bytes, KB, MB, GB, TB).
+3. **Step 3:** Review the converted data storage list.
 
 ## Advantages
 
-- **Supports**: Supports both binary (1024) and decimal (1000) data scales
-- **Converts**: Converts files size listings instantly
-- **Runs**: Runs offline securely
+- **Supports** both binary (1024) and decimal (1000) data scales
+- **Converts** files size listings instantly
+- **Runs** offline securely
 
 ## Privacy and Safe Usage
 

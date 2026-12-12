@@ -8,8 +8,8 @@ The engine queries system clocks and calculates elapsed seconds in-browser for h
 
 ## Step-by-Step Usage
 
-1. **Review the live updating Unix timestamp on the screen.**: Review the live updating Unix timestamp on the screen.
-2. **Copy the timestamp in seconds or milliseconds.**: Copy the timestamp in seconds or milliseconds.
+1. **Step 1:** Review the live updating Unix timestamp on the screen.
+2. **Step 2:** Copy the timestamp in seconds or milliseconds.
 
 ## Privacy and Safe Usage
 

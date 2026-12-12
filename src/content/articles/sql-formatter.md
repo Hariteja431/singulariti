@@ -1,4 +1,4 @@
-## Why You Need a SQL Formatter
+## Why You Need an SQL Formatter
 
 Cluttered SQL queries with nested joins and subqueries are hard for database audits.
 
@@ -12,15 +12,15 @@ Use the **SQL Formatter** when you need to format complex SQL queries during pre
 
 ## Step-by-Step Usage
 
-1. **Paste raw SQL query code.**: Paste raw SQL query code.
-2. **Select keyword capitalization rules (UPPERCASE keywords recommended).**: Select keyword capitalization rules (UPPERCASE keywords recommended).
-3. **Copy the formatted SQL query.**: Copy the formatted SQL query.
+1. **Step 1:** Paste raw SQL query code.
+2. **Step 2:** Select keyword capitalization rules (UPPERCASE keywords recommended).
+3. **Step 3:** Copy the formatted SQL query.
 
 ## Advantages
 
-- **Standardizes**: Standardizes SQL keywords to uppercase automatically
-- **Indents**: Indents SELECT, JOIN, and WHERE conditions
-- **Runs**: Runs offline securely
+- **Standardizes** SQL keywords to uppercase automatically
+- **Indents** SELECT, JOIN, and WHERE conditions
+- **Runs** offline securely
 
 ## Privacy and Safe Usage
 

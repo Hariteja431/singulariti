@@ -1,4 +1,4 @@
-## Why You Need a URL QR Code Generator
+## Why You Need an URL QR Code Generator
 
 Typing long URL paths on smartphones is frustrating and error-prone.
 
@@ -12,15 +12,15 @@ Use the **URL QR Code Generator** when you need to convert website addresses int
 
 ## Step-by-Step Usage
 
-1. **Enter the destination website URL.**: Enter the destination website URL.
-2. **Select color and dot size parameters.**: Select color and dot size parameters.
-3. **Save the generated QR code graphic.**: Save the generated QR code graphic.
+1. **Step 1:** Enter the destination website URL.
+2. **Step 2:** Select color and dot size parameters.
+3. **Step 3:** Save the generated QR code graphic.
 
 ## Advantages
 
-- **Specifically**: Specifically optimized for web links and URLs
-- **Exports**: Exports sharp vector SVG paths
-- **Runs**: Runs offline client-side
+- **Specifically** optimized for web links and URLs
+- **Exports** sharp vector SVG paths
+- **Runs** offline client-side
 
 ## Privacy and Safe Usage
 

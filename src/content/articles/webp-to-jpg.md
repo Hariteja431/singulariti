@@ -12,19 +12,19 @@ Use the **WebP to JPG** when you need to convert modern WebP images to standard 
 
 ## Step-by-Step Usage
 
-1. **Select the WebP file.**: Select the WebP file.
-2. **Click convert to process.**: Click convert to process.
-3. **Download the standard JPG image.**: Download the standard JPG image.
+1. **Step 1:** Select the WebP file.
+2. **Step 2:** Click convert to process.
+3. **Step 3:** Download the standard JPG image.
 
 ## Advantages
 
-- **Ensures**: Ensures universal file compatibility
-- **Uses**: Uses native canvas APIs for fast conversion
-- **Runs**: Runs 100% locally in browser memory
+- **Ensures** universal file compatibility
+- **Uses** native canvas APIs for fast conversion
+- **Runs** 100% locally in browser memory
 
 ## Privacy and Safe Usage
 
-Check the final file before downloading or sharing it. For sensitive files, make sure you understand whether the tool works in the browser or requires server-side processing.
+This utility runs locally inside your browser using client-side APIs, so your files stay on your device without server uploads. Review the generated output before sharing, and keep backups of critical original documents.
 
 ## Related Tools
 

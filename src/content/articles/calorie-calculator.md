@@ -12,15 +12,15 @@ Use the **Calorie Calculator** when you need to calculate daily calorie targets 
 
 ## Step-by-Step Usage
 
-1. **Enter height, weight, age, and gender.**: Enter height, weight, age, and gender.
-2. **Select activity level.**: Select activity level.
-3. **Review your BMR and daily calorie goals.**: Review your BMR and daily calorie goals.
+1. **Step 1:** Enter height, weight, age, and gender.
+2. **Step 2:** Select activity level.
+3. **Step 3:** Review your BMR and daily calorie goals.
 
 ## Advantages
 
-- **Uses**: Uses modern Mifflin-St Jeor equations
-- **Provides**: Provides calorie targets for weight loss, maintenance, and gain
-- **Runs**: Runs locally in browser RAM
+- **Uses** modern Mifflin-St Jeor equations
+- **Provides** calorie targets for weight loss, maintenance, and gain
+- **Runs** locally in browser RAM
 
 ## Privacy and Safe Usage
 

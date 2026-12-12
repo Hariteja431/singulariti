@@ -12,19 +12,19 @@ Use the **Add Text** when you need to write customizable text onto images during
 
 ## Step-by-Step Usage
 
-1. **Upload the photo.**: Upload the photo.
-2. **Click to add text boxes, type your text, and choose fonts/colors.**: Click to add text boxes, type your text, and choose fonts/colors.
-3. **Download the captioned photo.**: Download the captioned photo.
+1. **Step 1:** Upload the photo.
+2. **Step 2:** Click to add text boxes, type your text, and choose fonts/colors.
+3. **Step 3:** Download the captioned photo.
 
 ## Advantages
 
-- **Custom**: Custom fonts, colors, and positioning
-- **Clean**: Clean text rendering layout
-- **Runs**: Runs locally in browser RAM
+- **Custom** fonts, colors, and positioning
+- **Clean** text rendering layout
+- **Runs** locally in browser RAM
 
 ## Privacy and Safe Usage
 
-Check the final file before downloading or sharing it. For sensitive files, make sure you understand whether the tool works in the browser or requires server-side processing.
+This utility runs locally inside your browser using client-side APIs, so your files stay on your device without server uploads. Review the generated output before sharing, and keep backups of critical original documents.
 
 ## Related Tools
 

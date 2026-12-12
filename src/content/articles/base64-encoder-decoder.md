@@ -12,15 +12,15 @@ Use the **Base64 Encoder/Decoder** when you need to encode plain text to Base64 
 
 ## Step-by-Step Usage
 
-1. **Paste your text or Base64 code into the editor.**: Paste your text or Base64 code into the editor.
-2. **Click Encode or Decode to process instantly.**: Click Encode or Decode to process instantly.
-3. **Copy the output string.**: Copy the output string.
+1. **Step 1:** Paste your text or Base64 code into the editor.
+2. **Step 2:** Click Encode or Decode to process instantly.
+3. **Step 3:** Copy the output string.
 
 ## Advantages
 
-- **Encodes**: Encodes and decodes characters in milliseconds
-- **Supports**: Supports multiple character sets (UTF-8)
-- **Runs**: Runs 100% locally to protect private keys
+- **Encodes** and decodes characters in milliseconds
+- **Supports** multiple character sets (UTF-8)
+- **Runs** 100% locally to protect private keys
 
 ## Privacy and Safe Usage
 

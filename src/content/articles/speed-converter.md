@@ -8,9 +8,9 @@ The engine normalizes speed inputs to meters-per-second and applies multipliers 
 
 ## Step-by-Step Usage
 
-1. **Enter speed value.**: Enter speed value.
-2. **Select source unit (km/h, mph, knots, m/s).**: Select source unit (km/h, mph, knots, m/s).
-3. **Review converted speed value.**: Review converted speed value.
+1. **Step 1:** Enter speed value.
+2. **Step 2:** Select source unit (km/h, mph, knots, m/s).
+3. **Step 3:** Review converted speed value.
 
 ## Privacy and Safe Usage
 

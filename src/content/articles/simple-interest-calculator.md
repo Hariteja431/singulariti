@@ -12,16 +12,16 @@ Use the **Simple Interest Calculator** when you need to calculate simple interes
 
 ## Step-by-Step Usage
 
-1. **Enter principal sum.**: Enter principal sum.
-2. **Type annual interest rate.**: Type annual interest rate.
-3. **Set duration in years or months.**: Set duration in years or months.
-4. **Check total interest and final maturity value.**: Check total interest and final maturity value.
+1. **Step 1:** Enter principal sum.
+2. **Step 2:** Type annual interest rate.
+3. **Step 3:** Set duration in years or months.
+4. **Step 4:** Check total interest and final maturity value.
 
 ## Advantages
 
-- **Simple,**: Simple, flat interest rate calculations
-- **Processes**: Processes values in milliseconds
-- **Runs**: Runs locally in browser memory
+- **Simple,** flat interest rate calculations
+- **Processes** values in milliseconds
+- **Runs** locally in browser memory
 
 ## Privacy and Safe Usage
 

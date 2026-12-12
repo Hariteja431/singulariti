@@ -12,20 +12,20 @@ Use the **Protect PDF** when you need to encrypt and password-protect PDF files 
 
 ## Step-by-Step Usage
 
-1. **Select the PDF file to encrypt.**: Select the PDF file to encrypt.
-2. **Type a secure password in the input field.**: Type a secure password in the input field.
-3. **Set document permission flags (e.g., block printing or copying).**: Set document permission flags (e.g., block printing or copying).
-4. **Save the encrypted, locked PDF.**: Save the encrypted, locked PDF.
+1. **Step 1:** Select the PDF file to encrypt.
+2. **Step 2:** Type a secure password in the input field.
+3. **Step 3:** Set document permission flags (e.g., block printing or copying).
+4. **Step 4:** Save the encrypted, locked PDF.
 
 ## Advantages
 
-- **Locks**: Locks files with standard PDF encryption
-- **Allows**: Allows setting custom user permissions
-- **Runs**: Runs client-side securely
+- **Locks** files with standard PDF encryption
+- **Allows** setting custom user permissions
+- **Runs** client-side securely
 
 ## Privacy and Safe Usage
 
-Check the final file before downloading or sharing it. For sensitive files, make sure you understand whether the tool works in the browser or requires server-side processing.
+This utility runs locally inside your browser using client-side APIs, so your files stay on your device without server uploads. Review the generated output before sharing, and keep backups of critical original documents.
 
 ## Related Tools
 

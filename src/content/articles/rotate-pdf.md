@@ -12,9 +12,9 @@ Use the **Rotate PDF** when you need to rotate PDF document pages by 90, 180, or
 
 ## Step-by-Step Usage
 
-1. **Upload your PDF document.**: Upload your PDF document.
-2. **Select specific pages to rotate, and click rotation angles.**: Select specific pages to rotate, and click rotation angles.
-3. **Download the rotated PDF.**: Download the rotated PDF.
+1. **Step 1:** Upload your PDF document.
+2. **Step 2:** Select specific pages to rotate, and click rotation angles.
+3. **Step 3:** Download the rotated PDF.
 
 ## Practical Example
 
@@ -22,9 +22,9 @@ For example, using the Rotate PDF to process pdf document file (.pdf) to generat
 
 ## Advantages
 
-- **Reorients**: Reorients pages without re-compressing vectors, keeping layout sharp
-- **Rotates**: Rotates individual pages or the entire document
-- **Runs**: Runs offline client-side
+- **Reorients** pages without re-compressing vectors, keeping layout sharp
+- **Rotates** individual pages or the entire document
+- **Runs** offline client-side
 
 ## Common Mistakes to Avoid
 
@@ -32,7 +32,7 @@ For example, using the Rotate PDF to process pdf document file (.pdf) to generat
 
 ## Privacy and Safe Usage
 
-Check the final file before downloading or sharing it. For sensitive files, make sure you understand whether the tool works in the browser or requires server-side processing.
+This utility runs locally inside your browser using client-side APIs, so your files stay on your device without server uploads. Review the generated output before sharing, and keep backups of critical original documents.
 
 ## Related Tools
 

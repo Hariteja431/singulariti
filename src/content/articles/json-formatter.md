@@ -12,9 +12,9 @@ Use the **JSON Formatter** when you need to format and prettify raw JSON data du
 
 ## Step-by-Step Usage
 
-1. **Paste your minified or unreadable JSON text.**: Paste your minified or unreadable JSON text.
-2. **Select indentation spacing (2 or 4 spaces).**: Select indentation spacing (2 or 4 spaces).
-3. **Click format and inspect the nested, colored JSON structure.**: Click format and inspect the nested, colored JSON structure.
+1. **Step 1:** Paste your minified or unreadable JSON text.
+2. **Step 2:** Select indentation spacing (2 or 4 spaces).
+3. **Step 3:** Click format and inspect the nested, colored JSON structure.
 
 ## Practical Example
 
@@ -22,9 +22,9 @@ For example, using the JSON Formatter to process minified, raw, or unreadable js
 
 ## Advantages
 
-- **Syntax-highlighted,**: Syntax-highlighted, collapsible data trees
-- **Customizable**: Customizable indents and brackets formatting
-- **Runs**: Runs 100% locally to protect private API logs
+- **Syntax-highlighted,** collapsible data trees
+- **Customizable** indents and brackets formatting
+- **Runs** 100% locally to protect private API logs
 
 ## Common Mistakes to Avoid
 

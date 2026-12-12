@@ -1,4 +1,4 @@
-## Why You Need a SVG to PNG
+## Why You Need an SVG to PNG
 
 Vector SVGs are not supported on social media platforms or standard document viewers.
 
@@ -12,19 +12,19 @@ Use the **SVG to PNG** when you need to convert scalable vector SVG graphics int
 
 ## Step-by-Step Usage
 
-1. **Select your vector SVG file.**: Select your vector SVG file.
-2. **Set custom resolution dimensions if needed.**: Set custom resolution dimensions if needed.
-3. **Run the local rasterization script and save your PNG.**: Run the local rasterization script and save your PNG.
+1. **Step 1:** Select your vector SVG file.
+2. **Step 2:** Set custom resolution dimensions if needed.
+3. **Step 3:** Run the local rasterization script and save your PNG.
 
 ## Advantages
 
-- **Renders**: Renders vector equations into high-definition transparent PNGs
-- **Maintains**: Maintains sharp borders and margins
-- **Processes**: Processes completely client-side
+- **Renders** vector equations into high-definition transparent PNGs
+- **Maintains** sharp borders and margins
+- **Processes** completely client-side
 
 ## Privacy and Safe Usage
 
-Check the final file before downloading or sharing it. For sensitive files, make sure you understand whether the tool works in the browser or requires server-side processing.
+This utility runs locally inside your browser using client-side APIs, so your files stay on your device without server uploads. Review the generated output before sharing, and keep backups of critical original documents.
 
 ## Related Tools
 

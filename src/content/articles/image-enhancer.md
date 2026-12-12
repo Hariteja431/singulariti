@@ -12,19 +12,19 @@ Use the **Image Enhancer** when you need to auto-enhance image lighting and colo
 
 ## Step-by-Step Usage
 
-1. **Select your photo.**: Select your photo.
-2. **Click Auto-Enhance or manually adjust parameters.**: Click Auto-Enhance or manually adjust parameters.
-3. **Save the optimized photo.**: Save the optimized photo.
+1. **Step 1:** Select your photo.
+2. **Step 2:** Click Auto-Enhance or manually adjust parameters.
+3. **Step 3:** Save the optimized photo.
 
 ## Advantages
 
-- **Applies**: Applies balanced light and color adjustments instantly
-- **Provides**: Provides before-and-after previews
-- **Secure**: Secure client-side execution
+- **Applies** balanced light and color adjustments instantly
+- **Provides** before-and-after previews
+- **Secure** client-side execution
 
 ## Privacy and Safe Usage
 
-Check the final file before downloading or sharing it. For sensitive files, make sure you understand whether the tool works in the browser or requires server-side processing.
+This utility runs locally inside your browser using client-side APIs, so your files stay on your device without server uploads. Review the generated output before sharing, and keep backups of critical original documents.
 
 ## Related Tools
 

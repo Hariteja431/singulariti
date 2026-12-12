@@ -12,15 +12,15 @@ Use the **Meta Description Length Checker** when you need to verify meta descrip
 
 ## Step-by-Step Usage
 
-1. **Paste your meta description text.**: Paste your meta description text.
-2. **Check character counts and pixel widths.**: Check character counts and pixel widths.
-3. **Review the live Google search snippet preview.**: Review the live Google search snippet preview.
+1. **Step 1:** Paste your meta description text.
+2. **Step 2:** Check character counts and pixel widths.
+3. **Step 3:** Review the live Google search snippet preview.
 
 ## Advantages
 
-- **Visualizes**: Visualizes Google search result snippet limits
-- **Shows**: Shows character and pixel width metrics
-- **Runs**: Runs offline securely
+- **Visualizes** Google search result snippet limits
+- **Shows** character and pixel width metrics
+- **Runs** offline securely
 
 ## Privacy and Safe Usage
 

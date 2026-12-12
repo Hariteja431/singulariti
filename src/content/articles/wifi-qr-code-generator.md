@@ -12,15 +12,15 @@ Use the **Wi-Fi QR Code Generator** when you need to create scannable QR codes c
 
 ## Step-by-Step Usage
 
-1. **Enter the Wi-Fi network SSID (name).**: Enter the Wi-Fi network SSID (name).
-2. **Type the password and select the security protocol (WPA/WEP).**: Type the password and select the security protocol (WPA/WEP).
-3. **Generate and download the scannable code.**: Generate and download the scannable code.
+1. **Step 1:** Enter the Wi-Fi network SSID (name).
+2. **Step 2:** Type the password and select the security protocol (WPA/WEP).
+3. **Step 3:** Generate and download the scannable code.
 
 ## Advantages
 
-- **Formats**: Formats standard Wi-Fi connect strings automatically
-- **Generates**: Generates permanent connect codes
-- **Runs**: Runs locally in browser RAM
+- **Formats** standard Wi-Fi connect strings automatically
+- **Generates** permanent connect codes
+- **Runs** locally in browser RAM
 
 ## Privacy and Safe Usage
 

@@ -12,15 +12,15 @@ Use the **Angle Converter** when you need to convert geometric angle measurement
 
 ## Step-by-Step Usage
 
-1. **Enter angle value.**: Enter angle value.
-2. **Select source unit (degrees, radians, gradians).**: Select source unit (degrees, radians, gradians).
-3. **Review converted angle values.**: Review converted angle values.
+1. **Step 1:** Enter angle value.
+2. **Step 2:** Select source unit (degrees, radians, gradians).
+3. **Step 3:** Review converted angle values.
 
 ## Advantages
 
-- **Converts**: Converts angles across degrees, radians, and gradians
-- **Maintains**: Maintains high decimal precision
-- **Runs**: Runs offline in browser cache
+- **Converts** angles across degrees, radians, and gradians
+- **Maintains** high decimal precision
+- **Runs** offline in browser cache
 
 ## Privacy and Safe Usage
 

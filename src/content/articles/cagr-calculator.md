@@ -12,16 +12,16 @@ Use the **CAGR Calculator** when you need to compute the Compound Annual Growth 
 
 ## Step-by-Step Usage
 
-1. **Enter the starting value of the investment.**: Enter the starting value of the investment.
-2. **Enter the ending value of the investment.**: Enter the ending value of the investment.
-3. **Set the duration in years.**: Set the duration in years.
-4. **Review the annualized percentage growth rate.**: Review the annualized percentage growth rate.
+1. **Step 1:** Enter the starting value of the investment.
+2. **Step 2:** Enter the ending value of the investment.
+3. **Step 3:** Set the duration in years.
+4. **Step 4:** Review the annualized percentage growth rate.
 
 ## Advantages
 
-- **Standardizes**: Standardizes returns over uneven multi-year periods
-- **Allows**: Allows direct comparison between asset classes
-- **Processed**: Processed locally in browser memory
+- **Standardizes** returns over uneven multi-year periods
+- **Allows** direct comparison between asset classes
+- **Processed** locally in browser memory
 
 ## Privacy and Safe Usage
 

@@ -12,15 +12,15 @@ Use the **YAML Formatter** when you need to beautify and format YAML documents d
 
 ## Step-by-Step Usage
 
-1. **Paste your YAML configuration.**: Paste your YAML configuration.
-2. **Adjust indentation rules and format.**: Adjust indentation rules and format.
-3. **Save the cleaned YAML code.**: Save the cleaned YAML code.
+1. **Step 1:** Paste your YAML configuration.
+2. **Step 2:** Adjust indentation rules and format.
+3. **Step 3:** Save the cleaned YAML code.
 
 ## Advantages
 
-- **Ensures**: Ensures proper indentation spacing rules
-- **Flags**: Flags indent violations
-- **Processed**: Processed client-side safely
+- **Ensures** proper indentation spacing rules
+- **Flags** indent violations
+- **Processed** client-side safely
 
 ## Privacy and Safe Usage
 

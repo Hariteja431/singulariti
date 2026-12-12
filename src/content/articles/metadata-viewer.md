@@ -12,19 +12,19 @@ Use the **PDF Metadata Viewer** when you need to inspect hidden metadata inside 
 
 ## Step-by-Step Usage
 
-1. **Upload your PDF document.**: Upload your PDF document.
-2. **Inspect the parsed metadata table showing author, creator, creation date, and software.**: Inspect the parsed metadata table showing author, creator, creation date, and software.
-3. **Verify the document statistics.**: Verify the document statistics.
+1. **Step 1:** Upload your PDF document.
+2. **Step 2:** Inspect the parsed metadata table showing author, creator, creation date, and software.
+3. **Step 3:** Verify the document statistics.
 
 ## Advantages
 
-- **Extracts**: Extracts creation dates, author fields, and software details
-- **Processed**: Processed on-device in browser memory
-- **Simple**: Simple table overview
+- **Extracts** creation dates, author fields, and software details
+- **Processed** on-device in browser memory
+- **Simple** table overview
 
 ## Privacy and Safe Usage
 
-Check the final file before downloading or sharing it. For sensitive files, make sure you understand whether the tool works in the browser or requires server-side processing.
+This utility runs locally inside your browser using client-side APIs, so your files stay on your device without server uploads. Review the generated output before sharing, and keep backups of critical original documents.
 
 ## Related Tools
 

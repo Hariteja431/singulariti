@@ -4897,6 +4897,27 @@ export const utilityMetadataRegistry: Record<string, UtilitySEO> = {
   }
 };
 
+
+/**
+ * Exact synonym / near-duplicate utility aliases consolidated to primary canonical tools
+ * so Google Search & AdSense evaluate a clean, non-redundant sitemap without doorway clones.
+ * Routes remain live for direct user visits with robots: noindex, follow.
+ */
+export const ALIAS_TOOL_CANONICAL_MAP: Record<string, string> = {
+  'jpeg-compressor': 'https://www.singulariti.in/image/compression/jpg-compressor',
+  'jpg-to-jpeg': 'https://www.singulariti.in/image/conversion',
+  'jpeg-to-jpg': 'https://www.singulariti.in/image/conversion',
+  'color-to-black-and-white': 'https://www.singulariti.in/editing/tools/grayscale',
+  'unix-time-converter': 'https://www.singulariti.in/tools/dev/timestamp-converter',
+  'text-diff': 'https://www.singulariti.in/tools/text/text-compare',
+  'text-uppercase': 'https://www.singulariti.in/tools/text/case-converter',
+  'text-lowercase': 'https://www.singulariti.in/tools/text/case-converter',
+  'capitalize-text': 'https://www.singulariti.in/tools/text/case-converter',
+  'title-case': 'https://www.singulariti.in/tools/text/case-converter',
+  'seo-word-count': 'https://www.singulariti.in/tools/text/word-counter',
+  'seo-slug-generator': 'https://www.singulariti.in/tools/text/slug-generator',
+};
+
 export function getUtilitySEO(id: string): UtilitySEO | undefined {
   let item = utilityMetadataRegistry[id];
   if (!item) {
@@ -4948,6 +4969,13 @@ export function getUtilitySEO(id: string): UtilitySEO | undefined {
         schemaType: "WebApplication"
       };
     }
+  }
+  if (item && ALIAS_TOOL_CANONICAL_MAP[id]) {
+    return {
+      ...item,
+      canonical: ALIAS_TOOL_CANONICAL_MAP[id],
+      robots: { index: false, follow: true },
+    };
   }
   return item;
 }

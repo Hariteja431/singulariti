@@ -12,15 +12,15 @@ Use the **Discount Calculator** when you need to calculate savings and markdown 
 
 ## Step-by-Step Usage
 
-1. **Enter original product price.**: Enter original product price.
-2. **Input discount percentage percentage.**: Input discount percentage percentage.
-3. **Check net sale price and total savings.**: Check net sale price and total savings.
+1. **Step 1:** Enter original product price.
+2. **Step 2:** Input discount percentage percentage.
+3. **Step 3:** Check net sale price and total savings.
 
 ## Advantages
 
-- **Supports**: Supports multiple stackable discounts
-- **Shows**: Shows savings in currency values
-- **Runs**: Runs offline instantly
+- **Supports** multiple stackable discounts
+- **Shows** savings in currency values
+- **Runs** offline instantly
 
 ## Privacy and Safe Usage
 

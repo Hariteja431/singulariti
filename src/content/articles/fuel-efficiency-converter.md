@@ -12,15 +12,15 @@ Use the **Fuel Efficiency Converter** when you need to convert vehicle fuel cons
 
 ## Step-by-Step Usage
 
-1. **Enter fuel efficiency value.**: Enter fuel efficiency value.
-2. **Select source scale (MPG, L/100km).**: Select source scale (MPG, L/100km).
-3. **Review converted fuel efficiency rating.**: Review converted fuel efficiency rating.
+1. **Step 1:** Enter fuel efficiency value.
+2. **Step 2:** Select source scale (MPG, L/100km).
+3. **Step 3:** Review converted fuel efficiency rating.
 
 ## Advantages
 
-- **Converts**: Converts between distance-per-fuel and fuel-per-distance metrics
-- **Supports**: Supports US and UK gallons
-- **Runs**: Runs locally in browser RAM
+- **Converts** between distance-per-fuel and fuel-per-distance metrics
+- **Supports** US and UK gallons
+- **Runs** locally in browser RAM
 
 ## Privacy and Safe Usage
 

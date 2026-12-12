@@ -12,20 +12,20 @@ Use the **JPG Compressor** when you need to optimize and compress JPG/JPEG image
 
 ## Step-by-Step Usage
 
-1. **Upload your JPG/JPEG image file into the local tool interface.**: Upload your JPG/JPEG image file into the local tool interface.
-2. **Select your target compression level using the slider.**: Select your target compression level using the slider.
-3. **Click compress to run the client-side optimization script.**: Click compress to run the client-side optimization script.
-4. **Save the optimized JPG file to your device.**: Save the optimized JPG file to your device.
+1. **Step 1:** Upload your JPG/JPEG image file into the local tool interface.
+2. **Step 2:** Select your target compression level using the slider.
+3. **Step 3:** Click compress to run the client-side optimization script.
+4. **Step 4:** Save the optimized JPG file to your device.
 
 ## Advantages
 
-- **Tailored**: Tailored specifically for lossy JPEG quantization optimization
-- **Shows**: Shows real-time before-and-after size indicators
-- **Runs**: Runs offline without internet data transfers
+- **Tailored** specifically for lossy JPEG quantization optimization
+- **Shows** real-time before-and-after size indicators
+- **Runs** offline without internet data transfers
 
 ## Privacy and Safe Usage
 
-Check the final file before downloading or sharing it. For sensitive files, make sure you understand whether the tool works in the browser or requires server-side processing.
+This utility runs locally inside your browser using client-side APIs, so your files stay on your device without server uploads. Review the generated output before sharing, and keep backups of critical original documents.
 
 ## Related Tools
 

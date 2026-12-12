@@ -1,4 +1,4 @@
-## Why You Need a SIP Calculator
+## Why You Need an SIP Calculator
 
 Calculating the future value of monthly mutual fund investments manually is tedious.
 
@@ -12,10 +12,10 @@ Use the **SIP Calculator** when you need to project wealth returns from Systemat
 
 ## Step-by-Step Usage
 
-1. **Enter the monthly SIP investment amount.**: Enter the monthly SIP investment amount.
-2. **Enter the expected annual return percentage.**: Enter the expected annual return percentage.
-3. **Set the duration of the SIP in years.**: Set the duration of the SIP in years.
-4. **Review estimated returns and total wealth gains.**: Review estimated returns and total wealth gains.
+1. **Step 1:** Enter the monthly SIP investment amount.
+2. **Step 2:** Enter the expected annual return percentage.
+3. **Step 3:** Set the duration of the SIP in years.
+4. **Step 4:** Review estimated returns and total wealth gains.
 
 ## Practical Example
 
@@ -23,9 +23,9 @@ For example, using the SIP Calculator to process monthly sip deposit amount to g
 
 ## Advantages
 
-- **Calculates**: Calculates compounding interest on regular monthly deposits
-- **Displays**: Displays visual growth charts
-- **100%**: 100% secure client-side calculation
+- **Calculates** compounding interest on regular monthly deposits
+- **Displays** visual growth charts
+- **100%** secure client-side calculation
 
 ## Common Mistakes to Avoid
 

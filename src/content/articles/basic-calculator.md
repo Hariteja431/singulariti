@@ -12,14 +12,14 @@ Use the **Basic Calculator** when you need to run fundamental arithmetic equatio
 
 ## Step-by-Step Usage
 
-1. **Click buttons or type numbers and operators.**: Click buttons or type numbers and operators.
-2. **Review calculation total.**: Review calculation total.
+1. **Step 1:** Click buttons or type numbers and operators.
+2. **Step 2:** Review calculation total.
 
 ## Advantages
 
-- **Responsive**: Responsive layout works on mobile and desktop
-- **Instant,**: Instant, zero-latency calculation
-- **Runs**: Runs offline securely
+- **Responsive** layout works on mobile and desktop
+- **Instant,** zero-latency calculation
+- **Runs** offline securely
 
 ## Privacy and Safe Usage
 

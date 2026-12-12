@@ -12,19 +12,19 @@ Use the **Rotate Image** when you need to rotate images by custom degrees during
 
 ## Step-by-Step Usage
 
-1. **Upload your image file.**: Upload your image file.
-2. **Use the rotation controls to rotate 90 degrees or enter custom degrees.**: Use the rotation controls to rotate 90 degrees or enter custom degrees.
-3. **Download the rotated image.**: Download the rotated image.
+1. **Step 1:** Upload your image file.
+2. **Step 2:** Use the rotation controls to rotate 90 degrees or enter custom degrees.
+3. **Step 3:** Download the rotated image.
 
 ## Advantages
 
-- **Rotates**: Rotates images by custom angles or standard increments
-- **Maintains**: Maintains original image quality
-- **Zero**: Zero server uploads
+- **Rotates** images by custom angles or standard increments
+- **Maintains** original image quality
+- **Zero** server uploads
 
 ## Privacy and Safe Usage
 
-Check the final file before downloading or sharing it. For sensitive files, make sure you understand whether the tool works in the browser or requires server-side processing.
+This utility runs locally inside your browser using client-side APIs, so your files stay on your device without server uploads. Review the generated output before sharing, and keep backups of critical original documents.
 
 ## Related Tools
 

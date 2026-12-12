@@ -12,19 +12,19 @@ Use the **Flip Image** when you need to mirror images horizontally or vertically
 
 ## Step-by-Step Usage
 
-1. **Upload your photo.**: Upload your photo.
-2. **Click Flip Horizontal or Flip Vertical.**: Click Flip Horizontal or Flip Vertical.
-3. **Save the mirrored output image.**: Save the mirrored output image.
+1. **Step 1:** Upload your photo.
+2. **Step 2:** Click Flip Horizontal or Flip Vertical.
+3. **Step 3:** Save the mirrored output image.
 
 ## Advantages
 
-- **Flips**: Flips images horizontally or vertically in milliseconds
-- **Runs**: Runs locally in browser RAM
-- **No**: No accounts required
+- **Flips** images horizontally or vertically in milliseconds
+- **Runs** locally in browser RAM
+- **No** accounts required
 
 ## Privacy and Safe Usage
 
-Check the final file before downloading or sharing it. For sensitive files, make sure you understand whether the tool works in the browser or requires server-side processing.
+This utility runs locally inside your browser using client-side APIs, so your files stay on your device without server uploads. Review the generated output before sharing, and keep backups of critical original documents.
 
 ## Related Tools
 

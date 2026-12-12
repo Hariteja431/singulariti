@@ -12,19 +12,19 @@ Use the **Text Reverser** when you need to reverse character order or word order
 
 ## Step-by-Step Usage
 
-1. **Paste your text.**: Paste your text.
-2. **Select reverse mode (reverse characters, reverse words, reverse lines).**: Select reverse mode (reverse characters, reverse words, reverse lines).
-3. **Copy the reversed output.**: Copy the reversed output.
+1. **Step 1:** Paste your text.
+2. **Step 2:** Select reverse mode (reverse characters, reverse words, reverse lines).
+3. **Step 3:** Copy the reversed output.
 
 ## Advantages
 
-- **Reverses**: Reverses characters, words, or lines
-- **Executes**: Executes instantly in browser RAM
-- **No**: No accounts required
+- **Reverses** characters, words, or lines
+- **Executes** instantly in browser RAM
+- **No** accounts required
 
 ## Privacy and Safe Usage
 
-Review sensitive text before pasting it into any online tool. If the tool runs in the browser, processing can happen locally, but users should still avoid sharing private passwords, tokens, personal IDs, or confidential content.
+All text processing happens locally inside your active browser tab with zero server transmission or logging. Even so, avoid working with sensitive credentials on shared or public devices, and clear your browser tab when finished.
 
 ## Related Tools
 

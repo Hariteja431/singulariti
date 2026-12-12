@@ -12,19 +12,19 @@ Use the **Slug Generator** when you need to convert title phrases into URL-frien
 
 ## Step-by-Step Usage
 
-1. **Type or paste your page title.**: Type or paste your page title.
-2. **Customize separator character (defaults to hyphens).**: Customize separator character (defaults to hyphens).
-3. **Copy the clean URL slug.**: Copy the clean URL slug.
+1. **Step 1:** Type or paste your page title.
+2. **Step 2:** Customize separator character (defaults to hyphens).
+3. **Step 3:** Copy the clean URL slug.
 
 ## Advantages
 
-- **Converts**: Converts titles to clean, URL-safe slug strings
-- **Strips**: Strips special characters and accents automatically
-- **Runs**: Runs locally in browser RAM
+- **Converts** titles to clean, URL-safe slug strings
+- **Strips** special characters and accents automatically
+- **Runs** locally in browser RAM
 
 ## Privacy and Safe Usage
 
-Review sensitive text before pasting it into any online tool. If the tool runs in the browser, processing can happen locally, but users should still avoid sharing private passwords, tokens, personal IDs, or confidential content.
+All text processing happens locally inside your active browser tab with zero server transmission or logging. Even so, avoid working with sensitive credentials on shared or public devices, and clear your browser tab when finished.
 
 ## Related Tools
 
@@ -38,4 +38,4 @@ Here are some other related utility tools you can explore to streamline your wor
 
 ### What is a slug?
 
-A slug is the part of a URL that identifies a specific page in a human-readable format (e.g., 'slug-generator' in '/tools/slug-generator').
+A slug is the part of an URL that identifies a specific page in a human-readable format (e.g., 'slug-generator' in '/tools/slug-generator').

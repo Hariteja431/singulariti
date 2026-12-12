@@ -12,15 +12,15 @@ Use the **Weight Converter** when you need to convert mass and weight measuremen
 
 ## Step-by-Step Usage
 
-1. **Enter weight value.**: Enter weight value.
-2. **Select source unit (kg, pounds, ounces, grams).**: Select source unit (kg, pounds, ounces, grams).
-3. **Convert and review the target mass value.**: Convert and review the target mass value.
+1. **Step 1:** Enter weight value.
+2. **Step 2:** Select source unit (kg, pounds, ounces, grams).
+3. **Step 3:** Convert and review the target mass value.
 
 ## Advantages
 
-- **Converts**: Converts mass values across metric and imperial systems
-- **Displays**: Displays multiple conversion values together
-- **Runs**: Runs locally securely
+- **Converts** mass values across metric and imperial systems
+- **Displays** multiple conversion values together
+- **Runs** locally securely
 
 ## Privacy and Safe Usage
 

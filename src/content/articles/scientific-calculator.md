@@ -12,15 +12,15 @@ Use the **Scientific Calculator** when you need to solve complex trigonometry, a
 
 ## Step-by-Step Usage
 
-1. **Type mathematical expressions using functions (sin, cos, log, ln, sqrt).**: Type mathematical expressions using functions (sin, cos, log, ln, sqrt).
-2. **Review output results updated on screen.**: Review output results updated on screen.
-3. **Toggle between degrees and radians.**: Toggle between degrees and radians.
+1. **Step 1:** Type mathematical expressions using functions (sin, cos, log, ln, sqrt).
+2. **Step 2:** Review output results updated on screen.
+3. **Step 3:** Toggle between degrees and radians.
 
 ## Advantages
 
-- **Supports**: Supports trigonometry, exponents, logarithms, and roots
-- **Maintains**: Maintains history logs of calculations
-- **Runs**: Runs client-side in secure sandbox
+- **Supports** trigonometry, exponents, logarithms, and roots
+- **Maintains** history logs of calculations
+- **Runs** client-side in secure sandbox
 
 ## Privacy and Safe Usage
 

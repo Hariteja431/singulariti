@@ -1,4 +1,4 @@
-## Why You Need a ROI Calculator
+## Why You Need an ROI Calculator
 
 Evaluating the efficiency of capital allocations across projects requires a simple ROI indicator.
 
@@ -12,15 +12,15 @@ Use the **ROI Calculator** when you need to calculate Return on Investment (ROI)
 
 ## Step-by-Step Usage
 
-1. **Enter the amount invested.**: Enter the amount invested.
-2. **Enter the final return value.**: Enter the final return value.
-3. **Review the absolute ROI percentage and total profit.**: Review the absolute ROI percentage and total profit.
+1. **Step 1:** Enter the amount invested.
+2. **Step 2:** Enter the final return value.
+3. **Step 3:** Review the absolute ROI percentage and total profit.
 
 ## Advantages
 
-- **Displays**: Displays absolute profit and ROI ratios
-- **Supports**: Supports annualized ROI options
-- **Runs**: Runs offline securely
+- **Displays** absolute profit and ROI ratios
+- **Supports** annualized ROI options
+- **Runs** offline securely
 
 ## Privacy and Safe Usage
 

@@ -12,15 +12,15 @@ Use the **JSON Validator** when you need to validate JSON syntax and troubleshoo
 
 ## Step-by-Step Usage
 
-1. **Paste the JSON string into the validator.**: Paste the JSON string into the validator.
-2. **Review validation status and error line numbers if any.**: Review validation status and error line numbers if any.
-3. **Fix errors based on validation tips.**: Fix errors based on validation tips.
+1. **Step 1:** Paste the JSON string into the validator.
+2. **Step 2:** Review validation status and error line numbers if any.
+3. **Step 3:** Fix errors based on validation tips.
 
 ## Advantages
 
-- **Isolates**: Isolates syntax error positions precisely
-- **Outputs**: Outputs detailed error messages
-- **Processed**: Processed client-side securely
+- **Isolates** syntax error positions precisely
+- **Outputs** detailed error messages
+- **Processed** client-side securely
 
 ## Privacy and Safe Usage
 

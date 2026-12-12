@@ -12,9 +12,9 @@ Use the **Word Counter** when you need to count words, characters, and reading t
 
 ## Step-by-Step Usage
 
-1. **Type or paste your copy into the text area.**: Type or paste your copy into the text area.
-2. **Review word, character, and sentence counts updated instantly.**: Review word, character, and sentence counts updated instantly.
-3. **Check estimated reading and speaking times.**: Check estimated reading and speaking times.
+1. **Step 1:** Type or paste your copy into the text area.
+2. **Step 2:** Review word, character, and sentence counts updated instantly.
+3. **Step 3:** Check estimated reading and speaking times.
 
 ## Practical Example
 
@@ -22,9 +22,9 @@ For example, using the Word Counter to process input text / domain to generate v
 
 ## Advantages
 
-- **Calculates**: Calculates statistics in real-time as you type
-- **Provides**: Provides estimated reading and speaking speed indicators
-- **Runs**: Runs client-side privately
+- **Calculates** statistics in real-time as you type
+- **Provides** estimated reading and speaking speed indicators
+- **Runs** client-side privately
 
 ## Common Mistakes to Avoid
 
@@ -32,7 +32,7 @@ For example, using the Word Counter to process input text / domain to generate v
 
 ## Privacy and Safe Usage
 
-Review sensitive text before pasting it into any online tool. If the tool runs in the browser, processing can happen locally, but users should still avoid sharing private passwords, tokens, personal IDs, or confidential content.
+All text processing happens locally inside your active browser tab with zero server transmission or logging. Even so, avoid working with sensitive credentials on shared or public devices, and clear your browser tab when finished.
 
 ## Related Tools
 

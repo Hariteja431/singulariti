@@ -12,9 +12,9 @@ Use the **Sitemap XML Generator** when you need to build XML sitemaps to assist 
 
 ## Step-by-Step Usage
 
-1. **Enter your website URLs.**: Enter your website URLs.
-2. **Set change frequencies and priority levels.**: Set change frequencies and priority levels.
-3. **Download the sitemap.xml file.**: Download the sitemap.xml file.
+1. **Step 1:** Enter your website URLs.
+2. **Step 2:** Set change frequencies and priority levels.
+3. **Step 3:** Download the sitemap.xml file.
 
 ## Practical Example
 
@@ -22,9 +22,9 @@ For example, using the Sitemap XML Generator to process configuration settings t
 
 ## Advantages
 
-- **Generates**: Generates standard XML sitemap files for Google Search Console
-- **Supports**: Supports custom priority and change frequencies
-- **Processed**: Processed offline securely
+- **Generates** standard XML sitemap files for Google Search Console
+- **Supports** custom priority and change frequencies
+- **Processed** offline securely
 
 ## Common Mistakes to Avoid
 

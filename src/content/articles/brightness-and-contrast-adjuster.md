@@ -12,19 +12,19 @@ Use the **Brightness & Contrast** when you need to adjust exposure and contrast 
 
 ## Step-by-Step Usage
 
-1. **Upload your photo.**: Upload your photo.
-2. **Adjust the brightness and contrast sliders.**: Adjust the brightness and contrast sliders.
-3. **Download the edited image.**: Download the edited image.
+1. **Step 1:** Upload your photo.
+2. **Step 2:** Adjust the brightness and contrast sliders.
+3. **Step 3:** Download the edited image.
 
 ## Advantages
 
-- **Adjusts**: Adjusts light levels in real-time
-- **Simple,**: Simple, responsive slider controls
-- **100%**: 100% secure client-side processing
+- **Adjusts** light levels in real-time
+- **Simple,** responsive slider controls
+- **100%** secure client-side processing
 
 ## Privacy and Safe Usage
 
-Check the final file before downloading or sharing it. For sensitive files, make sure you understand whether the tool works in the browser or requires server-side processing.
+This utility runs locally inside your browser using client-side APIs, so your files stay on your device without server uploads. Review the generated output before sharing, and keep backups of critical original documents.
 
 ## Related Tools
 

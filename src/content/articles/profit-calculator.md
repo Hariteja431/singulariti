@@ -12,15 +12,15 @@ Use the **Profit Calculator** when you need to calculate profit margins, markups
 
 ## Step-by-Step Usage
 
-1. **Enter cost price.**: Enter cost price.
-2. **Enter selling price or target margin percentage.**: Enter selling price or target margin percentage.
-3. **Review profit amount, margin percentage, and markup percentage.**: Review profit amount, margin percentage, and markup percentage.
+1. **Step 1:** Enter cost price.
+2. **Step 2:** Enter selling price or target margin percentage.
+3. **Step 3:** Review profit amount, margin percentage, and markup percentage.
 
 ## Advantages
 
-- **Calculates**: Calculates both gross margin and markup percentages
-- **Helps**: Helps set retail pricing structures
-- **Runs**: Runs client-side securely
+- **Calculates** both gross margin and markup percentages
+- **Helps** set retail pricing structures
+- **Runs** client-side securely
 
 ## Privacy and Safe Usage
 

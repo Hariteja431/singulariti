@@ -1,6 +1,7 @@
 import { MetadataRoute } from 'next';
 import { registry } from '@/registry';
 import { getAllPosts } from '@/lib/blog';
+import { ALIAS_TOOL_CANONICAL_MAP } from '@/lib/seo/utilityMetadata';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://www.singulariti.in';
@@ -85,12 +86,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
-      url: `${baseUrl}/feedback`,
-      lastModified,
-      changeFrequency: 'monthly',
-      priority: 0.5,
-    },
-    {
       url: `${baseUrl}/editorial-policy`,
       lastModified,
       changeFrequency: 'monthly',
@@ -98,12 +93,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/disclaimer`,
-      lastModified,
-      changeFrequency: 'monthly',
-      priority: 0.5,
-    },
-    {
-      url: `${baseUrl}/cant-access`,
       lastModified,
       changeFrequency: 'monthly',
       priority: 0.5,
@@ -136,7 +125,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
       // Individual tools (e.g., /tools/calculators/sip-calculator)
       collection.tools.forEach((tool) => {
-        if (tool.path) {
+        if (tool.path && !ALIAS_TOOL_CANONICAL_MAP[tool.id]) {
           routes.push({
             url: `${baseUrl}${tool.path}`,
             lastModified,

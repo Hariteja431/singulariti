@@ -12,19 +12,19 @@ Use the **Delete PDF Pages** when you need to remove selected pages from PDF doc
 
 ## Step-by-Step Usage
 
-1. **Select and upload your PDF file.**: Select and upload your PDF file.
-2. **Click on page thumbnails to select pages for deletion.**: Click on page thumbnails to select pages for deletion.
-3. **Save the cleaned PDF document.**: Save the cleaned PDF document.
+1. **Step 1:** Select and upload your PDF file.
+2. **Step 2:** Click on page thumbnails to select pages for deletion.
+3. **Step 3:** Save the cleaned PDF document.
 
 ## Advantages
 
-- **Visual**: Visual thumbnail preview makes page selection easy
-- **Purges**: Purges pages in seconds in-memory
-- **100%**: 100% secure client-side execution
+- **Visual** thumbnail preview makes page selection easy
+- **Purges** pages in seconds in-memory
+- **100%** secure client-side execution
 
 ## Privacy and Safe Usage
 
-Check the final file before downloading or sharing it. For sensitive files, make sure you understand whether the tool works in the browser or requires server-side processing.
+This utility runs locally inside your browser using client-side APIs, so your files stay on your device without server uploads. Review the generated output before sharing, and keep backups of critical original documents.
 
 ## Related Tools
 

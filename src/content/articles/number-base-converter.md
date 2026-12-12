@@ -12,15 +12,15 @@ Use the **Number Base Converter** when you need to convert numerical bases (bina
 
 ## Step-by-Step Usage
 
-1. **Enter your number value.**: Enter your number value.
-2. **Select source base (binary, octal, decimal, hex).**: Select source base (binary, octal, decimal, hex).
-3. **Review converted values across all four base systems.**: Review converted values across all four base systems.
+1. **Step 1:** Enter your number value.
+2. **Step 2:** Select source base (binary, octal, decimal, hex).
+3. **Step 3:** Review converted values across all four base systems.
 
 ## Advantages
 
-- **Converts**: Converts numbers across binary, octal, decimal, and hex simultaneously
-- **Supports**: Supports large integer inputs
-- **Runs**: Runs locally in browser RAM
+- **Converts** numbers across binary, octal, decimal, and hex simultaneously
+- **Supports** large integer inputs
+- **Runs** locally in browser RAM
 
 ## Privacy and Safe Usage
 

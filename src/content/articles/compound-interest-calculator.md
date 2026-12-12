@@ -12,16 +12,16 @@ Use the **Compound Interest Calculator** when you need to calculate compound int
 
 ## Step-by-Step Usage
 
-1. **Input initial principal sum.**: Input initial principal sum.
-2. **Enter annual interest rate and tenure.**: Enter annual interest rate and tenure.
-3. **Select compounding frequency (monthly, quarterly, annually).**: Select compounding frequency (monthly, quarterly, annually).
-4. **Review compound interest and total maturity balances.**: Review compound interest and total maturity balances.
+1. **Step 1:** Input initial principal sum.
+2. **Step 2:** Enter annual interest rate and tenure.
+3. **Step 3:** Select compounding frequency (monthly, quarterly, annually).
+4. **Step 4:** Review compound interest and total maturity balances.
 
 ## Advantages
 
-- **Supports**: Supports multiple compounding intervals
-- **Shows**: Shows year-on-year growth logs
-- **Runs**: Runs offline securely
+- **Supports** multiple compounding intervals
+- **Shows** year-on-year growth logs
+- **Runs** offline securely
 
 ## Privacy and Safe Usage
 

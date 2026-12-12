@@ -12,15 +12,15 @@ Use the **Text QR Code Generator** when you need to convert plain text messages 
 
 ## Step-by-Step Usage
 
-1. **Type your message into the text area.**: Type your message into the text area.
-2. **Set block padding and color layouts.**: Set block padding and color layouts.
-3. **Download the scannable code image.**: Download the scannable code image.
+1. **Step 1:** Type your message into the text area.
+2. **Step 2:** Set block padding and color layouts.
+3. **Step 3:** Download the scannable code image.
 
 ## Advantages
 
-- **Encodes**: Encodes plain text sentences easily
-- **Supports**: Supports large character sets
-- **Processed**: Processed client-side safely
+- **Encodes** plain text sentences easily
+- **Supports** large character sets
+- **Processed** client-side safely
 
 ## Privacy and Safe Usage
 

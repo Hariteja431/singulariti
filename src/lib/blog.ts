@@ -80,6 +80,347 @@ export const CATEGORIES = {
 };
 
 export const blogPosts: BlogPost[] = [
+  // Flagship Technical Tutorial 1
+  {
+    title: "How PDF Compression Works: Object Streams, Font Subsetting, and Image Downsampling",
+    slug: "how-client-side-pdf-compression-works",
+    metaTitle: "How PDF Compression Works: Object Streams & Image Downsampling | Singulariti",
+    metaDescription: "Learn the internal engineering behind PDF file sizes: XObject image streams, font subsetting, FlateDecode compression, and how to shrink PDFs without blurring text.",
+    category: CATEGORIES.pdf,
+    tags: ["PDF Engineering", "File Compression", "Document Standards"],
+    relatedTools: [
+      { name: "Compress PDF", url: "/tools/pdf/compress-pdf", reason: "Shrink oversized PDFs locally using browser-native stream optimization." },
+      { name: "Merge PDF", url: "/tools/pdf/merge-pdf", reason: "Combine multiple documents into one organized PDF." },
+      { name: "PDF Metadata Viewer", url: "/tools/pdf/metadata-viewer", reason: "Inspect internal producer tags and embedded object details." }
+    ],
+    publishedAt: "2026-11-15",
+    updatedAt: "2026-12-10",
+    sections: {
+      introduction: `
+        <h2>Why a 2-Page Scanned PDF Can Weigh 25 Megabytes</h2>
+        <p>Many people assume a PDF file is simply text stored in a compact container. In reality, the Portable Document Format (ISO 32000) is an object graph composed of vector drawing instructions, embedded TrueType or OpenType fonts, color ICC profiles, XMP metadata packets, and raster bitmap streams. When a scanner or design suite exports a 2-page PDF at 600 DPI uncompressed RGB, over 96% of that 25 MB file size is raw raster image data—not text.</p>
+        <p>Understanding how these internal PDF layers store bytes helps you reduce document size cleanly without turning crisp invoices or architectural diagrams into blurry artifacts.</p>
+
+        <h2>The 4 Main Drivers of Bloated PDF Files</h2>
+        <ul>
+          <li><strong>Uncompressed or High-DPI Raster XObjects:</strong> Digital cameras and flatbed scanners capture images at 300 to 1200 pixels per inch (PPI). For screen reading or portal uploads, 120 to 150 PPI is visually indistinguishable while consuming up to 80% fewer bytes.</li>
+          <li><strong>Full Embedded Font Tables:</strong> When software exports a PDF with full font embedding instead of <em>font subsetting</em>, an entire 4 MB multi-language typeface file may travel with a 3-sentence memo. Subsetting embeds only the exact Unicode glyphs actually rendered on the page.</li>
+          <li><strong>Redundant Incremental Saves:</strong> Every time someone edits and saves a PDF in legacy software, PDF writers often append a new revision delta to the end of the file rather than rebuilding the cross-reference (XRef) table from scratch. Over multiple revisions, deleted images remain hidden inside previous byte offsets.</li>
+          <li><strong>Unstripped XMP Metadata &amp; Thumbnail Previews:</strong> Design tools like Adobe Illustrator and InDesign embed editing histories, swatch palettes, and embedded page thumbnails inside every PDF stream unless explicitly stripped during export.</li>
+        </ul>
+
+        <h2>Lossless Stream Optimization vs. Lossy Image Recompression</h2>
+        <p>There are two fundamentally different approaches to shrinking a PDF document, and choosing the right one depends on what the file contains:</p>
+        <h3>1. Lossless Structural Optimization (FlateDecode &amp; Object Streams)</h3>
+        <p>In a lossless pass, a PDF parser walks the document's cross-reference table, drops unreferenced orphan objects left over from incremental edits, removes redundant XML metadata blocks, and packs separate dictionary objects into compressed <code>/ObjStm</code> (Object Stream) containers using Zlib/Deflate compression. <strong>Vector text, tables, CAD drawings, and hyperlinks stay mathematically identical</strong> down to the individual glyph coordinate.</p>
+
+        <h3>2. Controlled Raster Downsampling &amp; DCT Encoding</h3>
+        <p>If your PDF consists primarily of scanned receipts or embedded photography, lossless Deflate alone rarely cuts more than 5–10%. Instead, image XObjects inside each page dictionary are decoded, optionally resampled to target DPI (for example, 150 DPI for readable screens or 96 DPI for strict 1 MB government portal caps), and re-encoded using JPEG Discrete Cosine Transform (DCTDecode) quantization tables.</p>
+
+        <h2>Best Practices Before Sending or Archiving Compressed PDFs</h2>
+        <ol>
+          <li><strong>Keep an Original Master Copy:</strong> Never overwrite high-resolution print originals with a heavily downsampled web copy.</li>
+          <li><strong>Check Font Sharpness at 200% Zoom:</strong> Always verify that fine numbers on bank statements, tax forms, and engineering tables remain legible after compression.</li>
+          <li><strong>Unlock Encrypted Files First:</strong> Standard AES/RC4 password-protected PDFs encrypt object streams individually, preventing parsers from inspecting byte structures until unlocked by an authorized holder.</li>
+          <li><strong>Inspect Metadata for Confidentiality:</strong> Legal and HR documents often retain hidden author names, revision software versions, and internal file paths inside XMP headers—inspect metadata before sharing externally.</li>
+        </ol>
+      `,
+      conclusion: `
+        <p>Effective PDF optimization is about removing invisible structural bloat and matching image resolution to how the document will actually be read. By combining clean object-stream rebuilding with sensible image compression, most everyday PDFs can shrink by 50% to 85% while keeping text sharp and professional.</p>
+      `
+    },
+    faqs: [
+      {
+        question: "Does compressing a PDF reduce the quality of selectable text?",
+        answer: "No. Structural PDF compression keeps vector glyph outlines intact, meaning selectable text stays 100% sharp at any zoom level. Only embedded raster images or scanned page bitmaps are affected by lossy image quality settings."
+      },
+      {
+        question: "Why did my already-compressed PDF barely shrink?",
+        answer: "If a PDF already uses FlateDecode object streams and low-resolution JPEG images, there is very little redundant entropy left to remove. Re-compressing already-compressed images aggressively will only degrade visual quality."
+      },
+      {
+        question: "What DPI is best for resumes and online portal uploads?",
+        answer: "144 to 150 DPI is ideal for resumes, ID scans, and academic submissions. It keeps signatures and text crisp on Retina displays while comfortably fitting under 2 MB portal upload limits."
+      }
+    ]
+  },
+
+  // Flagship Technical Tutorial 2
+  {
+    title: "JPEG vs PNG vs WebP vs SVG: Choosing the Right Image Format for Web Performance",
+    slug: "web-image-formats-comparison-guide",
+    metaTitle: "JPEG vs PNG vs WebP vs SVG: Complete Web Image Format Guide | Singulariti",
+    metaDescription: "Compare JPEG, PNG, WebP, and SVG side by side: lossless vs lossy compression, alpha transparency, Core Web Vitals LCP impact, and when to convert between formats.",
+    category: CATEGORIES.image,
+    tags: ["Web Performance", "Image Compression", "Core Web Vitals", "WebP"],
+    relatedTools: [
+      { name: "Image Compressor", url: "/image/compression/image-compressor", reason: "Compress JPG, PNG, and WebP assets locally." },
+      { name: "JPG to WebP", url: "/image/conversion/jpg-to-webp", reason: "Convert legacy photographs to smaller WebP files." },
+      { name: "SVG Optimizer", url: "/tools/dev/svg-optimizer", reason: "Strip XML metadata and whitespace from vector graphics." }
+    ],
+    publishedAt: "2026-11-18",
+    updatedAt: "2026-12-10",
+    sections: {
+      introduction: `
+        <h2>Why Image Format Selection Controls Page Speed and Storage</h2>
+        <p>Images typically represent over half of a webpage's downloaded kilobytes. Picking the wrong image format—such as exporting a photograph as a lossless 24-bit PNG or saving a crisp UI logo as a low-quality JPEG—wastes megabytes of bandwidth, degrades Largest Contentful Paint (LCP), and introduces visible compression halos around sharp edges.</p>
+        <p>Each major web image standard exists because its underlying mathematical compression algorithm excels at a specific type of visual data.</p>
+
+        <h2>Format Breakdown: How Each Standard Compresses Pixels</h2>
+        <h3>1. JPEG / JPG — Continuous-Tone Photography</h3>
+        <p>JPEG uses lossy Discrete Cosine Transform (DCT) compression across 8x8 pixel blocks combined with chroma subsampling. Because the human eye is far more sensitive to brightness changes than subtle hue variations, JPEG discards high-frequency color detail first. This makes JPEG ideal for real-world photographs, gradients, and scanned textures, typically shrinking raw bitmaps by 10:1 to 20:1. However, JPEG does <strong>not</strong> support transparency and creates blocky "ringing" noise around sharp text or screenshots.</p>
+
+        <h3>2. PNG — Lossless Graphics &amp; Alpha Transparency</h3>
+        <p>Portable Network Graphics (PNG) applies a lossless prediction filter followed by DEFLATE compression. Every single pixel value decompresses bit-for-bit identically to the original canvas. Crucially, PNG-24/32 supports a full 8-bit alpha transparency channel with smooth anti-aliased edges. Use PNG for UI screenshots containing fine typography, software diagrams, and transparent raster overlays—never for large camera photos where PNG files routinely weigh 5x to 10x more than WebP or JPEG.</p>
+
+        <h3>3. WebP — Modern Hybrid Web Standard</h3>
+        <p>Developed for modern web browsers, WebP supports both predictive lossy compression and true lossless compression with alpha transparency. According to Google WebP benchmarks, lossy WebP images are typically <strong>25% to 34% smaller</strong> than comparable JPEG files at equivalent structural similarity (SSIM), and lossless WebP files average 26% smaller than PNGs. With universal support across Chrome, Safari, Firefox, and Edge, WebP is now the practical default for website hero banners, thumbnails, and product cards.</p>
+
+        <h3>4. SVG — Resolution-Independent Vector Markup</h3>
+        <p>Scalable Vector Graphics (SVG) is not a pixel grid at all—it is an XML document describing mathematical paths, Bezier curves, fills, and strokes. Because vectors recalculate geometry cleanly at render time, an SVG logo looks razor-sharp on both a 16px favicon and a 4K billboard while often weighing just 2 KB. Never use PNG when a clean vector icon or brand mark can stay SVG.</p>
+
+        <h2>Practical Decision Matrix</h2>
+        <ul>
+          <li><strong>Real-world photographs &amp; backgrounds:</strong> Convert to <strong>WebP</strong> (78–85% quality) for web publishing, or <strong>JPEG</strong> when targeting legacy email clients and print workflows.</li>
+          <li><strong>UI icons, logos, badges &amp; illustrations:</strong> Keep as <strong>SVG</strong> and strip design-tool XML comments for clean markup.</li>
+          <li><strong>Crisp software screenshots with sharp text:</strong> Use <strong>Lossless WebP</strong> or <strong>PNG</strong> to prevent JPEG mosquito noise around letters.</li>
+          <li><strong>Mobile camera HEIC photos:</strong> Convert Apple <code>.heic</code> files to <strong>JPEG</strong> before uploading to cross-platform forms or Windows tools.</li>
+        </ul>
+      `,
+      conclusion: `
+        <p>Matching your image format to its visual characteristics—lossy DCT/WebP for photography, lossless alpha for crisp UI captures, and XML paths for vector artwork—dramatically speeds up websites without forcing compromises on clarity. Converting legacy PNG photographs or heavy camera JPEGs into optimized WebP is often the single highest-impact speed optimization available.</p>
+      `
+    },
+    faqs: [
+      {
+        question: "Is there any technical difference between .jpg and .jpeg?",
+        answer: "No. Both extensions store identical JPEG image streams. The three-letter .jpg convention originally came from older Windows/DOS 8.3 filename restrictions, whereas Unix systems preserved four-letter .jpeg."
+      },
+      {
+        question: "Does converting a compressed JPEG into PNG improve its sharpness?",
+        answer: "No. Converting a lossy JPEG to lossless PNG freezes existing JPEG compression artifacts into a much larger file without recovering lost pixel detail."
+      },
+      {
+        question: "What quality percentage balances size and visual sharpness best?",
+        answer: "For both JPEG and WebP photography, 78% to 85% quality hits the sweet spot where file size drops by 60–75% while compression blocks remain virtually invisible to viewers."
+      }
+    ]
+  },
+
+  // Flagship Technical Tutorial 3
+  {
+    title: "JSON Syntax Rules, Schema Validation, and API Security Best Practices",
+    slug: "json-validation-and-api-security-guide",
+    metaTitle: "JSON Syntax Rules, Validation & API Security Best Practices | Singulariti",
+    metaDescription: "Master RFC 8259 JSON syntax rules, fix the top 6 JSON parsing errors, understand JWT payload inspection safely, and avoid leaking API keys to third-party servers.",
+    category: CATEGORIES.developer,
+    tags: ["Developer Guides", "JSON", "API Security", "Debugging"],
+    relatedTools: [
+      { name: "JSON Formatter", url: "/tools/dev/json-formatter", reason: "Beautify and indent complex JSON payloads locally." },
+      { name: "JSON Validator", url: "/tools/dev/json-validator", reason: "Pinpoint exact line/column syntax errors in JSON." },
+      { name: "JWT Decoder", url: "/tools/dev/jwt-decoder", reason: "Inspect JWT token claims locally without network leaks." }
+    ],
+    publishedAt: "2026-11-20",
+    updatedAt: "2026-12-10",
+    sections: {
+      introduction: `
+        <h2>Why One Missing Comma Breaks Production APIs</h2>
+        <p>JavaScript Object Notation (JSON, standardized under RFC 8259) is the backbone of REST APIs, cloud configuration files, package manifests, and database exports. Yet despite looking nearly identical to JavaScript object literals, JSON's formal grammar is deliberately strict. A single trailing comma, single quote, or unescaped newline character causes <code>JSON.parse()</code> and backend deserializers to throw immediate fatal syntax errors.</p>
+
+        <h2>The 6 Most Common JSON Syntax Mistakes (and How to Spot Them)</h2>
+        <ol>
+          <li><strong>Trailing Commas After the Final Item:</strong> JavaScript and TypeScript allow <code>[1, 2, 3,]</code>, whereas strict RFC 8259 JSON forbids any comma before a closing <code>]</code> or <code>}</code>.</li>
+          <li><strong>Single Quotes Instead of Double Quotes:</strong> Both object keys and string values in valid JSON <em>must</em> be wrapped in double quotes (<code>"key": "value"</code>). Single quotes (<code>'key'</code>) or unquoted keys fail validation.</li>
+          <li><strong>Comments Inside JSON Payloads:</strong> Standard JSON has no comment syntax. Placing <code>// comment</code> or <code>/* block */</code> inside <code>package.json</code> or API bodies causes parser crashes (only specialized formats like JSONC allow comments).</li>
+          <li><strong>Unescaped Control Characters in Strings:</strong> Raw line breaks, tabs, or unescaped backslashes in Windows file paths (<code>"C:\Users"</code> instead of <code>"C:\\Users"</code>) break string tokenization.</li>
+          <li><strong><code>undefined</code>, <code>NaN</code>, or <code>Infinity</code> Values:</strong> JSON only permits six value types: string, number, boolean (<code>true</code>/<code>false</code>), <code>null</code>, object, and array. Special JS primitives like <code>undefined</code> or <code>NaN</code> are invalid.</li>
+          <li><strong>Leading Zeros on Numbers:</strong> Writing <code>"zip": 07501</code> without quotes violates JSON numeric rules; numeric codes with leading zeros must be quoted as strings.</li>
+        </ol>
+
+        <h2>Why Client-Side Privacy Matters When Debugging Payloads &amp; JWTs</h2>
+        <p>Developers routinely copy API responses, <code>.env</code> configurations, database records, and Bearer JSON Web Tokens (JWTs) into online formatters during incident triage. If that formatter sends your input to a remote backend API for pretty-printing, your bearer tokens, customer PII, or internal database schemas may be logged in remote server access logs or analytics caches.</p>
+        <p>Running formatters, Base64 decoders, regex testers, and JWT header/payload decoders <strong>100% locally in browser memory</strong> eliminates network transmission entirely—making quick debugging safe even for internal staging payloads (though production secrets should always be rotated if accidentally exposed).</p>
+      `,
+      conclusion: `
+        <p>Strict adherence to RFC 8259 double-quoting, comma placement, and escaping rules keeps API integrations predictable, while local in-browser developer utilities allow fast inspection of JSON trees, SQL queries, and JWT claims without risking server-side logging.</p>
+      `
+    },
+    faqs: [
+      {
+        question: "Why is my JavaScript object valid in code but rejected as JSON?",
+        answer: "JavaScript object literals accept unquoted keys, single quotes, trailing commas, comments, and functions. Valid JSON strictly requires double-quoted keys, no trailing commas, no comments, and pure data primitives."
+      },
+      {
+        question: "Can decoding a JWT locally expose my secret key?",
+        answer: "A standard JWT consists of Base64URL-encoded Header, Payload, and Signature segments. Decoding the Header and Payload does not require or reveal the server's HMAC/RSA signing key, and running it client-side ensures the token isn't sent to external servers."
+      },
+      {
+        question: "What indentation standard works best for config files?",
+        answer: "Two-space indentation is standard across Node.js, TypeScript, and modern JSON APIs because it keeps deeply nested objects compact while remaining legible."
+      }
+    ]
+  },
+
+  // Flagship Technical Tutorial 4
+  {
+    title: "Understanding Loan EMI Amortization, Compound Interest, and CAGR Formulas",
+    slug: "understanding-loan-emi-and-compound-interest-math",
+    metaTitle: "Loan EMI Amortization, Compound Interest & CAGR Formulas Explained | Singulariti",
+    metaDescription: "Learn the exact mathematics behind Equated Monthly Installments (EMI), compound interest frequency, and Compound Annual Growth Rate (CAGR) for informed financial planning.",
+    category: CATEGORIES.calculators,
+    tags: ["Financial Math", "EMI Formula", "Compound Interest", "CAGR"],
+    relatedTools: [
+      { name: "EMI Calculator", url: "/tools/calculators/emi-calculator", reason: "Compute monthly loan EMI and total interest payable." },
+      { name: "Compound Interest Calculator", url: "/tools/calculators/compound-interest-calculator", reason: "Model compounding growth across monthly, quarterly, or annual schedules." },
+      { name: "CAGR Calculator", url: "/tools/calculators/cagr-calculator", reason: "Calculate smoothed annualized return rates across multi-year timelines." }
+    ],
+    publishedAt: "2026-11-22",
+    updatedAt: "2026-12-10",
+    sections: {
+      introduction: `
+        <h2>Seeing Beyond Headlines: How Financial Formulas Actually Behave</h2>
+        <p>Whether comparing a 15-year vs. 20-year home mortgage, projecting a systematic investment plan (SIP), or evaluating portfolio returns over five volatile years, intuitive guesswork rarely matches compounding math. Even a 0.5% change in annual interest rate or compounding frequency dramatically shifts long-term totals.</p>
+        <p>Below is a transparent breakdown of the standard mathematical formulas used across banking and investment calculators—so you can verify estimates independently and understand how principal, rate, and tenure interact.</p>
+
+        <h2>1. How Equated Monthly Installment (EMI) Works</h2>
+        <p>Banks calculate fixed-rate loan EMIs using the standard reducing-balance annuity formula:</p>
+        <p><code>EMI = P &times; r &times; (1 + r)^n / ((1 + r)^n - 1)</code></p>
+        <ul>
+          <li><strong>P:</strong> Principal loan amount borrowed.</li>
+          <li><strong>r:</strong> Monthly periodic interest rate (Annual Interest Rate &divide; 12 &divide; 100).</li>
+          <li><strong>n:</strong> Total number of monthly installments (Years &times; 12).</li>
+        </ul>
+        <p><strong>Crucial Amortization Insight:</strong> Even though your monthly EMI stays constant, the <em>composition</em> of each payment changes every month. In Month 1, interest is charged on the full Principal <code>P</code>, so most of your payment covers interest. With each installment, the remaining principal shrinks slightly, allowing a progressively larger share of the same EMI to pay down principal. Making modest extra principal prepayments early in a loan's life cuts total interest dramatically because it reduces the compounding base.</p>
+
+        <h2>2. Compound Interest &amp; Compounding Frequency</h2>
+        <p>Unlike simple interest (<code>P &times; R &times; T</code>), compound interest adds accrued interest back into the principal at fixed intervals:</p>
+        <p><code>A = P &times; (1 + r / n)^(n &times; t)</code></p>
+        <p>Here <code>n</code> represents compounding periods per year (1 for annual, 4 for quarterly, 12 for monthly). Over 10 to 20 years, monthly compounding outpaces annual compounding on the exact same nominal interest rate because each month's earned interest immediately starts generating returns in the following month.</p>
+
+        <h2>3. CAGR: Smoothing Volatile Multi-Year Returns</h2>
+        <p>Suppose an investment rises 50% in Year 1 and drops 33.3% in Year 2. The arithmetic average is (+50% - 33.3%) / 2 = +8.35%, yet your actual balance ended right back at 1.50 &times; 0.667 = 1.00 (0% return!). <strong>Compound Annual Growth Rate (CAGR)</strong> solves that distortion by measuring the steady geometric growth rate from start value to ending value:</p>
+        <p><code>CAGR = (Ending Value / Beginning Value)^(1 / Years) - 1</code></p>
+        <p><em>Educational Note:</em> Financial calculations are mathematical estimates for planning and comparison; actual lender contracts, tax regimes, processing fees, and market volatility can alter real-world outcomes. Always consult qualified advisors or lender schedules before signing agreements.</p>
+      `,
+      conclusion: `
+        <p>Understanding reducing-balance amortization, compounding frequency, and geometric CAGR lets you compare loan offers and savings instruments on equal mathematical footing instead of relying on headline percentages.</p>
+      `
+    },
+    faqs: [
+      {
+        question: "Why does extending a loan tenure lower monthly EMI but cost much more overall?",
+        answer: "Stretching a loan from 10 years to 20 years lowers each monthly payment, but interest continues compounding on a higher remaining balance for twice as many months—often doubling total interest paid."
+      },
+      {
+        question: "When should I use CAGR instead of simple percentage return?",
+        answer: "Use CAGR whenever comparing investments held over different durations (such as a 3-year bond vs. a 7-year equity fund) because it normalizes growth to an annual rate."
+      }
+    ]
+  },
+
+  // Flagship Technical Tutorial 5
+  {
+    title: "WCAG 2.1 Color Contrast Ratios and Accessible Web Typography Explained",
+    slug: "wcag-color-contrast-and-accessibility-guide",
+    metaTitle: "WCAG 2.1 Color Contrast Ratios & Accessible Web Design Guide | Singulariti",
+    metaDescription: "Understand WCAG AA vs AAA contrast ratios (4.5:1 and 7:1), relative luminance math, HEX to RGB conversion, and how to test text legibility for all users.",
+    category: CATEGORIES.developer,
+    tags: ["Accessibility", "WCAG", "UI Design", "Color Contrast"],
+    relatedTools: [
+      { name: "Color Contrast Checker", url: "/tools/dev/color-contrast-checker", reason: "Verify foreground and background colors against WCAG AA/AAA ratios." },
+      { name: "HEX to RGB Converter", url: "/tools/dev/hex-to-rgb", reason: "Translate hex codes into sRGB channel values." },
+      { name: "Color Picker Tool", url: "/tools/dev/color-picker-tool", reason: "Explore accessible color shades and palettes." }
+    ],
+    publishedAt: "2026-11-25",
+    updatedAt: "2026-12-10",
+    sections: {
+      introduction: `
+        <h2>Why Contrast Is More Than Aesthetics</h2>
+        <p>Low-contrast light-gray text on white backgrounds—or muted teal labels on dark slate cards—might look minimalist in a dark design studio, yet quickly becomes unreadable in outdoor sunlight, on aging monitors, or for users with low vision or color vision deficiency. Accessible contrast makes interfaces faster to scan for everyone and is essential for modern web compliance under WCAG 2.1.</p>
+
+        <h2>How Contrast Ratio Is Calculated</h2>
+        <p>The W3C Web Content Accessibility Guidelines (WCAG) measure contrast using <strong>relative luminance (L)</strong> rather than simple brightness guesswork. Relative luminance weights green light much more heavily than blue because human cone photoreceptors perceive green wavelengths as brightest:</p>
+        <p><code>Contrast Ratio = (L1 + 0.05) / (L2 + 0.05)</code></p>
+        <p>Where <code>L1</code> is the relative luminance of the lighter color (0 = pure black, 1 = pure white) and <code>L2</code> is the darker color. Ratios range from <strong>1:1</strong> (identical colors, invisible text) to <strong>21:1</strong> (pure black on pure white).</p>
+
+        <h2>WCAG Level AA vs. Level AAA Thresholds</h2>
+        <ul>
+          <li><strong>Level AA Normal Text (&ge; 4.5:1):</strong> Required baseline for body copy, form labels, navigation links, and small UI buttons under 18pt (24px) regular or 14pt (18.66px) bold.</li>
+          <li><strong>Level AA Large Text &amp; UI Icons (&ge; 3.0:1):</strong> Applies to large headings (&ge; 24px regular or &ge; 18.66px bold) as well as form input borders and meaningful icons.</li>
+          <li><strong>Level AAA Enhanced Contrast (&ge; 7.0:1):</strong> Gold standard for long-form reading articles, documentation, and legal pages (&ge; 4.5:1 for large text).</li>
+        </ul>
+
+        <h2>Practical Fixes When a Brand Color Fails Contrast</h2>
+        <ol>
+          <li><strong>Separate Surface Accents from Text Colors:</strong> Keep bright pastel brand hues for icons and subtle borders, while using a deeper shaded variant (such as <code>#0f766e</code> on white or <code>#5eead4</code> on dark slate) for clickable links and text.</li>
+          <li><strong>Verify Dark Mode Separately:</strong> A brand color that hits 4.8:1 on white often drops below 2.5:1 against dark <code>#0f172a</code> surfaces. Always test both themes independently.</li>
+          <li><strong>Never Rely on Color Alone:</strong> Pair red/green error and success states with clear icons or explanatory labels for color-blind users.</li>
+        </ol>
+      `,
+      conclusion: `
+        <p>Testing foreground-to-background luminance ratios during development takes seconds and prevents subtle legibility failures across light mode, dark mode, and mobile screens.</p>
+      `
+    },
+    faqs: [
+      {
+        question: "What counts as 'large text' under WCAG contrast rules?",
+        answer: "WCAG defines large text as at least 18pt (24px) normal weight, or at least 14pt (approximately 18.67px) bold weight."
+      },
+      {
+        question: "Do placeholders and disabled buttons need 4.5:1 contrast?",
+        answer: "Form labels always require 4.5:1 contrast. Purely disabled inactive controls are exempt from WCAG contrast requirements, though placeholder text inside active inputs should still remain clearly legible."
+      }
+    ]
+  },
+
+  // Flagship Technical Tutorial 6
+  {
+    title: "Designing Print-Ready 300 DPI Certificates: Layout, Typography, and QR Verification",
+    slug: "designing-print-ready-certificates-guide",
+    metaTitle: "Designing Print-Ready 300 DPI Certificates: Typography & QR Guide | Singulariti",
+    metaDescription: "Learn how to create formal academic and training certificates at 300 DPI: A4 aspect ratios, safe print margins, font pairing, and scannable QR verification codes.",
+    category: CATEGORIES.image,
+    tags: ["Certificate Design", "Print 300 DPI", "Typography", "QR Verification"],
+    relatedTools: [
+      { name: "Certificate Editor", url: "/tools/editing/certificate-editor", reason: "Create and export 300 DPI A4 certificates in your browser." },
+      { name: "QR Code Generator", url: "/tools/qr/qr-code-generator", reason: "Generate crisp vector QR badges for document verification." },
+      { name: "Sign PDF", url: "/tools/pdf/sign-pdf", reason: "Add handwritten or typed signatures directly onto PDF documents." }
+    ],
+    publishedAt: "2026-11-28",
+    updatedAt: "2026-12-10",
+    sections: {
+      introduction: `
+        <h2>Why Screen Resolution Certificates Look Blurry on Paper</h2>
+        <p>A common mistake when issuing course completion diplomas or workshop awards is exporting a standard 72 DPI or 96 DPI web graphic and printing it onto A4 cardstock. On screen, 1000 &times; 707 pixels looks crisp. On an A4 sheet (297 &times; 210 mm), printing at low resolution stretches pixels over physical millimeters, leaving jagged serif edges and fuzzy border filigree.</p>
+        <p>Professional printing requires rendering the final output canvas at <strong>300 DPI (dots per inch)</strong>—roughly 3508 &times; 2480 pixels for A4 Landscape—so borders, metallic seal crests, and cursive recipient names print razor-sharp.</p>
+
+        <h2>4 Core Principles of Formal Certificate Layout</h2>
+        <ol>
+          <li><strong>Respect Safe Inner Margins (at least 12–15 mm):</strong> Physical office printers cannot always print edge-to-edge reliably. Keep ornate guilloche borders and key signatures safely inside the page trim boundary so nothing gets sliced off.</li>
+          <li><strong>Pair 2 to 3 Contrasting Fonts Intentionally:</strong> Combine an authoritative display serif (such as <em>Cinzel</em> or <em>Playfair Display</em>) for the main header, an expressive calligraphy script (like <em>Great Vibes</em> or <em>Alex Brush</em>) exclusively for the recipient's name, and a clean sans-serif or readable serif for citation paragraphs and dates.</li>
+          <li><strong>Establish Clear Visual Hierarchy:</strong> A viewer's eye should move predictably from Issuing Institution &rarr; Award Title &rarr; Recipient Name (the largest focal element) &rarr; Citation Details &rarr; Official Seal and Signatures.</li>
+          <li><strong>Include Unambiguous Metadata &amp; QR Verification:</strong> Modern credentials pair a unique Certificate ID string with a scannable QR code linking to an issuer's verification record, helping employers confirm authenticity instantly.</li>
+        </ol>
+
+        <h2>Digital Sharing vs. Physical Parchment Export</h2>
+        <p>When emailing digital badges to course graduates, high-resolution PNG or compressed PDF keeps attachments compact and easy to preview on phones. For physical award ceremonies, export high-DPI PDF so vector text and high-density seal graphics preserve clean ink edges on heavy textured paper.</p>
+      `,
+      conclusion: `
+        <p>Combining proper A4 proportions, disciplined typography hierarchy, 300 DPI export resolution, and clean verification IDs elevates any award certificate from a quick template into an authentic keepsake.</p>
+      `
+    },
+    faqs: [
+      {
+        question: "What paper orientation is best for certificates?",
+        answer: "A4 Landscape (297 x 210 mm) is the standard for workshops, corporate awards, and online courses, while A4 Portrait (210 x 297 mm) works well for formal academic transcripts and university diplomas."
+      },
+      {
+        question: "How large should a verification QR code be printed?",
+        answer: "Keep QR codes at least 20 x 20 mm (roughly 0.8 inches square) with quiet white margin space around the modules so smartphone cameras focus immediately."
+      }
+    ]
+  },
+
   // 1. Website Introduction Article
   {
     title: "Why Browser Utility Tools Are Useful for Everyday Work",
@@ -92,9 +433,7 @@ export const blogPosts: BlogPost[] = [
       { name: "Explore All Tools", url: "/tools", reason: "Navigate to the complete repository of online utilities." },
       { name: "Image Compressor", url: "/image/compression/image-compressor", reason: "Optimize image file sizes locally in the browser." },
       { name: "PDF Compressor", url: "/tools/pdf/compress-pdf", reason: "Reduce PDF document file sizes safely." }
-    ],
-    featuredImage: "/blog/why-online-tools.jpg",
-    featuredImageAlt: "Utility tools illustration on a desk",
+    ],    featuredImageAlt: "Utility tools illustration on a desk",
     publishedAt: "2026-06-01",
     updatedAt: "2026-06-04",
     sections: {
@@ -145,9 +484,7 @@ export const blogPosts: BlogPost[] = [
       { name: "Split PDF", url: "/tools/pdf/split-pdf", reason: "Extract specific page ranges into new files." },
       { name: "Compress PDF", url: "/tools/pdf/compress-pdf", reason: "Reduce PDF document file size securely." },
       { name: "Protect PDF", url: "/tools/pdf/protect-pdf", reason: "Add password protection to PDF documents." }
-    ],
-    featuredImage: "/blog/pdf-guide.jpg",
-    featuredImageAlt: "Digital document sheets illustration",
+    ],    featuredImageAlt: "Digital document sheets illustration",
     publishedAt: "2026-06-02",
     updatedAt: "2026-06-04",
     sections: {
@@ -232,9 +569,7 @@ export const blogPosts: BlogPost[] = [
       { name: "Image Compressor", url: "/image/compression/image-compressor", reason: "Shrink image file sizes without visual loss." },
       { name: "Image Resizer", url: "/editing/tools/image-resizer", reason: "Change pixel dimensions of photos." },
       { name: "Image Converter", url: "/image/conversion/jpg-to-png", reason: "Convert between image formats like JPEG, PNG, and WebP." }
-    ],
-    featuredImage: "/blog/image-guide.jpg",
-    featuredImageAlt: "Image editing concept visual",
+    ],    featuredImageAlt: "Image editing concept visual",
     publishedAt: "2026-06-02",
     updatedAt: "2026-06-04",
     sections: {
@@ -281,9 +616,7 @@ export const blogPosts: BlogPost[] = [
       { name: "Word Counter", url: "/tools/text/word-counter", reason: "Analyze word and character counts instantly." },
       { name: "Text Compare", url: "/tools/text/text-compare", reason: "Highlight differences between two text inputs." },
       { name: "Case Converter", url: "/tools/text/case-converter", reason: "Convert text case format styles." }
-    ],
-    featuredImage: "/blog/text-guide.jpg",
-    featuredImageAlt: "Typing text on keyboard visual",
+    ],    featuredImageAlt: "Typing text on keyboard visual",
     publishedAt: "2026-06-02",
     updatedAt: "2026-06-04",
     sections: {
@@ -328,9 +661,7 @@ export const blogPosts: BlogPost[] = [
       { name: "JSON Formatter", url: "/tools/dev/json-formatter", reason: "Beautify and validate minified JSON data." },
       { name: "XML Formatter", url: "/tools/dev/xml-formatter", reason: "Format XML structures with clean indentation." },
       { name: "UUID Generator", url: "/tools/dev/uuid-generator", reason: "Create random, cryptographically secure UUID values." }
-    ],
-    featuredImage: "/blog/developer-guide.jpg",
-    featuredImageAlt: "Code editor screen illustration",
+    ],    featuredImageAlt: "Code editor screen illustration",
     publishedAt: "2026-06-02",
     updatedAt: "2026-06-04",
     sections: {
@@ -375,9 +706,7 @@ export const blogPosts: BlogPost[] = [
       { name: "Meta Tag Generator", url: "/tools/seo/meta-tag-generator", reason: "Construct HTML meta tags for headers." },
       { name: "Keyword Density Checker", url: "/tools/seo/seo-keyword-density", reason: "Determine the frequency of keyword occurrences." },
       { name: "Heading Structure Checker", url: "/tools/seo/heading-structure-checker", reason: "Verify the order of H1-H6 outline tags." }
-    ],
-    featuredImage: "/blog/seo-guide.jpg",
-    featuredImageAlt: "SEO search bar concept illustration",
+    ],    featuredImageAlt: "SEO search bar concept illustration",
     publishedAt: "2026-06-02",
     updatedAt: "2026-06-04",
     sections: {
@@ -421,9 +750,7 @@ export const blogPosts: BlogPost[] = [
     relatedTools: [
       { name: "QR Code Generator", url: "/tools/qr/qr-code-generator", reason: "Create styled QR codes for links, text, or Wi-Fi configurations." },
       { name: "QR Code Scanner", url: "/tools/qr/qr-code-scanner", reason: "Decode QR code images using a device camera or file upload." }
-    ],
-    featuredImage: "/blog/qr-guide.jpg",
-    featuredImageAlt: "QR code digital illustration",
+    ],    featuredImageAlt: "QR code digital illustration",
     publishedAt: "2026-06-02",
     updatedAt: "2026-06-04",
     sections: {
@@ -467,9 +794,7 @@ export const blogPosts: BlogPost[] = [
       { name: "EMI Calculator", url: "/tools/calculators/emi-calculator", reason: "Determine monthly loan repayment installments." },
       { name: "Percentage Calculator", url: "/tools/calculators/percentage-calculator", reason: "Compute ratios and basic percentages." },
       { name: "BMI Calculator", url: "/tools/calculators/bmi-calculator", reason: "Calculate Body Mass Index values." }
-    ],
-    featuredImage: "/blog/calculators-guide.jpg",
-    featuredImageAlt: "Calculator interface illustration",
+    ],    featuredImageAlt: "Calculator interface illustration",
     publishedAt: "2026-06-02",
     updatedAt: "2026-06-04",
     sections: {
@@ -513,9 +838,7 @@ export const blogPosts: BlogPost[] = [
     relatedTools: [
       { name: "Pomodoro Timer", url: "/pomodoro-timer", reason: "Deep focus environment with task tracking." },
       { name: "Online Whiteboard", url: "/tools/editing/online-whiteboard", reason: "Draw and export sketches directly in the browser." }
-    ],
-    featuredImage: "/blog/productivity-guide.jpg",
-    featuredImageAlt: "Productivity clock concept illustration",
+    ],    featuredImageAlt: "Productivity clock concept illustration",
     publishedAt: "2026-06-02",
     updatedAt: "2026-06-04",
     sections: {
@@ -560,9 +883,7 @@ export const blogPosts: BlogPost[] = [
       { name: "JSON Validator", url: "/tools/dev/json-validator", reason: "Verify syntax and check structural rules of JSON text." },
       { name: "XML Formatter", url: "/tools/dev/xml-formatter", reason: "Indent raw XML structures to make them readable." },
       { name: "Code Beautifier", url: "/tools/dev/code-beautifier", reason: "Format JavaScript, CSS, and HTML blocks." }
-    ],
-    featuredImage: "/blog/json-formatter.jpg",
-    featuredImageAlt: "JSON Formatter screenshot",
+    ],    featuredImageAlt: "JSON Formatter screenshot",
     publishedAt: "2026-06-03",
     updatedAt: "2026-06-04",
     sections: {
@@ -681,9 +1002,7 @@ Clean Formatted Output
       { name: "Character Counter", url: "/tools/text/character-counter", reason: "Determine character counts with or without spaces." },
       { name: "Text Compare", url: "/tools/text/text-compare", reason: "Examine two drafts to spot line differences." },
       { name: "Case Converter", url: "/tools/text/case-converter", reason: "Quickly convert character capitalization patterns." }
-    ],
-    featuredImage: "/blog/word-counter.jpg",
-    featuredImageAlt: "Word Counter interface illustration",
+    ],    featuredImageAlt: "Word Counter interface illustration",
     publishedAt: "2026-06-03",
     updatedAt: "2026-06-04",
     sections: {
@@ -788,9 +1107,7 @@ Metric Output
       { name: "Keyword Density Checker", url: "/tools/seo/seo-keyword-density", reason: "Determine word frequency ratios in text content." },
       { name: "Heading Checker", url: "/tools/seo/heading-structure-checker", reason: "Verify hierarchy rules of page headings." },
       { name: "Sitemap Generator", url: "/tools/seo/sitemap-xml-generator", reason: "Generate XML indexing directories." }
-    ],
-    featuredImage: "/blog/meta-tags.jpg",
-    featuredImageAlt: "SEO tag structure visual",
+    ],    featuredImageAlt: "SEO tag structure visual",
     publishedAt: "2026-06-03",
     updatedAt: "2026-06-04",
     sections: {
@@ -893,9 +1210,7 @@ Generated Code Panel
       { name: "Merge PDF", url: "/tools/pdf/merge-pdf", reason: "Combine multiple PDF documents into a single file." },
       { name: "Split PDF", url: "/tools/pdf/split-pdf", reason: "Extract specific page ranges into new files." },
       { name: "PDF to JPG", url: "/tools/pdf/pdf-to-jpg", reason: "Export PDF pages as high-quality image files." }
-    ],
-    featuredImage: "/blog/pdf-compress.jpg",
-    featuredImageAlt: "Singulariti PDF Compression options box",
+    ],    featuredImageAlt: "Singulariti PDF Compression options box",
     publishedAt: "2026-06-03",
     updatedAt: "2026-06-10",
     sections: {
@@ -1022,9 +1337,7 @@ Optimized PDF Download
       { name: "Image Resizer", url: "/editing/tools/image-resizer", reason: "Modify pixel dimensions of photographs." },
       { name: "Image Converter", url: "/image/conversion/jpg-to-png", reason: "Convert image files to PNG format." },
       { name: "Crop Image", url: "/editing/tools/crop-image", reason: "Trim excess border parameters from photo margins." }
-    ],
-    featuredImage: "/blog/image-compress.jpg",
-    featuredImageAlt: "Image compressor illustration",
+    ],    featuredImageAlt: "Image compressor illustration",
     publishedAt: "2026-06-03",
     updatedAt: "2026-06-04",
     sections: {
@@ -1378,7 +1691,7 @@ function getExtraContent(name: string, category: string, level: 'short' | 'mediu
       `Using client-side tools is a smart way to maintain productivity while keeping your system clean and your personal files private.`,
       `Running scripting routines locally ensures complete privacy for your variables, avoiding any external logging or cloud exposure.`,
       `A client-first workspace is key to keeping your files safe from data scraping while simplifying your daily workloads.`,
-      `Enjoy secure, ad-free digital helpers that run locally on your machine for complete peace of mind.`,
+      `Use fast, browser-based digital helpers that run locally on your machine for complete peace of mind.`,
       `Explore our extensive repository of browser utilities to optimize your daily workspace tasks safely.`,
       `Keep your files off remote servers and process data securely in your active tab session.`
     ][getSlugIndex(slug, 6, 73)];
@@ -1649,7 +1962,7 @@ export function normalizePost(post: BlogPost): any {
     tool.sectionId === "developer"
   );
 
-  const level: 'detailed' | 'medium' | 'short' = isDetailed ? 'detailed' : (isMedium ? 'medium' : 'short');
+  const level: 'detailed' | 'medium' | 'short' = !post.toolUrl ? 'detailed' : (isDetailed ? 'detailed' : (isMedium ? 'medium' : 'short'));
   
   const cleanPrivacy = (text: string): string => {
     if (!text) return text;

@@ -83,6 +83,17 @@ export default function RandomCategoryPage() {
             </div>
           ))}
         </section>
+
+        <section className="container mx-auto px-4 max-w-4xl mt-8">
+          <div className="bg-surface border border-border rounded-2xl p-6 md:p-8 space-y-3 font-sans">
+            <h2 className="font-display font-bold text-2xl text-ink">
+              Fair &amp; Unbiased Client-Side Randomness
+            </h2>
+            <p className="text-sm text-slate leading-relaxed">
+              Singulariti&apos;s randomizers—including our Prize Wheel Spinner, Random Number Generator, Tabletop Dice Roller, and Coin Flipper—execute completely inside your browser tab without server-side bias, tracking, or saved history. Use them cleanly for classroom raffles, tabletop gaming, team selection, or quick tie-breakers across desktop and mobile screens.
+            </p>
+          </div>
+        </section>
       </main>
       <Footer />
     </>

@@ -12,9 +12,9 @@ Use the **QR Code Scanner** when you need to scan and decode QR codes from camer
 
 ## Step-by-Step Usage
 
-1. **Upload a QR code image file or enable your camera feed.**: Upload a QR code image file or enable your camera feed.
-2. **Hold the QR code up to the scanner.**: Hold the QR code up to the scanner.
-3. **Copy the decoded link or text output.**: Copy the decoded link or text output.
+1. **Step 1:** Upload a QR code image file or enable your camera feed.
+2. **Step 2:** Hold the QR code up to the scanner.
+3. **Step 3:** Copy the decoded link or text output.
 
 ## Practical Example
 
@@ -22,9 +22,9 @@ For example, using the QR Code Scanner to process camera stream to generate deco
 
 ## Advantages
 
-- **Decodes**: Decodes from both camera feeds and image files
-- **Runs**: Runs locally in browser memory for secure scans
-- **Works**: Works offline instantly
+- **Decodes** from both camera feeds and image files
+- **Runs** locally in browser memory for secure scans
+- **Works** offline instantly
 
 ## Common Mistakes to Avoid
 

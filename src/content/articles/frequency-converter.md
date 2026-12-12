@@ -12,15 +12,15 @@ Use the **Frequency Converter** when you need to convert frequency and wave cycl
 
 ## Step-by-Step Usage
 
-1. **Enter frequency value.**: Enter frequency value.
-2. **Select source unit (Hertz, kHz, MHz, GHz).**: Select source unit (Hertz, kHz, MHz, GHz).
-3. **Review converted frequency values.**: Review converted frequency values.
+1. **Step 1:** Enter frequency value.
+2. **Step 2:** Select source unit (Hertz, kHz, MHz, GHz).
+3. **Step 3:** Review converted frequency values.
 
 ## Advantages
 
-- **Converts**: Converts frequencies from basic audio to radio bandwidths
-- **Computes**: Computes values instantly
-- **Processed**: Processed client-side safely
+- **Converts** frequencies from basic audio to radio bandwidths
+- **Computes** values instantly
+- **Processed** client-side safely
 
 ## Privacy and Safe Usage
 

@@ -12,15 +12,15 @@ Use this to create strong credentials for new logins, database keys, or server r
 
 ## Step-by-Step Usage
 
-1. **Set your desired password length (recommended 12+ characters).**: Set your desired password length (recommended 12+ characters).
-2. **Select character groups (uppercase, lowercase, numbers, symbols).**: Select character groups (uppercase, lowercase, numbers, symbols).
-3. **Generate and copy the secure random password.**: Generate and copy the secure random password.
+1. **Step 1:** Set your desired password length (recommended 12+ characters).
+2. **Step 2:** Select character groups (uppercase, lowercase, numbers, symbols).
+3. **Step 3:** Generate and copy the secure random password.
 
 ## Advantages
 
-- **Generates**: Generates cryptographically secure passwords on-device
-- **Customizable**: Customizable character composition constraints
-- **Zero**: Zero server interaction, ensuring your passwords are never logged
+- **Generates** cryptographically secure passwords on-device
+- **Customizable** character composition constraints
+- **Zero** server interaction, ensuring your passwords are never logged
 
 ## Privacy and Safe Usage
 

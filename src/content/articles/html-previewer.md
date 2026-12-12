@@ -1,4 +1,4 @@
-## Why You Need a HTML Previewer
+## Why You Need an HTML Previewer
 
 Testing HTML layout changes or custom widgets without launching a local server is slow.
 
@@ -12,15 +12,15 @@ Use the **HTML Previewer** when you need to render HTML code snippets in a secur
 
 ## Step-by-Step Usage
 
-1. **Paste your HTML, CSS, and JS code in the editor.**: Paste your HTML, CSS, and JS code in the editor.
-2. **Review the rendered page inside the secure sandbox iframe.**: Review the rendered page inside the secure sandbox iframe.
-3. **Update code to see instant changes.**: Update code to see instant changes.
+1. **Step 1:** Paste your HTML, CSS, and JS code in the editor.
+2. **Step 2:** Review the rendered page inside the secure sandbox iframe.
+3. **Step 3:** Update code to see instant changes.
 
 ## Advantages
 
-- **Sandboxed**: Sandboxed iframe prevents script leaks
-- **Live**: Live rendering updates as you type
-- **Processed**: Processed locally safely
+- **Sandboxed** iframe prevents script leaks
+- **Live** rendering updates as you type
+- **Processed** locally safely
 
 ## Privacy and Safe Usage
 

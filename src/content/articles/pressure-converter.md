@@ -12,15 +12,15 @@ Use the **Pressure Converter** when you need to convert physical pressure measur
 
 ## Step-by-Step Usage
 
-1. **Enter pressure value.**: Enter pressure value.
-2. **Select source unit (PSI, bar, Pascals, atmospheres).**: Select source unit (PSI, bar, Pascals, atmospheres).
-3. **Review converted pressure values.**: Review converted pressure values.
+1. **Step 1:** Enter pressure value.
+2. **Step 2:** Select source unit (PSI, bar, Pascals, atmospheres).
+3. **Step 3:** Review converted pressure values.
 
 ## Advantages
 
-- **Converts**: Converts pressure across engineering, weather, and metric units
-- **Displays**: Displays standard atmospheric constants
-- **Processed**: Processed on-device privately
+- **Converts** pressure across engineering, weather, and metric units
+- **Displays** standard atmospheric constants
+- **Processed** on-device privately
 
 ## Privacy and Safe Usage
 

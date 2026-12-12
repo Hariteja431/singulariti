@@ -93,6 +93,7 @@ export function CompressPdfClient() {
 
   return (
     <ToolLayout
+      utilityId="compress-pdf"
       howToUse={[
         "Click 'Select PDF' or drag and drop your PDF file into the uploader.",
         "Review the visual preview to compare the original and compressed document structure.",

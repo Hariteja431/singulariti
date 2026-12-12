@@ -12,19 +12,19 @@ Use the **PNG to SVG** when you need to convert PNG raster images into scalable 
 
 ## Step-by-Step Usage
 
-1. **Upload your PNG file.**: Upload your PNG file.
-2. **Configure tracing threshold options.**: Configure tracing threshold options.
-3. **Generate and download the vector SVG file.**: Generate and download the vector SVG file.
+1. **Step 1:** Upload your PNG file.
+2. **Step 2:** Configure tracing threshold options.
+3. **Step 3:** Generate and download the vector SVG file.
 
 ## Advantages
 
-- **Traces**: Traces pixel edges to create scalable vector paths
-- **Saves**: Saves time compared to manual tracing in design tools
-- **Runs**: Runs 100% locally in browser RAM
+- **Traces** pixel edges to create scalable vector paths
+- **Saves** time compared to manual tracing in design tools
+- **Runs** 100% locally in browser RAM
 
 ## Privacy and Safe Usage
 
-Check the final file before downloading or sharing it. For sensitive files, make sure you understand whether the tool works in the browser or requires server-side processing.
+This utility runs locally inside your browser using client-side APIs, so your files stay on your device without server uploads. Review the generated output before sharing, and keep backups of critical original documents.
 
 ## Related Tools
 

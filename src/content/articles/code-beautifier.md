@@ -12,15 +12,15 @@ Use the **Code Beautifier** when you need to beautify HTML, CSS, and JavaScript 
 
 ## Step-by-Step Usage
 
-1. **Paste your HTML, CSS, or JS code block.**: Paste your HTML, CSS, or JS code block.
-2. **Format code based on spacing preferences.**: Format code based on spacing preferences.
-3. **Copy the clean formatted code.**: Copy the clean formatted code.
+1. **Step 1:** Paste your HTML, CSS, or JS code block.
+2. **Step 2:** Format code based on spacing preferences.
+3. **Step 3:** Copy the clean formatted code.
 
 ## Advantages
 
-- **Beautifies**: Beautifies HTML markups, CSS rules, and JS scripts together
-- **Collapsible**: Collapsible block indents
-- **Runs**: Runs client-side in secure sandbox
+- **Beautifies** HTML markups, CSS rules, and JS scripts together
+- **Collapsible** block indents
+- **Runs** client-side in secure sandbox
 
 ## Privacy and Safe Usage
 

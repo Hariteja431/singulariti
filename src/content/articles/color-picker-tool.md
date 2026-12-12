@@ -12,9 +12,9 @@ Use the **Color Picker** when you need to select colors, gradients, and build pa
 
 ## Step-by-Step Usage
 
-1. **Adjust color sliders or click the color palette board.**: Adjust color sliders or click the color palette board.
-2. **Select color formats (HEX, RGB, HSL).**: Select color formats (HEX, RGB, HSL).
-3. **Copy the generated color codes.**: Copy the generated color codes.
+1. **Step 1:** Adjust color sliders or click the color palette board.
+2. **Step 2:** Select color formats (HEX, RGB, HSL).
+3. **Step 3:** Copy the generated color codes.
 
 ## Practical Example
 
@@ -22,9 +22,9 @@ For example, using the Color Picker to process user inputs to generate processed
 
 ## Advantages
 
-- **Interactive**: Interactive visual color canvas picker
-- **Converts**: Converts coordinates to HEX, RGB, HSL, and CMYK
-- **Processed**: Processed client-side safely
+- **Interactive** visual color canvas picker
+- **Converts** coordinates to HEX, RGB, HSL, and CMYK
+- **Processed** client-side safely
 
 ## Common Mistakes to Avoid
 

@@ -13,16 +13,16 @@ Use this when testing formats, reviewing configurations, or analyzing text files
 ## Step-by-Step Usage
 
 1. **Launch the **Audio Trimmer** workspace from the web tab.**: Launch the **Audio Trimmer** workspace from the web tab.
-2. **Paste target data coordinates into the input area.**: Paste target data coordinates into the input area.
-3. **Review layout variables and optimization settings.**: Review layout variables and optimization settings.
-4. **Click the action button to run the browser processor.**: Click the action button to run the browser processor.
-5. **Export the completed output files securely.**: Export the completed output files securely.
+2. **Step 2:** Paste target data coordinates into the input area.
+3. **Step 3:** Review layout variables and optimization settings.
+4. **Step 4:** Click the action button to run the browser processor.
+5. **Step 5:** Export the completed output files securely.
 
 ## Advantages
 
-- **Bypasses**: Bypasses remote server queues entirely
-- **Clean,**: Clean, ad-free workspace for professionals
-- **Loads**: Loads instantly even on slower networks
+- **Bypasses** remote server queues entirely
+- **Clean,** ad-free workspace for professionals
+- **Loads** instantly even on slower networks
 
 ## Privacy and Safe Usage
 

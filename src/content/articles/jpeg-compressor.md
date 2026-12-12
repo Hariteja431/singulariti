@@ -12,20 +12,20 @@ Use the **JPEG Compressor** when you need to compress JPEG digital photos to min
 
 ## Step-by-Step Usage
 
-1. **Drag and drop your JPEG photo into the browser uploader.**: Drag and drop your JPEG photo into the browser uploader.
-2. **Adjust the quality slider (usually between 75% and 85%).**: Adjust the quality slider (usually between 75% and 85%).
-3. **Review the calculated byte reduction on the dashboard.**: Review the calculated byte reduction on the dashboard.
-4. **Download your optimized JPEG file immediately.**: Download your optimized JPEG file immediately.
+1. **Step 1:** Drag and drop your JPEG photo into the browser uploader.
+2. **Step 2:** Adjust the quality slider (usually between 75% and 85%).
+3. **Step 3:** Review the calculated byte reduction on the dashboard.
+4. **Step 4:** Download your optimized JPEG file immediately.
 
 ## Advantages
 
-- **Optimizes**: Optimizes JPEG pixel blocks to eliminate bloating artifacts
-- **Maintains**: Maintains original resolution settings
-- **Operates**: Operates entirely client-side for confidential photos
+- **Optimizes** JPEG pixel blocks to eliminate bloating artifacts
+- **Maintains** original resolution settings
+- **Operates** entirely client-side for confidential photos
 
 ## Privacy and Safe Usage
 
-Check the final file before downloading or sharing it. For sensitive files, make sure you understand whether the tool works in the browser or requires server-side processing.
+This utility runs locally inside your browser using client-side APIs, so your files stay on your device without server uploads. Review the generated output before sharing, and keep backups of critical original documents.
 
 ## Related Tools
 

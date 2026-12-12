@@ -12,19 +12,19 @@ Use the **Sign PDF** when you need to place digital signatures onto PDF pages du
 
 ## Step-by-Step Usage
 
-1. **Upload your PDF contract document.**: Upload your PDF contract document.
-2. **Draw your signature or upload a transparent signature image.**: Draw your signature or upload a transparent signature image.
-3. **Place and scale the signature on the page, then save.**: Place and scale the signature on the page, then save.
+1. **Step 1:** Upload your PDF contract document.
+2. **Step 2:** Draw your signature or upload a transparent signature image.
+3. **Step 3:** Place and scale the signature on the page, then save.
 
 ## Practical Example
 
-For example, using the Sign PDF to process file canvas / canvas drawings to generate modified document file client-side.
+For example, load your source documents into Sign PDF, arrange or verify your parameters, and export the finalized output directly in browser memory.
 
 ## Advantages
 
-- **Draw**: Draw or upload signature layers easily
-- **Supports**: Supports placing signatures on multiple page locations
-- **Runs**: Runs locally in browser RAM for maximum security
+- **Draw** or upload signature layers easily
+- **Supports** placing signatures on multiple page locations
+- **Runs** locally in browser RAM for maximum security
 
 ## Common Mistakes to Avoid
 
@@ -32,7 +32,7 @@ For example, using the Sign PDF to process file canvas / canvas drawings to gene
 
 ## Privacy and Safe Usage
 
-Check the final file before downloading or sharing it. For sensitive files, make sure you understand whether the tool works in the browser or requires server-side processing.
+This utility runs locally inside your browser using client-side APIs, so your files stay on your device without server uploads. Review the generated output before sharing, and keep backups of critical original documents.
 
 ## Related Tools
 

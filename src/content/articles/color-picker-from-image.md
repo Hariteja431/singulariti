@@ -12,19 +12,19 @@ Use the **Color Picker From Image** when you need to extract exact colors from p
 
 ## Step-by-Step Usage
 
-1. **Upload your photo.**: Upload your photo.
-2. **Click on the image preview to pick any pixel color.**: Click on the image preview to pick any pixel color.
-3. **Copy the HEX, RGB, or HSL color codes displayed.**: Copy the HEX, RGB, or HSL color codes displayed.
+1. **Step 1:** Upload your photo.
+2. **Step 2:** Click on the image preview to pick any pixel color.
+3. **Step 3:** Copy the HEX, RGB, or HSL color codes displayed.
 
 ## Advantages
 
-- **Interactive**: Interactive zoom preview for precise pixel selections
-- **Exports**: Exports HEX, RGB, and HSL values
-- **Runs**: Runs offline securely
+- **Interactive** zoom preview for precise pixel selections
+- **Exports** HEX, RGB, and HSL values
+- **Runs** offline securely
 
 ## Privacy and Safe Usage
 
-Check the final file before downloading or sharing it. For sensitive files, make sure you understand whether the tool works in the browser or requires server-side processing.
+This utility runs locally inside your browser using client-side APIs, so your files stay on your device without server uploads. Review the generated output before sharing, and keep backups of critical original documents.
 
 ## Related Tools
 

@@ -12,15 +12,15 @@ Use the **Phone Number QR Code Generator** when you need to generate dialer-init
 
 ## Step-by-Step Usage
 
-1. **Enter the phone number with country code.**: Enter the phone number with country code.
-2. **Generate the code and download the SVG/PNG file.**: Generate the code and download the SVG/PNG file.
-3. **Print the dialer code.**: Print the dialer code.
+1. **Step 1:** Enter the phone number with country code.
+2. **Step 2:** Generate the code and download the SVG/PNG file.
+3. **Step 3:** Print the dialer code.
 
 ## Advantages
 
-- **Formats**: Formats direct tel links
-- **Quick**: Quick phone dialer launch on scan
-- **Runs**: Runs client-side securely
+- **Formats** direct tel links
+- **Quick** phone dialer launch on scan
+- **Runs** client-side securely
 
 ## Privacy and Safe Usage
 

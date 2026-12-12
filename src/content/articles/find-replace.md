@@ -12,19 +12,19 @@ Use the **Find and Replace Text** when you need to locate and replace words in t
 
 ## Step-by-Step Usage
 
-1. **Paste your text copy.**: Paste your text copy.
-2. **Type the word to find and the replacement word.**: Type the word to find and the replacement word.
-3. **Toggle case matching options and replace text.**: Toggle case matching options and replace text.
+1. **Step 1:** Paste your text copy.
+2. **Step 2:** Type the word to find and the replacement word.
+3. **Step 3:** Toggle case matching options and replace text.
 
 ## Advantages
 
-- **Supports**: Supports case-sensitive and case-insensitive replaces
-- **Supports**: Supports regular expression matching rules
-- **Processes**: Processes locally securely
+- **Supports** case-sensitive and case-insensitive replaces
+- **Supports** regular expression matching rules
+- **Processes** locally securely
 
 ## Privacy and Safe Usage
 
-Review sensitive text before pasting it into any online tool. If the tool runs in the browser, processing can happen locally, but users should still avoid sharing private passwords, tokens, personal IDs, or confidential content.
+All text processing happens locally inside your active browser tab with zero server transmission or logging. Even so, avoid working with sensitive credentials on shared or public devices, and clear your browser tab when finished.
 
 ## Related Tools
 

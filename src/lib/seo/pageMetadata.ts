@@ -83,7 +83,7 @@ export const pageMetadataRegistry: Record<string, PageSEO> = {
     title: "Submit Feedback / Request Tool - Singulariti",
     description: "Submit feedback, report bugs, or request new utility tools for Singulariti. Help us improve our browser-side utilities.",
     path: "/feedback",
-    robots: { index: true, follow: true },
+    robots: { index: false, follow: true },
     openGraph: {
       title: "Submit Feedback / Request Tool - Singulariti",
       description: "Submit feedback, report bugs, or request new utility tools for Singulariti. Help us improve our browser-side utilities.",
@@ -598,7 +598,7 @@ export const pageMetadataRegistry: Record<string, PageSEO> = {
     title: "Can't Access Singulariti? Troubleshooting Guide",
     description: "If you cannot access Singulariti, follow our troubleshooting steps: force refresh, clear browser cache, flush DNS, or switch to public DNS (Google DNS/OpenDNS).",
     path: "/cant-access",
-    robots: { index: true, follow: true },
+    robots: { index: false, follow: true },
     openGraph: {
       title: "Can't Access Singulariti? Troubleshooting Guide",
       description: "If you cannot access Singulariti, follow our troubleshooting steps: force refresh, clear browser cache, flush DNS, or switch to public DNS (Google DNS/OpenDNS).",

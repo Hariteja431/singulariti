@@ -9,7 +9,6 @@ import { SeoSchema } from './SeoSchema';
 import { getUtilitySEO } from '@/lib/seo/utilityMetadata';
 import { DynamicToolArticle } from '@/components/seo/DynamicToolArticle';
 import { getToolById } from '@/registry';
-import { getToolGuideUrl } from '@/lib/blog';
 
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
@@ -53,7 +52,6 @@ export function ToolLayout({
   };
 
   const seo = utilityId ? getUtilitySEO(utilityId) : undefined;
-  const guideUrl = utilityId ? getToolGuideUrl(utilityId) : undefined;
   const activeTool: any = (utilityId ? getToolById(utilityId) : undefined) || {
     id: utilityId || title.toLowerCase().replace(/[^a-z0-9]+/g, '-'),
     name: title,
@@ -132,17 +130,6 @@ export function ToolLayout({
           <p className="font-sans text-base text-slate leading-relaxed">
             {description}
           </p>
-          {guideUrl && (
-            <div className="mt-4">
-              <Link 
-                href={guideUrl}
-                className="inline-flex items-center gap-1.5 text-xs font-sans font-bold text-primary hover:text-primary/80 transition-colors bg-primary/5 hover:bg-primary/10 px-3.5 py-2 rounded-xl"
-              >
-                <span>Read the Complete {title} Guide</span>
-                <span className="text-[10px]">→</span>
-              </Link>
-            </div>
-          )}
         </section>
 
         {/* Privacy Lock Banner */}
@@ -177,12 +164,17 @@ export function ToolLayout({
         {/* Details & FAQ Area */}
         <section className="container mx-auto px-4 max-w-4xl mt-6 space-y-12">
           {/* Article / Comprehensive Content */}
-          {article && (
-            <div className="bg-surface/50 border border-border/60 rounded-2xl p-6 md:p-8 prose prose-slate dark:prose-invert max-w-none text-slate prose-headings:font-display prose-headings:font-bold prose-headings:text-ink prose-strong:text-ink prose-p:font-sans prose-p:leading-relaxed prose-a:text-primary hover:prose-a:text-primary/80">
-              <ReactMarkdown remarkPlugins={[remarkGfm]}>
-                {article}
-              </ReactMarkdown>
-            </div>
+          {article ? (
+            <>
+              <div className="bg-surface/50 border border-border/60 rounded-2xl p-6 md:p-8 prose prose-slate dark:prose-invert max-w-none text-slate prose-headings:font-display prose-headings:font-bold prose-headings:text-ink prose-strong:text-ink prose-p:font-sans prose-p:leading-relaxed prose-a:text-primary hover:prose-a:text-primary/80">
+                <ReactMarkdown remarkPlugins={[remarkGfm]}>
+                  {article}
+                </ReactMarkdown>
+              </div>
+              <DynamicToolArticle tool={activeTool} omitFaqSchema={Boolean(faqs && faqs.length > 0)} />
+            </>
+          ) : (
+            <DynamicToolArticle tool={activeTool} omitFaqSchema={Boolean(faqs && faqs.length > 0)} />
           )}
 
           {/* How to Use */}
